@@ -1,5 +1,5 @@
 {
-"fetched": "2026-11-30T10:34:11+00:00",
+"fetched": "2026-12-01T11:24:14+00:00",
 "source": "Ticketmaster Discovery API",
 "events": [
 {
@@ -114,7 +114,7 @@
 "attractions": [
 "Gianmarco Soresi"
 ],
-"ageRestricted": false
+"ageRestricted": true
 },
 {
 "city": "ATL",
@@ -136,7 +136,7 @@
 "attractions": [
 "Gianmarco Soresi"
 ],
-"ageRestricted": false
+"ageRestricted": true
 },
 {
 "city": "ATL",
@@ -158,7 +158,7 @@
 "attractions": [
 "Gianmarco Soresi"
 ],
-"ageRestricted": false
+"ageRestricted": true
 },
 {
 "city": "ATL",
@@ -5548,7 +5548,7 @@
 "city": "DFW",
 "id": "1AtZk4wGkday8nL",
 "name": "Test Your Mic",
-"date": "2026-12-01",
+"date": "2026-12-02",
 "time": "18:30",
 "status": "onsale",
 "venue": "Arlington Improv",
@@ -5972,6 +5972,26 @@
 },
 {
 "city": "DFW",
+"id": "1Ae0Z_9GkzU-oK5",
+"name": "Test Your Mic",
+"date": "2026-12-09",
+"time": "18:30",
+"status": "onsale",
+"venue": "Arlington Improv",
+"venueCity": "Arlington",
+"state": "TX",
+"address": "309 Curtis Mathes Way #147",
+"lat": 32.68074,
+"lng": -97.107349,
+"url": "https://www.ticketweb.com/event/test-your-mic-arlington-improv-tickets/15045403?REFERRAL_ID=tmfeed",
+"priceMin": null,
+"priceMax": null,
+"subGenre": "Comedy",
+"attractions": [],
+"ageRestricted": false
+},
+{
+"city": "DFW",
 "id": "vvG1YZ_KKu8n57",
 "name": "J Valentino",
 "date": "2026-12-09",
@@ -6296,6 +6316,26 @@
 "attractions": [
 "Jessica Michelle Singleton"
 ],
+"ageRestricted": false
+},
+{
+"city": "DFW",
+"id": "1Ae0Z_9Gkzg4s3y",
+"name": "Test Your Mic",
+"date": "2026-12-16",
+"time": "18:30",
+"status": "onsale",
+"venue": "Arlington Improv",
+"venueCity": "Arlington",
+"state": "TX",
+"address": "309 Curtis Mathes Way #147",
+"lat": 32.68074,
+"lng": -97.107349,
+"url": "https://www.ticketweb.com/event/test-your-mic-arlington-improv-tickets/15045343?REFERRAL_ID=tmfeed",
+"priceMin": null,
+"priceMax": null,
+"subGenre": "Comedy",
+"attractions": [],
 "ageRestricted": false
 },
 {
@@ -6828,6 +6868,26 @@
 },
 {
 "city": "DFW",
+"id": "1Ae0Z_9Gkzg4s3S",
+"name": "Test Your Mic",
+"date": "2026-12-23",
+"time": "18:30",
+"status": "onsale",
+"venue": "Arlington Improv",
+"venueCity": "Arlington",
+"state": "TX",
+"address": "309 Curtis Mathes Way #147",
+"lat": 32.68074,
+"lng": -97.107349,
+"url": "https://www.ticketweb.com/event/test-your-mic-arlington-improv-tickets/15045373?REFERRAL_ID=tmfeed",
+"priceMin": null,
+"priceMax": null,
+"subGenre": "Comedy",
+"attractions": [],
+"ageRestricted": false
+},
+{
+"city": "DFW",
 "id": "vvG1YZ_KKGDnFM",
 "name": "We Funny Wednesdays",
 "date": "2026-12-23",
@@ -7066,6 +7126,26 @@
 "attractions": [
 "Marlon Wayans"
 ],
+"ageRestricted": false
+},
+{
+"city": "DFW",
+"id": "1Ae0Z_9GkzU-oKk",
+"name": "Test Your Mic",
+"date": "2026-12-30",
+"time": "18:30",
+"status": "onsale",
+"venue": "Arlington Improv",
+"venueCity": "Arlington",
+"state": "TX",
+"address": "309 Curtis Mathes Way #147",
+"lat": 32.68074,
+"lng": -97.107349,
+"url": "https://www.ticketweb.com/event/test-your-mic-arlington-improv-tickets/15045413?REFERRAL_ID=tmfeed",
+"priceMin": null,
+"priceMax": null,
+"subGenre": "Comedy",
+"attractions": [],
 "ageRestricted": false
 },
 {
@@ -12317,55 +12397,6 @@
 },
 {
 "city": "LA",
-"id": "rZ7HnEZ1Af8gjV",
-"name": "Tonight at the Improv ft. Iliza Shlesinger, Harland Williams, Cristela Alonzo, Donnell Rawlings, Craig Conant, Laurie Kilmartin, Gary Cannon and more TBA",
-"date": "2026-11-30",
-"time": "19:00",
-"status": "onsale",
-"venue": "Hollywood Improv (The Main Room) ",
-"venueCity": "Hollywood",
-"state": "CA",
-"address": "8162 Melrose Avenue",
-"lat": 34.083418,
-"lng": -118.366556,
-"url": "https://www.ticketweb.com/event/tonight-at-the-improv-ft-hollywood-improv-the-main-room-tickets/14435734",
-"priceMin": 24.19,
-"priceMax": 24.19,
-"subGenre": "Comedy",
-"attractions": [
-"Iliza Shlesinger",
-"Harland Williams",
-"Cristela Alonzo",
-"Donnell Rawlings",
-"Laurie Kilmartin",
-"Gary Cannon"
-],
-"ageRestricted": false
-},
-{
-"city": "LA",
-"id": "rZ7HnEZ1AfuJPV",
-"name": "Improv Presents: MONDERAYS with Deray Davis & more",
-"date": "2026-11-30",
-"time": "21:30",
-"status": "onsale",
-"venue": "Hollywood Improv (The Main Room) ",
-"venueCity": "Hollywood",
-"state": "CA",
-"address": "8162 Melrose Avenue",
-"lat": 34.083418,
-"lng": -118.366556,
-"url": "https://www.ticketweb.com/event/improv-presents-monderays-with-deray-hollywood-improv-the-main-room-tickets/14366974",
-"priceMin": 24.19,
-"priceMax": 24.19,
-"subGenre": "Comedy",
-"attractions": [
-"DeRay Davis"
-],
-"ageRestricted": false
-},
-{
-"city": "LA",
 "id": "rZ7HnEZ1AfC88V",
 "name": "Tonight at the Improv ft. Sebastian Maniscalco, Jay Leno, Iliza Shlesinger, Andrew Santino, Brian Monarch, Eric Freedman, and Very Special Guests",
 "date": "2026-12-01",
@@ -12378,8 +12409,8 @@
 "lat": 34.083418,
 "lng": -118.366556,
 "url": "https://www.ticketweb.com/event/tonight-at-the-improv-ft-hollywood-improv-the-main-room-tickets/14390434",
-"priceMin": 70.54,
-"priceMax": 70.54,
+"priceMin": 55.09,
+"priceMax": 55.09,
 "subGenre": "Comedy",
 "attractions": [
 "Sebastian Maniscalco",
@@ -12392,7 +12423,7 @@
 {
 "city": "LA",
 "id": "rZ7HnEZ1A4vbbN",
-"name": "New Joke Night ft. J.F. Harris, Mike Falzone and more TBA",
+"name": "New Joke Night ft. J.F. Harris, Char Ramtin, Erica Rhodes, Dan Donohue, Alex Falcone, Danny Sellers",
 "date": "2026-12-01",
 "time": "19:30",
 "status": "onsale",
@@ -12459,7 +12490,7 @@
 {
 "city": "LA",
 "id": "rZ7HnEZ1Afo3Zf",
-"name": "Ali Wong: Work In Progress",
+"name": "Ali Wong: Work In Progress ft. Steve Furey",
 "date": "2026-12-02",
 "time": "20:30",
 "status": "onsale",
@@ -12470,8 +12501,8 @@
 "lat": 34.0834329,
 "lng": -118.367284,
 "url": "https://www.ticketweb.com/event/ali-wong-work-in-progress-hollywood-improv-the-lab-tickets/14452014",
-"priceMin": 85.99,
-"priceMax": 85.99,
+"priceMin": 0.0,
+"priceMax": 0.0,
 "subGenre": "Comedy",
 "attractions": [
 "Ali Wong"
@@ -12971,8 +13002,32 @@
 },
 {
 "city": "LA",
+"id": "rZ7HnEZ1AfoAP7",
+"name": "Mark Hayes & Friends ft. Nikki Glaser, Craig Robinson, Earthquake, Mark Hayes and more TBA",
+"date": "2026-12-08",
+"time": "21:30",
+"status": "onsale",
+"venue": "Hollywood Improv (The Main Room) ",
+"venueCity": "Hollywood",
+"state": "CA",
+"address": "8162 Melrose Avenue",
+"lat": 34.083418,
+"lng": -118.366556,
+"url": "https://www.ticketweb.com/event/mark-hayes-friends-ft-hollywood-improv-the-main-room-tickets/14445944",
+"priceMin": 26.25,
+"priceMax": 26.25,
+"subGenre": "Comedy",
+"attractions": [
+"Nikki Glaser",
+"Craig Robinson",
+"Earthquake"
+],
+"ageRestricted": false
+},
+{
+"city": "LA",
 "id": "rZ7HnEZ1Afa6-7",
-"name": "*JUST ADDED NIKKI GLASER & ILIZA* COMEDY CRUSH ft. JUSTINE MARINO, AVERY PEARSON + HUGE GUESTS",
+"name": "*JUST ADDED NIKKI GLASER & ILIZA* COMEDY CRUSH ft. RON FUNCHES, JUSTINE MARINO, AVERY PEARSON + HUGE GUESTS",
 "date": "2026-12-09",
 "time": "19:30",
 "status": "onsale",
@@ -12988,7 +13043,8 @@
 "subGenre": "Comedy",
 "attractions": [
 "Nikki Glaser",
-"Iliza Shlesinger"
+"Iliza Shlesinger",
+"Ron Funches"
 ],
 "ageRestricted": false
 },
@@ -14697,6 +14753,28 @@
 },
 {
 "city": "LA",
+"id": "rZ7HnEZ1A4vs0d",
+"name": "Rob Schneider",
+"date": "2026-12-26",
+"time": "18:00",
+"status": "onsale",
+"venue": "Brea Improv",
+"venueCity": "Brea",
+"state": "CA",
+"address": "180 S Brea Blvd",
+"lat": 33.919902,
+"lng": -117.897147,
+"url": "https://www.ticketweb.com/event/rob-schneider-brea-improv-tickets/15071903",
+"priceMin": 55.5,
+"priceMax": 125.95,
+"subGenre": "Comedy",
+"attractions": [
+"Rob Schneider"
+],
+"ageRestricted": false
+},
+{
+"city": "LA",
 "id": "rZ7HnEZ1A4v4aS",
 "name": "Tiffany Haddish",
 "date": "2026-12-26",
@@ -14736,6 +14814,28 @@
 "subGenre": "Comedy",
 "attractions": [
 "Willie Barcena"
+],
+"ageRestricted": false
+},
+{
+"city": "LA",
+"id": "rZ7HnEZ1A4vs0K",
+"name": "Rob Schneider",
+"date": "2026-12-26",
+"time": "20:30",
+"status": "onsale",
+"venue": "Brea Improv",
+"venueCity": "Brea",
+"state": "CA",
+"address": "180 S Brea Blvd",
+"lat": 33.919902,
+"lng": -117.897147,
+"url": "https://www.ticketweb.com/event/rob-schneider-brea-improv-tickets/15071913",
+"priceMin": 55.5,
+"priceMax": 125.95,
+"subGenre": "Comedy",
+"attractions": [
+"Rob Schneider"
 ],
 "ageRestricted": false
 },
@@ -14829,6 +14929,28 @@
 },
 {
 "city": "LA",
+"id": "rZ7HnEZ1A4vs0N",
+"name": "Rob Schneider",
+"date": "2026-12-27",
+"time": "18:00",
+"status": "onsale",
+"venue": "Brea Improv",
+"venueCity": "Brea",
+"state": "CA",
+"address": "180 S Brea Blvd",
+"lat": 33.919902,
+"lng": -117.897147,
+"url": "https://www.ticketweb.com/event/rob-schneider-brea-improv-tickets/15071923",
+"priceMin": 49.22,
+"priceMax": 119.88,
+"subGenre": "Comedy",
+"attractions": [
+"Rob Schneider"
+],
+"ageRestricted": false
+},
+{
+"city": "LA",
 "id": "rZ7HnEZ1AfC7p7",
 "name": "The Comedy Spotlight ft. Nikki Glaser, Chris Millhouse and more TBA",
 "date": "2026-12-27",
@@ -14891,6 +15013,28 @@
 "subGenre": "Comedy",
 "attractions": [
 "Tiffany Haddish"
+],
+"ageRestricted": false
+},
+{
+"city": "LA",
+"id": "rZ7HnEZ1A4vs0S",
+"name": "Rob Schneider",
+"date": "2026-12-27",
+"time": "20:30",
+"status": "onsale",
+"venue": "Brea Improv",
+"venueCity": "Brea",
+"state": "CA",
+"address": "180 S Brea Blvd",
+"lat": 33.919902,
+"lng": -117.897147,
+"url": "https://www.ticketweb.com/event/rob-schneider-brea-improv-tickets/15071933",
+"priceMin": 49.22,
+"priceMax": 119.88,
+"subGenre": "Comedy",
+"attractions": [
+"Rob Schneider"
 ],
 "ageRestricted": false
 },
@@ -15253,7 +15397,7 @@
 "name": "Chris D'Elia",
 "date": "2026-12-31",
 "time": "19:30",
-"status": "onsale",
+"status": "cancelled",
 "venue": "Dolby Theatre",
 "venueCity": "Hollywood",
 "state": "CA",
@@ -17913,287 +18057,6 @@
 },
 {
 "city": "LAS",
-"id": "17AYv0G651iQAEU",
-"name": "Popovich Comedy Pet Theater",
-"date": "2026-11-30",
-"time": "14:30",
-"status": "onsale",
-"venue": "V Theater at Planet Hollywood Inside the Miracle Mile Mall",
-"venueCity": "Las Vegas",
-"state": "NV",
-"address": "3663 Las Vegas Blvd South Suite 360A",
-"lat": 36.1101115,
-"lng": -115.1708107,
-"url": "https://www.ticketmaster.com/popovich-comedy-pet-theater-las-vegas-nevada-11-30-2026/event/170064B2AC6859F6",
-"priceMin": null,
-"priceMax": null,
-"subGenre": "Comedy",
-"attractions": [
-"Popovich Comedy Pet Theater"
-],
-"ageRestricted": false
-},
-{
-"city": "LAS",
-"id": "1AyZkfMGkdxPkeb",
-"name": "Rich Little at Laugh Factory Comedy Club",
-"date": "2026-11-30",
-"time": "18:30",
-"status": "onsale",
-"venue": "Laugh Factory at Horseshoe Las Vegas",
-"venueCity": "Las Vegas",
-"state": "NV",
-"address": "3645 Las Vegas Blvd. South",
-"lat": 36.11376452,
-"lng": -115.16889906,
-"url": "https://www.ticketmaster.com/rich-little-at-laugh-factory-comedy-las-vegas-nevada-11-30-2026/event/39006537E2946098",
-"priceMin": null,
-"priceMax": null,
-"subGenre": "Comedy",
-"attractions": [
-"Rich Little",
-"Laugh Factory Las Vegas"
-],
-"ageRestricted": false
-},
-{
-"city": "LAS",
-"id": "1Ad0Z_eGkS9hhE2",
-"name": "Comedy Cellar (Las Vegas)",
-"date": "2026-11-30",
-"time": "19:00",
-"status": "onsale",
-"venue": "Comedy Cellar at Rio Las Vegas",
-"venueCity": "Las Vegas",
-"state": "NV",
-"address": "3700 W Flamingo Rd",
-"lat": 36.117575,
-"lng": -115.187717,
-"url": "https://www.ticketmaster.com/comedy-cellar-las-vegas-las-vegas-nevada-11-30-2026/event/3900642CD76DB9CF",
-"priceMin": null,
-"priceMax": null,
-"subGenre": "Comedy",
-"attractions": [
-"Comedy Cellar (Las Vegas)",
-"Mark Cohen",
-"Emma Willmann",
-"Rondell Sheridan",
-"Noah Gardenswartz",
-"Kermet Apio"
-],
-"ageRestricted": false
-},
-{
-"city": "LAS",
-"id": "17C8v0G61Xr5ALg",
-"name": "Josh Wolf at Jimmy Kimmel's Comedy Club",
-"date": "2026-11-30",
-"time": "19:30",
-"status": "onsale",
-"venue": "Jimmy Kimmel's Comedy Club",
-"venueCity": "Las Vegas",
-"state": "NV",
-"address": "3545 S Las Vegas Blvd",
-"lat": 36.11793,
-"lng": -115.171531,
-"url": "https://www.ticketmaster.com/josh-wolf-at-jimmy-kimmels-comedy-las-vegas-nevada-11-30-2026/event/390064AF9E2C57F5",
-"priceMin": null,
-"priceMax": null,
-"subGenre": "Comedy",
-"attractions": [
-"Josh Wolf",
-"Jimmy Kimmel's Comedy Club - Las Vegas"
-],
-"ageRestricted": false
-},
-{
-"city": "LAS",
-"id": "G5ezZbzEugUUk",
-"name": "Tape Face",
-"date": "2026-11-30",
-"time": "19:30",
-"status": "onsale",
-"venue": "Underground Theater at MGM Grand",
-"venueCity": "Las Vegas",
-"state": "NV",
-"address": "3799 Las Vegas Blvd South",
-"lat": 36.10226,
-"lng": -115.167991,
-"url": "https://www.ticketmaster.com/tape-face-las-vegas-nevada-11-30-2026/event/2E006389CDD76D86",
-"priceMin": null,
-"priceMax": null,
-"subGenre": "Comedy",
-"attractions": [
-"Tape Face"
-],
-"ageRestricted": false
-},
-{
-"city": "LAS",
-"id": "G5ezZ_CXBTwuT",
-"name": "BGCC: John Caparulo with Amy Shanker & Michael Malone",
-"date": "2026-11-30",
-"time": "20:00",
-"status": "onsale",
-"venue": "Brad Garrett's Comedy Club",
-"venueCity": "Las Vegas",
-"state": "NV",
-"address": "3799 Las Vegas Blvd South Las Vegas",
-"lat": 36.102906,
-"lng": -115.168696,
-"url": "https://www.ticketmaster.com/bgcc-john-caparulo-with-amy-shanker-las-vegas-nevada-11-30-2026/event/2E0064EFBAFF237F",
-"priceMin": null,
-"priceMax": null,
-"subGenre": "Comedy",
-"attractions": [
-"Brad Garrett's Comedy Club",
-"John Caparulo",
-"Amy Shanker",
-"Michael Malone"
-],
-"ageRestricted": false
-},
-{
-"city": "LAS",
-"id": "G5ezZbY9RFwje",
-"name": "Carrot Top",
-"date": "2026-11-30",
-"time": "20:00",
-"status": "onsale",
-"venue": "Atrium Showroom at Luxor Hotel and Casino",
-"venueCity": "Las Vegas",
-"state": "NV",
-"address": "3900 Las Vegas Blvd South",
-"lat": 36.095325,
-"lng": -115.175975,
-"url": "https://www.ticketmaster.com/carrot-top-las-vegas-nevada-11-30-2026/event/2E006305EF232702",
-"priceMin": null,
-"priceMax": null,
-"subGenre": "Comedy",
-"attractions": [
-"Carrot Top"
-],
-"ageRestricted": false
-},
-{
-"city": "LAS",
-"id": "1Ad0ZbzGkSteqj5",
-"name": "Harry Basil at Laugh Factory Las Vegas",
-"date": "2026-11-30",
-"time": "20:30",
-"status": "onsale",
-"venue": "Laugh Factory at Horseshoe Las Vegas",
-"venueCity": "Las Vegas",
-"state": "NV",
-"address": "3645 Las Vegas Blvd. South",
-"lat": 36.11376452,
-"lng": -115.16889906,
-"url": "https://www.ticketmaster.com/harry-basil-at-laugh-factory-las-las-vegas-nevada-11-30-2026/event/3900638CE909D70B",
-"priceMin": null,
-"priceMax": null,
-"subGenre": "Comedy",
-"attractions": [
-"Laugh Factory Las Vegas",
-"Harry Basil"
-],
-"ageRestricted": false
-},
-{
-"city": "LAS",
-"id": "17AYv0G6GGHKSeA",
-"name": "Eddie Griffin (Las Vegas)",
-"date": "2026-11-30",
-"time": "20:30",
-"status": "onsale",
-"venue": "Saxe Theater at Planet Hollywood Inside the Miracle Mile Mall",
-"venueCity": "Las Vegas",
-"state": "NV",
-"address": "3663 Las Vegas Blvd South Suite 454A",
-"lat": 36.11012884,
-"lng": -115.1708107,
-"url": "https://www.ticketmaster.com/eddie-griffin-las-vegas-las-vegas-nevada-11-30-2026/event/170064C33C4F3085",
-"priceMin": null,
-"priceMax": null,
-"subGenre": "Comedy",
-"attractions": [
-"Eddie Griffin (Las Vegas)"
-],
-"ageRestricted": false
-},
-{
-"city": "LAS",
-"id": "17AYv0G6GKiC5Av",
-"name": "Big Black Comedy Show",
-"date": "2026-11-30",
-"time": "20:30",
-"status": "onsale",
-"venue": "V Theater at Planet Hollywood Inside the Miracle Mile Mall",
-"venueCity": "Las Vegas",
-"state": "NV",
-"address": "3663 Las Vegas Blvd South Suite 360A",
-"lat": 36.1101115,
-"lng": -115.1708107,
-"url": "https://www.ticketmaster.com/big-black-comedy-show-las-vegas-nevada-11-30-2026/event/170064C4EC38B141",
-"priceMin": null,
-"priceMax": null,
-"subGenre": "Comedy",
-"attractions": [
-"Big Black Comedy Show"
-],
-"ageRestricted": false
-},
-{
-"city": "LAS",
-"id": "1AyZkubGkd2f_XM",
-"name": "Luenell at Jimmy Kimmel's Comedy Club",
-"date": "2026-11-30",
-"time": "21:30",
-"status": "onsale",
-"venue": "Jimmy Kimmel's Comedy Club",
-"venueCity": "Las Vegas",
-"state": "NV",
-"address": "3545 S Las Vegas Blvd",
-"lat": 36.11793,
-"lng": -115.171531,
-"url": "https://www.ticketmaster.com/luenell-at-jimmy-kimmels-comedy-club-las-vegas-nevada-11-30-2026/event/39006358CF519FB7",
-"priceMin": null,
-"priceMax": null,
-"subGenre": "Comedy",
-"attractions": [
-"Luenell",
-"Jimmy Kimmel's Comedy Club - Las Vegas"
-],
-"ageRestricted": false
-},
-{
-"city": "LAS",
-"id": "1Ad0Z_eGkS9jlEo",
-"name": "Comedy Cellar (Las Vegas)",
-"date": "2026-11-30",
-"time": "21:30",
-"status": "onsale",
-"venue": "Comedy Cellar at Rio Las Vegas",
-"venueCity": "Las Vegas",
-"state": "NV",
-"address": "3700 W Flamingo Rd",
-"lat": 36.117575,
-"lng": -115.187717,
-"url": "https://www.ticketmaster.com/comedy-cellar-las-vegas-las-vegas-nevada-11-30-2026/event/3900642CD772B9D1",
-"priceMin": null,
-"priceMax": null,
-"subGenre": "Comedy",
-"attractions": [
-"Comedy Cellar (Las Vegas)",
-"Mark Cohen",
-"Emma Willmann",
-"Rondell Sheridan",
-"Noah Gardenswartz",
-"Kermet Apio"
-],
-"ageRestricted": false
-},
-{
-"city": "LAS",
 "id": "1AyZkfMGkdxJJeh",
 "name": "Rich Little at Laugh Factory Comedy Club",
 "date": "2026-12-01",
@@ -18314,7 +18177,7 @@
 {
 "city": "LAS",
 "id": "1Ad0ZbzGkSt7Wjo",
-"name": "Harry Basil at Laugh Factory Las Vegas",
+"name": "Bob Zany at Laugh Factory Las Vegas",
 "date": "2026-12-01",
 "time": "20:30",
 "status": "onsale",
@@ -18324,13 +18187,13 @@
 "address": "3645 Las Vegas Blvd. South",
 "lat": 36.11376452,
 "lng": -115.16889906,
-"url": "https://www.ticketmaster.com/harry-basil-at-laugh-factory-las-las-vegas-nevada-12-01-2026/event/3900638CE913D711",
+"url": "https://www.ticketmaster.com/bob-zany-at-laugh-factory-las-las-vegas-nevada-12-01-2026/event/3900638CE913D711",
 "priceMin": null,
 "priceMax": null,
 "subGenre": "Comedy",
 "attractions": [
 "Laugh Factory Las Vegas",
-"Harry Basil"
+"Bob Zany"
 ],
 "ageRestricted": false
 },
@@ -18529,7 +18392,7 @@
 {
 "city": "LAS",
 "id": "1Ad0ZbzGkSt6qjp",
-"name": "Harry Basil at Laugh Factory Las Vegas",
+"name": "Bob Zany at Laugh Factory Las Vegas",
 "date": "2026-12-02",
 "time": "20:30",
 "status": "onsale",
@@ -18539,13 +18402,13 @@
 "address": "3645 Las Vegas Blvd. South",
 "lat": 36.11376452,
 "lng": -115.16889906,
-"url": "https://www.ticketmaster.com/harry-basil-at-laugh-factory-las-las-vegas-nevada-12-02-2026/event/3900638CE91DD716",
+"url": "https://www.ticketmaster.com/bob-zany-at-laugh-factory-las-las-vegas-nevada-12-02-2026/event/3900638CE91DD716",
 "priceMin": null,
 "priceMax": null,
 "subGenre": "Comedy",
 "attractions": [
 "Laugh Factory Las Vegas",
-"Harry Basil"
+"Bob Zany"
 ],
 "ageRestricted": false
 },
@@ -27915,6 +27778,28 @@
 },
 {
 "city": "LAS",
+"id": "G5ezZ_9Clk8mj",
+"name": "Steve Falcon",
+"date": "2027-01-06",
+"time": "20:00",
+"status": "offsale",
+"venue": "Underground Theater at MGM Grand",
+"venueCity": "Las Vegas",
+"state": "NV",
+"address": "3799 Las Vegas Blvd South",
+"lat": 36.10226,
+"lng": -115.167991,
+"url": "https://www.ticketmaster.com/steve-falcon-las-vegas-nevada-01-06-2027/event/2E006573AB190B9C",
+"priceMin": null,
+"priceMax": null,
+"subGenre": "Comedy",
+"attractions": [
+"Steve Falcon"
+],
+"ageRestricted": false
+},
+{
+"city": "LAS",
 "id": "1AvjZ_fGkXr9Wve",
 "name": "Jim Gaffigan: Still Fighting It",
 "date": "2027-01-06",
@@ -28141,6 +28026,28 @@
 },
 {
 "city": "LAS",
+"id": "G5ezZ_9Cl6Omr",
+"name": "Steve Falcon",
+"date": "2027-01-07",
+"time": "21:30",
+"status": "offsale",
+"venue": "Underground Theater at MGM Grand",
+"venueCity": "Las Vegas",
+"state": "NV",
+"address": "3799 Las Vegas Blvd South",
+"lat": 36.10226,
+"lng": -115.167991,
+"url": "https://www.ticketmaster.com/steve-falcon-las-vegas-nevada-01-07-2027/event/2E006573AB1E0B9E",
+"priceMin": null,
+"priceMax": null,
+"subGenre": "Comedy",
+"attractions": [
+"Steve Falcon"
+],
+"ageRestricted": false
+},
+{
+"city": "LAS",
 "id": "1AyZk4FGkdqH_bw",
 "name": "Greg Morton at Laugh Factory Las Vegas",
 "date": "2027-01-07",
@@ -28296,6 +28203,28 @@
 "subGenre": "Comedy",
 "attractions": [
 "Comedy Cellar (Las Vegas)"
+],
+"ageRestricted": false
+},
+{
+"city": "LAS",
+"id": "G5ezZ_9Cla8mO",
+"name": "Steve Falcon",
+"date": "2027-01-08",
+"time": "21:30",
+"status": "offsale",
+"venue": "Underground Theater at MGM Grand",
+"venueCity": "Las Vegas",
+"state": "NV",
+"address": "3799 Las Vegas Blvd South",
+"lat": 36.10226,
+"lng": -115.167991,
+"url": "https://www.ticketmaster.com/steve-falcon-las-vegas-nevada-01-08-2027/event/2E006573AB250BA0",
+"priceMin": null,
+"priceMax": null,
+"subGenre": "Comedy",
+"attractions": [
+"Steve Falcon"
 ],
 "ageRestricted": false
 },
@@ -28461,6 +28390,28 @@
 },
 {
 "city": "LAS",
+"id": "G5ezZ_9Cl1Omx",
+"name": "Steve Falcon",
+"date": "2027-01-09",
+"time": "21:30",
+"status": "offsale",
+"venue": "Underground Theater at MGM Grand",
+"venueCity": "Las Vegas",
+"state": "NV",
+"address": "3799 Las Vegas Blvd South",
+"lat": 36.10226,
+"lng": -115.167991,
+"url": "https://www.ticketmaster.com/steve-falcon-las-vegas-nevada-01-09-2027/event/2E006573AB2A0BA2",
+"priceMin": null,
+"priceMax": null,
+"subGenre": "Comedy",
+"attractions": [
+"Steve Falcon"
+],
+"ageRestricted": false
+},
+{
+"city": "LAS",
 "id": "1AyZk4FGkdrv__Q",
 "name": "Greg Morton at Laugh Factory Las Vegas",
 "date": "2027-01-09",
@@ -28616,6 +28567,28 @@
 "subGenre": "Comedy",
 "attractions": [
 "Comedy Cellar (Las Vegas)"
+],
+"ageRestricted": false
+},
+{
+"city": "LAS",
+"id": "G5ezZ_9ClGZmP",
+"name": "Steve Falcon",
+"date": "2027-01-10",
+"time": "21:30",
+"status": "offsale",
+"venue": "Underground Theater at MGM Grand",
+"venueCity": "Las Vegas",
+"state": "NV",
+"address": "3799 Las Vegas Blvd South",
+"lat": 36.10226,
+"lng": -115.167991,
+"url": "https://www.ticketmaster.com/steve-falcon-las-vegas-nevada-01-10-2027/event/2E006573AB300BA5",
+"priceMin": null,
+"priceMax": null,
+"subGenre": "Comedy",
+"attractions": [
+"Steve Falcon"
 ],
 "ageRestricted": false
 },
@@ -28960,6 +28933,28 @@
 },
 {
 "city": "LAS",
+"id": "G5ezZ_9Clu8mn",
+"name": "Steve Falcon",
+"date": "2027-01-13",
+"time": "20:00",
+"status": "offsale",
+"venue": "Underground Theater at MGM Grand",
+"venueCity": "Las Vegas",
+"state": "NV",
+"address": "3799 Las Vegas Blvd South",
+"lat": 36.10226,
+"lng": -115.167991,
+"url": "https://www.ticketmaster.com/steve-falcon-las-vegas-nevada-01-13-2027/event/2E006573AB350BAA",
+"priceMin": null,
+"priceMax": null,
+"subGenre": "Comedy",
+"attractions": [
+"Steve Falcon"
+],
+"ageRestricted": false
+},
+{
+"city": "LAS",
 "id": "G5ezZ_8BIAeHG",
 "name": "Carrot Top",
 "date": "2027-01-13",
@@ -29206,6 +29201,28 @@
 },
 {
 "city": "LAS",
+"id": "G5ezZ_9ClCOmR",
+"name": "Steve Falcon",
+"date": "2027-01-14",
+"time": "21:30",
+"status": "offsale",
+"venue": "Underground Theater at MGM Grand",
+"venueCity": "Las Vegas",
+"state": "NV",
+"address": "3799 Las Vegas Blvd South",
+"lat": 36.10226,
+"lng": -115.167991,
+"url": "https://www.ticketmaster.com/steve-falcon-las-vegas-nevada-01-14-2027/event/2E006573AB3A0BAF",
+"priceMin": null,
+"priceMax": null,
+"subGenre": "Comedy",
+"attractions": [
+"Steve Falcon"
+],
+"ageRestricted": false
+},
+{
+"city": "LAS",
 "id": "1AyZk4FGkdr1ah2",
 "name": "Laugh Factory Las Vegas",
 "date": "2027-01-14",
@@ -29425,6 +29442,28 @@
 "subGenre": "Comedy",
 "attractions": [
 "Comedy Cellar (Las Vegas)"
+],
+"ageRestricted": false
+},
+{
+"city": "LAS",
+"id": "G5ezZ_9Cl2YmW",
+"name": "Steve Falcon",
+"date": "2027-01-15",
+"time": "21:30",
+"status": "offsale",
+"venue": "Underground Theater at MGM Grand",
+"venueCity": "Las Vegas",
+"state": "NV",
+"address": "3799 Las Vegas Blvd South",
+"lat": 36.10226,
+"lng": -115.167991,
+"url": "https://www.ticketmaster.com/steve-falcon-las-vegas-nevada-01-15-2027/event/2E006573AB3F0BBD",
+"priceMin": null,
+"priceMax": null,
+"subGenre": "Comedy",
+"attractions": [
+"Steve Falcon"
 ],
 "ageRestricted": false
 },
@@ -29676,6 +29715,28 @@
 },
 {
 "city": "LAS",
+"id": "G5ezZ_9Clo8RZ",
+"name": "Steve Falcon",
+"date": "2027-01-16",
+"time": "21:30",
+"status": "offsale",
+"venue": "Underground Theater at MGM Grand",
+"venueCity": "Las Vegas",
+"state": "NV",
+"address": "3799 Las Vegas Blvd South",
+"lat": 36.10226,
+"lng": -115.167991,
+"url": "https://www.ticketmaster.com/steve-falcon-las-vegas-nevada-01-16-2027/event/2E006573AB450BC0",
+"priceMin": null,
+"priceMax": null,
+"subGenre": "Comedy",
+"attractions": [
+"Steve Falcon"
+],
+"ageRestricted": false
+},
+{
+"city": "LAS",
 "id": "1AyZk4FGkdr2ajl",
 "name": "Laugh Factory Las Vegas",
 "date": "2027-01-16",
@@ -29878,6 +29939,28 @@
 },
 {
 "city": "LAS",
+"id": "G5ezZ_9Cl3OR7",
+"name": "Steve Falcon",
+"date": "2027-01-17",
+"time": "21:30",
+"status": "offsale",
+"venue": "Underground Theater at MGM Grand",
+"venueCity": "Las Vegas",
+"state": "NV",
+"address": "3799 Las Vegas Blvd South",
+"lat": 36.10226,
+"lng": -115.167991,
+"url": "https://www.ticketmaster.com/steve-falcon-las-vegas-nevada-01-17-2027/event/2E006573AB4A0BC4",
+"priceMin": null,
+"priceMax": null,
+"subGenre": "Comedy",
+"attractions": [
+"Steve Falcon"
+],
+"ageRestricted": false
+},
+{
+"city": "LAS",
 "id": "1AyZk4FGkdrotq7",
 "name": "Laugh Factory Las Vegas",
 "date": "2027-01-17",
@@ -30075,6 +30158,28 @@
 "subGenre": "Comedy",
 "attractions": [
 "Comedy Cellar (Las Vegas)"
+],
+"ageRestricted": false
+},
+{
+"city": "LAS",
+"id": "G5ezZ_9ClKYRk",
+"name": "Steve Falcon",
+"date": "2027-01-18",
+"time": "21:30",
+"status": "offsale",
+"venue": "Underground Theater at MGM Grand",
+"venueCity": "Las Vegas",
+"state": "NV",
+"address": "3799 Las Vegas Blvd South",
+"lat": 36.10226,
+"lng": -115.167991,
+"url": "https://www.ticketmaster.com/steve-falcon-las-vegas-nevada-01-18-2027/event/2E006573AB4F0BC6",
+"priceMin": null,
+"priceMax": null,
+"subGenre": "Comedy",
+"attractions": [
+"Steve Falcon"
 ],
 "ageRestricted": false
 },
@@ -30299,6 +30404,28 @@
 "Brad Garrett's Comedy Club",
 "Brad Garrett",
 "Brendan Eyre"
+],
+"ageRestricted": false
+},
+{
+"city": "LAS",
+"id": "G5ezZ_9Cl4YRF",
+"name": "Steve Falcon",
+"date": "2027-01-20",
+"time": "20:00",
+"status": "offsale",
+"venue": "Underground Theater at MGM Grand",
+"venueCity": "Las Vegas",
+"state": "NV",
+"address": "3799 Las Vegas Blvd South",
+"lat": 36.10226,
+"lng": -115.167991,
+"url": "https://www.ticketmaster.com/steve-falcon-las-vegas-nevada-01-20-2027/event/2E006573AB570BC8",
+"priceMin": null,
+"priceMax": null,
+"subGenre": "Comedy",
+"attractions": [
+"Steve Falcon"
 ],
 "ageRestricted": false
 },
@@ -30589,6 +30716,28 @@
 "subGenre": "Comedy",
 "attractions": [
 "Comedy Cellar (Las Vegas)"
+],
+"ageRestricted": false
+},
+{
+"city": "LAS",
+"id": "G5ezZ_9Cl98RG",
+"name": "Steve Falcon",
+"date": "2027-01-21",
+"time": "21:30",
+"status": "offsale",
+"venue": "Underground Theater at MGM Grand",
+"venueCity": "Las Vegas",
+"state": "NV",
+"address": "3799 Las Vegas Blvd South",
+"lat": 36.10226,
+"lng": -115.167991,
+"url": "https://www.ticketmaster.com/steve-falcon-las-vegas-nevada-01-21-2027/event/2E006573AB5D0BCC",
+"priceMin": null,
+"priceMax": null,
+"subGenre": "Comedy",
+"attractions": [
+"Steve Falcon"
 ],
 "ageRestricted": false
 },
@@ -30904,6 +31053,28 @@
 "subGenre": "Comedy",
 "attractions": [
 "Comedy Cellar (Las Vegas)"
+],
+"ageRestricted": false
+},
+{
+"city": "LAS",
+"id": "G5ezZ_9ClbORC",
+"name": "Steve Falcon",
+"date": "2027-01-22",
+"time": "21:30",
+"status": "offsale",
+"venue": "Underground Theater at MGM Grand",
+"venueCity": "Las Vegas",
+"state": "NV",
+"address": "3799 Las Vegas Blvd South",
+"lat": 36.10226,
+"lng": -115.167991,
+"url": "https://www.ticketmaster.com/steve-falcon-las-vegas-nevada-01-22-2027/event/2E006573AB620BCE",
+"priceMin": null,
+"priceMax": null,
+"subGenre": "Comedy",
+"attractions": [
+"Steve Falcon"
 ],
 "ageRestricted": false
 },
@@ -31879,6 +32050,28 @@
 },
 {
 "city": "LAS",
+"id": "G5ezZ_9Cl_YR8",
+"name": "Steve Falcon",
+"date": "2027-01-27",
+"time": "20:00",
+"status": "offsale",
+"venue": "Underground Theater at MGM Grand",
+"venueCity": "Las Vegas",
+"state": "NV",
+"address": "3799 Las Vegas Blvd South",
+"lat": 36.10226,
+"lng": -115.167991,
+"url": "https://www.ticketmaster.com/steve-falcon-las-vegas-nevada-01-27-2027/event/2E006573AB670BD0",
+"priceMin": null,
+"priceMax": null,
+"subGenre": "Comedy",
+"attractions": [
+"Steve Falcon"
+],
+"ageRestricted": false
+},
+{
+"city": "LAS",
 "id": "G5ezZ_8BIKxHi",
 "name": "Carrot Top",
 "date": "2027-01-27",
@@ -32127,6 +32320,28 @@
 },
 {
 "city": "LAS",
+"id": "G5ezZ_9ClhZRf",
+"name": "Steve Falcon",
+"date": "2027-01-28",
+"time": "21:30",
+"status": "offsale",
+"venue": "Underground Theater at MGM Grand",
+"venueCity": "Las Vegas",
+"state": "NV",
+"address": "3799 Las Vegas Blvd South",
+"lat": 36.10226,
+"lng": -115.167991,
+"url": "https://www.ticketmaster.com/steve-falcon-las-vegas-nevada-01-28-2027/event/2E006573AB6C0BD4",
+"priceMin": null,
+"priceMax": null,
+"subGenre": "Comedy",
+"attractions": [
+"Steve Falcon"
+],
+"ageRestricted": false
+},
+{
+"city": "LAS",
 "id": "1AyZk4FGkdrEtJW",
 "name": "TRIXX At Laugh Factory Las Vegas",
 "date": "2027-01-28",
@@ -32327,6 +32542,28 @@
 "subGenre": "Comedy",
 "attractions": [
 "Comedy Cellar (Las Vegas)"
+],
+"ageRestricted": false
+},
+{
+"city": "LAS",
+"id": "G5ezZ_9CljORp",
+"name": "Steve Falcon",
+"date": "2027-01-29",
+"time": "21:30",
+"status": "offsale",
+"venue": "Underground Theater at MGM Grand",
+"venueCity": "Las Vegas",
+"state": "NV",
+"address": "3799 Las Vegas Blvd South",
+"lat": 36.10226,
+"lng": -115.167991,
+"url": "https://www.ticketmaster.com/steve-falcon-las-vegas-nevada-01-29-2027/event/2E006573AB720BD6",
+"priceMin": null,
+"priceMax": null,
+"subGenre": "Comedy",
+"attractions": [
+"Steve Falcon"
 ],
 "ageRestricted": false
 },
@@ -32603,6 +32840,28 @@
 },
 {
 "city": "LAS",
+"id": "G5ezZ_9ClqYRb",
+"name": "Steve Falcon",
+"date": "2027-01-30",
+"time": "21:30",
+"status": "offsale",
+"venue": "Underground Theater at MGM Grand",
+"venueCity": "Las Vegas",
+"state": "NV",
+"address": "3799 Las Vegas Blvd South",
+"lat": 36.10226,
+"lng": -115.167991,
+"url": "https://www.ticketmaster.com/steve-falcon-las-vegas-nevada-01-30-2027/event/2E006573AB770BD8",
+"priceMin": null,
+"priceMax": null,
+"subGenre": "Comedy",
+"attractions": [
+"Steve Falcon"
+],
+"ageRestricted": false
+},
+{
+"city": "LAS",
 "id": "1AyZk4FGkdrcyio",
 "name": "TRIXX At Laugh Factory Las Vegas",
 "date": "2027-01-30",
@@ -32781,6 +33040,28 @@
 "subGenre": "Comedy",
 "attractions": [
 "Comedy Cellar (Las Vegas)"
+],
+"ageRestricted": false
+},
+{
+"city": "LAS",
+"id": "G5ezZ_9ClLORq",
+"name": "Steve Falcon",
+"date": "2027-01-31",
+"time": "21:30",
+"status": "offsale",
+"venue": "Underground Theater at MGM Grand",
+"venueCity": "Las Vegas",
+"state": "NV",
+"address": "3799 Las Vegas Blvd South",
+"lat": 36.10226,
+"lng": -115.167991,
+"url": "https://www.ticketmaster.com/steve-falcon-las-vegas-nevada-01-31-2027/event/2E006573AB7E0BDD",
+"priceMin": null,
+"priceMax": null,
+"subGenre": "Comedy",
+"attractions": [
+"Steve Falcon"
 ],
 "ageRestricted": false
 },
@@ -33168,6 +33449,28 @@
 },
 {
 "city": "LAS",
+"id": "G5ezZ_9Cl-8RI",
+"name": "Steve Falcon",
+"date": "2027-02-03",
+"time": "20:00",
+"status": "offsale",
+"venue": "Underground Theater at MGM Grand",
+"venueCity": "Las Vegas",
+"state": "NV",
+"address": "3799 Las Vegas Blvd South",
+"lat": 36.10226,
+"lng": -115.167991,
+"url": "https://www.ticketmaster.com/steve-falcon-las-vegas-nevada-02-03-2027/event/2E006573AB850BE8",
+"priceMin": null,
+"priceMax": null,
+"subGenre": "Comedy",
+"attractions": [
+"Steve Falcon"
+],
+"ageRestricted": false
+},
+{
+"city": "LAS",
 "id": "G5ezZ_8BIQwHy",
 "name": "Carrot Top",
 "date": "2027-02-03",
@@ -33411,6 +33714,28 @@
 "subGenre": "Comedy",
 "attractions": [
 "Comedy Cellar (Las Vegas)"
+],
+"ageRestricted": false
+},
+{
+"city": "LAS",
+"id": "G5ezZ_9ClxORl",
+"name": "Steve Falcon",
+"date": "2027-02-04",
+"time": "21:30",
+"status": "offsale",
+"venue": "Underground Theater at MGM Grand",
+"venueCity": "Las Vegas",
+"state": "NV",
+"address": "3799 Las Vegas Blvd South",
+"lat": 36.10226,
+"lng": -115.167991,
+"url": "https://www.ticketmaster.com/steve-falcon-las-vegas-nevada-02-04-2027/event/2E006573AB8A0BEB",
+"priceMin": null,
+"priceMax": null,
+"subGenre": "Comedy",
+"attractions": [
+"Steve Falcon"
 ],
 "ageRestricted": false
 },
@@ -33664,6 +33989,28 @@
 },
 {
 "city": "LAS",
+"id": "G5ezZ_9ClNYRc",
+"name": "Steve Falcon",
+"date": "2027-02-05",
+"time": "21:30",
+"status": "offsale",
+"venue": "Underground Theater at MGM Grand",
+"venueCity": "Las Vegas",
+"state": "NV",
+"address": "3799 Las Vegas Blvd South",
+"lat": 36.10226,
+"lng": -115.167991,
+"url": "https://www.ticketmaster.com/steve-falcon-las-vegas-nevada-02-05-2027/event/2E006573AB8F0BED",
+"priceMin": null,
+"priceMax": null,
+"subGenre": "Comedy",
+"attractions": [
+"Steve Falcon"
+],
+"ageRestricted": false
+},
+{
+"city": "LAS",
 "id": "1AyZk4FGkdrHtRy",
 "name": "Lowell Sanders at Laugh Factory Las Vegas",
 "date": "2027-02-05",
@@ -33890,6 +34237,28 @@
 },
 {
 "city": "LAS",
+"id": "G5ezZ_9ClP8RS",
+"name": "Steve Falcon",
+"date": "2027-02-06",
+"time": "21:30",
+"status": "offsale",
+"venue": "Underground Theater at MGM Grand",
+"venueCity": "Las Vegas",
+"state": "NV",
+"address": "3799 Las Vegas Blvd South",
+"lat": 36.10226,
+"lng": -115.167991,
+"url": "https://www.ticketmaster.com/steve-falcon-las-vegas-nevada-02-06-2027/event/2E006573AB950BF3",
+"priceMin": null,
+"priceMax": null,
+"subGenre": "Comedy",
+"attractions": [
+"Steve Falcon"
+],
+"ageRestricted": false
+},
+{
+"city": "LAS",
 "id": "1AyZk4FGkdrTts5",
 "name": "Lowell Sanders at Laugh Factory Las Vegas",
 "date": "2027-02-06",
@@ -34094,6 +34463,28 @@
 },
 {
 "city": "LAS",
+"id": "G5ezZ_9ClJORg",
+"name": "Steve Falcon",
+"date": "2027-02-07",
+"time": "21:30",
+"status": "offsale",
+"venue": "Underground Theater at MGM Grand",
+"venueCity": "Las Vegas",
+"state": "NV",
+"address": "3799 Las Vegas Blvd South",
+"lat": 36.10226,
+"lng": -115.167991,
+"url": "https://www.ticketmaster.com/steve-falcon-las-vegas-nevada-02-07-2027/event/2E006573AB9A0BF5",
+"priceMin": null,
+"priceMax": null,
+"subGenre": "Comedy",
+"attractions": [
+"Steve Falcon"
+],
+"ageRestricted": false
+},
+{
+"city": "LAS",
 "id": "1AyZk4FGkdLeys2",
 "name": "Lowell Sanders at Laugh Factory Las Vegas",
 "date": "2027-02-07",
@@ -34112,6 +34503,164 @@
 "attractions": [
 "Laugh Factory Las Vegas",
 "Lowell Sanders"
+],
+"ageRestricted": false
+},
+{
+"city": "LAS",
+"id": "1Ad0Z_4GkBchhdt",
+"name": "Comedy Cellar (Las Vegas)",
+"date": "2027-02-08",
+"time": "19:00",
+"status": "onsale",
+"venue": "Comedy Cellar at Rio Las Vegas",
+"venueCity": "Las Vegas",
+"state": "NV",
+"address": "3700 W Flamingo Rd",
+"lat": 36.117575,
+"lng": -115.187717,
+"url": "https://www.ticketmaster.com/comedy-cellar-las-vegas-las-vegas-nevada-02-08-2027/event/3900655EAD6DB0E9",
+"priceMin": null,
+"priceMax": null,
+"subGenre": "Comedy",
+"attractions": [
+"Comedy Cellar (Las Vegas)"
+],
+"ageRestricted": false
+},
+{
+"city": "LAS",
+"id": "1AyZk4VGkdA2pZ5",
+"name": "Josh Wolf at Jimmy Kimmel's Comedy Club",
+"date": "2027-02-08",
+"time": "19:30",
+"status": "onsale",
+"venue": "Jimmy Kimmel's Comedy Club",
+"venueCity": "Las Vegas",
+"state": "NV",
+"address": "3545 S Las Vegas Blvd",
+"lat": 36.11793,
+"lng": -115.171531,
+"url": "https://www.ticketmaster.com/josh-wolf-at-jimmy-kimmels-comedy-las-vegas-nevada-02-08-2027/event/39006574C53D600B",
+"priceMin": null,
+"priceMax": null,
+"subGenre": "Comedy",
+"attractions": [
+"Josh Wolf",
+"Jimmy Kimmel's Comedy Club - Las Vegas"
+],
+"ageRestricted": false
+},
+{
+"city": "LAS",
+"id": "G5ezZ_KUBR7nO",
+"name": "Tape Face",
+"date": "2027-02-08",
+"time": "19:30",
+"status": "onsale",
+"venue": "Underground Theater at MGM Grand",
+"venueCity": "Las Vegas",
+"state": "NV",
+"address": "3799 Las Vegas Blvd South",
+"lat": 36.10226,
+"lng": -115.167991,
+"url": "https://www.ticketmaster.com/tape-face-las-vegas-nevada-02-08-2027/event/2E00653DBABC4AA0",
+"priceMin": null,
+"priceMax": null,
+"subGenre": "Comedy",
+"attractions": [
+"Tape Face"
+],
+"ageRestricted": false
+},
+{
+"city": "LAS",
+"id": "G5ezZ_fQbzSqH",
+"name": "BGCC: Brad Garrett with Saem Fedele",
+"date": "2027-02-08",
+"time": "20:00",
+"status": "onsale",
+"venue": "Brad Garrett's Comedy Club",
+"venueCity": "Las Vegas",
+"state": "NV",
+"address": "3799 Las Vegas Blvd South Las Vegas",
+"lat": 36.102906,
+"lng": -115.168696,
+"url": "https://www.ticketmaster.com/bgcc-brad-garrett-with-saem-fedele-las-vegas-nevada-02-08-2027/event/2E00654698E3377C",
+"priceMin": null,
+"priceMax": null,
+"subGenre": "Comedy",
+"attractions": [
+"Brad Garrett's Comedy Club",
+"Brad Garrett",
+"Sam Fedele"
+],
+"ageRestricted": false
+},
+{
+"city": "LAS",
+"id": "1AyZk4FGkdL7aso",
+"name": "Laugh Factory Las Vegas",
+"date": "2027-02-08",
+"time": "20:30",
+"status": "onsale",
+"venue": "Laugh Factory at Horseshoe Las Vegas",
+"venueCity": "Las Vegas",
+"state": "NV",
+"address": "3645 Las Vegas Blvd. South",
+"lat": 36.11376452,
+"lng": -115.16889906,
+"url": "https://www.ticketmaster.com/laugh-factory-las-vegas-las-vegas-nevada-02-08-2027/event/39006548DF109C51",
+"priceMin": null,
+"priceMax": null,
+"subGenre": "Comedy",
+"attractions": [
+"Laugh Factory Las Vegas"
+],
+"ageRestricted": false
+},
+{
+"city": "LAS",
+"id": "1kC8vPj6GA1wv70",
+"name": "Luenell at Jimmy Kimmel's Comedy Club",
+"date": "2027-02-08",
+"time": "21:30",
+"status": "onsale",
+"venue": "Jimmy Kimmel's Comedy Club",
+"venueCity": "Las Vegas",
+"state": "NV",
+"address": "3545 S Las Vegas Blvd",
+"lat": 36.11793,
+"lng": -115.171531,
+"url": "https://www.ticketmaster.com/luenell-at-jimmy-kimmels-comedy-club-las-vegas-nevada-02-08-2027/event/390065707AC81124",
+"priceMin": null,
+"priceMax": null,
+"subGenre": "Comedy",
+"attractions": [
+"Luenell",
+"Jimmy Kimmel's Comedy Club - Las Vegas"
+],
+"ageRestricted": false
+},
+{
+"city": "LAS",
+"id": "1Ad0Z_4GkBcjldS",
+"name": "Comedy Cellar (Las Vegas)",
+"date": "2027-02-08",
+"time": "21:30",
+"status": "onsale",
+"venue": "Comedy Cellar at Rio Las Vegas",
+"venueCity": "Las Vegas",
+"state": "NV",
+"address": "3700 W Flamingo Rd",
+"lat": 36.117575,
+"lng": -115.187717,
+"url": "https://www.ticketmaster.com/comedy-cellar-las-vegas-las-vegas-nevada-02-08-2027/event/3900655EAD72B0F3",
+"priceMin": null,
+"priceMax": null,
+"subGenre": "Comedy",
+"attractions": [
+"Comedy Cellar (Las Vegas)"
 ],
 "ageRestricted": false
 },
@@ -34453,7 +35002,7 @@
 "name": "Whindersson Nunes - Isso Definitivamente Não é um Culto",
 "date": "2026-12-13",
 "time": "19:00",
-"status": "rescheduled",
+"status": "cancelled",
 "venue": "Wells Hall at The Parker",
 "venueCity": "Ft Lauderdale",
 "state": "FL",
@@ -36625,29 +37174,6 @@
 },
 {
 "city": "NYC",
-"id": "1AdZZ_KGksAOdz8",
-"name": "Stamptown",
-"date": "2026-11-30",
-"time": "20:00",
-"status": "onsale",
-"venue": "The Bell House",
-"venueCity": "Brooklyn",
-"state": "NY",
-"address": "149 7th Street",
-"lat": 40.67373,
-"lng": -73.99156,
-"url": "https://www.ticketmaster.com/stamptown-brooklyn-new-york-11-30-2026/event/3000653C45803E10",
-"priceMin": null,
-"priceMax": null,
-"subGenre": "Comedy",
-"attractions": [
-"Stamptown",
-"Zach Zucker"
-],
-"ageRestricted": false
-},
-{
-"city": "NYC",
 "id": "1AdZZ_KGksAJKzs",
 "name": "Stamptown",
 "date": "2026-12-01",
@@ -36672,7 +37198,7 @@
 {
 "city": "NYC",
 "id": "rZ7HnEZ1Af8g80",
-"name": "Usual Suspects ft. Nathan Macintosh, Sienna Hubert Ross, Shane Torres, Jilberto Soto, Damien Lemon, and more!",
+"name": "Usual Suspects ft. Nathan Macintosh, Sienna Hubert Ross, Shane Torres, Sureni Weerasekera, Jilberto Soto, and Damien Lemon",
 "date": "2026-12-02",
 "time": "19:00",
 "status": "onsale",
@@ -36683,8 +37209,8 @@
 "lat": 40.7207511,
 "lng": -73.959998,
 "url": "https://www.ticketweb.com/event/usual-suspects-ft-nathan-macintosh-brooklyn-improv-the-lab-tickets/14435424",
-"priceMin": 14.78,
-"priceMax": 14.78,
+"priceMin": 13.75,
+"priceMax": 13.75,
 "subGenre": "Comedy",
 "attractions": [
 "Nathan MacIntosh",
@@ -36761,7 +37287,7 @@
 {
 "city": "NYC",
 "id": "rZ7HnEZ1Af8gCf",
-"name": "Usual Suspects ft. Conor Janda, Daniela Mora, Ismo, TaTa Sherise, Natalie Cuomo, and Harshil Shukla",
+"name": "Usual Suspects ft. TaTa Sherise, Ismo, Natalie Cuomo, Daniela Mora, Conor Janda, and Harshil Shukla",
 "date": "2026-12-03",
 "time": "19:00",
 "status": "onsale",
@@ -36771,9 +37297,9 @@
 "address": "64 N 9th St",
 "lat": 40.7207511,
 "lng": -73.959998,
-"url": "https://www.ticketweb.com/event/usual-suspects-ft-conor-janda-brooklyn-improv-the-main-room-tickets/14435394",
-"priceMin": 15.81,
-"priceMax": 15.81,
+"url": "https://www.ticketweb.com/event/usual-suspects-ft-tata-sherise-brooklyn-improv-the-main-room-tickets/14435394",
+"priceMin": 14.78,
+"priceMax": 14.78,
 "subGenre": "Comedy",
 "attractions": [
 "Ismo Leikola",
@@ -37079,8 +37605,8 @@
 "lat": 40.7207511,
 "lng": -73.959998,
 "url": "https://www.ticketweb.com/event/live-from-brooklyn-comedy-showcase-brooklyn-improv-the-lab-tickets/14435344",
-"priceMin": 15.81,
-"priceMax": 15.81,
+"priceMin": 13.75,
+"priceMax": 13.75,
 "subGenre": "Comedy",
 "attractions": [
 "Monroe Martin"
@@ -37238,6 +37764,28 @@
 "subGenre": "Comedy",
 "attractions": [
 "Becca Bastos"
+],
+"ageRestricted": false
+},
+{
+"city": "NYC",
+"id": "rZ7HnEZ1A4vgGN",
+"name": "The Sunday Reset ft. Reg Thomas, Nico Carney, Ayanna Dookie, Elle Orlando, and Chris Renois",
+"date": "2026-12-06",
+"time": "19:00",
+"status": "onsale",
+"venue": "Brooklyn Improv (The Main Room)",
+"venueCity": "Brooklyn",
+"state": "NY",
+"address": "64 N 9th St",
+"lat": 40.7207511,
+"lng": -73.959998,
+"url": "https://www.ticketweb.com/event/the-sunday-reset-ft-reg-brooklyn-improv-the-main-room-tickets/15075323",
+"priceMin": 20.37,
+"priceMax": 20.37,
+"subGenre": "Comedy",
+"attractions": [
+"Reg Thomas"
 ],
 "ageRestricted": false
 },
@@ -39777,6 +40325,28 @@
 "attractions": [
 "Stamptown",
 "Zach Zucker"
+],
+"ageRestricted": false
+},
+{
+"city": "NYC",
+"id": "1AdZZ_9GkBMJVAp",
+"name": "Geoffrey Asmus",
+"date": "2027-01-28",
+"time": "19:00",
+"status": "onsale",
+"venue": "The Bell House",
+"venueCity": "Brooklyn",
+"state": "NY",
+"address": "149 7th Street",
+"lat": 40.67373,
+"lng": -73.99156,
+"url": "https://www.ticketmaster.com/geoffrey-asmus-brooklyn-new-york-01-28-2027/event/3000657EB79B4156",
+"priceMin": null,
+"priceMax": null,
+"subGenre": "Comedy",
+"attractions": [
+"Geoffrey Asmus"
 ],
 "ageRestricted": false
 },
@@ -45907,51 +46477,6 @@
 },
 {
 "city": "SFO",
-"id": "G5vYZ_dlK5x3Y",
-"name": "Steve Hofstetter",
-"date": "2026-11-30",
-"time": "19:30",
-"status": "onsale",
-"venue": "Cobb's Comedy Club",
-"venueCity": "San Francisco",
-"state": "CA",
-"address": "915 Columbus Avenue ",
-"lat": 37.802909,
-"lng": -122.414217,
-"url": "https://www.ticketmaster.com/steve-hofstetter-san-francisco-california-11-30-2026/event/1C00643AD32E24B0",
-"priceMin": null,
-"priceMax": null,
-"subGenre": "Comedy",
-"attractions": [
-"Steve Hofstetter"
-],
-"ageRestricted": false
-},
-{
-"city": "SFO",
-"id": "Z7r9jZ1AAe4Q7",
-"name": "A John Waters Christmas (21 and Over)",
-"date": "2026-11-30",
-"time": "20:00",
-"status": "onsale",
-"venue": "Great American Music Hall",
-"venueCity": "San Francisco",
-"state": "CA",
-"address": "850 O'Farrell St.",
-"lat": 37.793301,
-"lng": -122.421204,
-"url": "https://www.ticketmaster.com/event/Z7r9jZ1AAe4Q7",
-"priceMin": null,
-"priceMax": null,
-"subGenre": "Comedy",
-"attractions": [
-"A John Waters Christmas",
-"John Waters"
-],
-"ageRestricted": false
-},
-{
-"city": "SFO",
 "id": "G5vYZ_GEupz4g",
 "name": "Frankie Marcos",
 "date": "2026-12-01",
@@ -46145,28 +46670,6 @@
 "subGenre": "Comedy",
 "attractions": [
 "Kyle Kinane"
-],
-"ageRestricted": false
-},
-{
-"city": "SFO",
-"id": "G5vYZ_fjP-L8G",
-"name": "E-DI WOW Featuring Ai Ai Delas Alas with Flipside & Friends",
-"date": "2026-12-04",
-"time": "19:00",
-"status": "onsale",
-"venue": "Historic BAL Theatre",
-"venueCity": "San Leandro",
-"state": "CA",
-"address": "14808 E 14th Street",
-"lat": 37.708592,
-"lng": -122.133066,
-"url": "https://www.ticketmaster.com/edi-wow-featuring-ai-ai-delas-san-leandro-california-12-04-2026/event/1C0065472585F40C",
-"priceMin": null,
-"priceMax": null,
-"subGenre": "Comedy",
-"attractions": [
-"Ai Ai Delas Alas"
 ],
 "ageRestricted": false
 },
