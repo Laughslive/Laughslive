@@ -69,6 +69,19 @@ def main():
             if page >= pg.get("totalPages", 0) or (page + 1) * 200 > 1000:
                 break
         print(f"{code}: {n} events")
+    # Owner's rule: never drop a future show just because this fetch didn't return it
+    # (API paging caps, hiccups). Carry forward earlier events that haven't happened yet;
+    # only cancelled/postponed ones (marked by Ticketmaster) are dropped, in merge_ticketmaster.
+    today = (now - datetime.timedelta(hours=5)).date().isoformat()  # Eastern-ish "today"
+    kept = 0
+    try:
+        prev = json.load(open("data/ticketmaster.json", encoding="utf-8")).get("events", [])
+    except (OSError, ValueError):
+        prev = []
+    for e in prev:
+        if e.get("id") not in seen and (e.get("date") or "") >= today:
+            seen.add(e["id"]); out.append(e); kept += 1
+    print(f"carried forward {kept} future events not returned this time")
     out.sort(key=lambda x: (x["city"], x["date"], x["time"]))
     os.makedirs("data", exist_ok=True)
     with open("data/ticketmaster.json", "w") as f:

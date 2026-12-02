@@ -5972,6 +5972,26 @@
 },
 {
 "city": "DFW",
+"id": "1Ae0Z_8GkRlm-MH",
+"name": "Jose ÂHoozayâ Velasquez",
+"date": "2026-12-06",
+"time": "20:30",
+"status": "onsale",
+"venue": "Arlington Improv",
+"venueCity": "Arlington",
+"state": "TX",
+"address": "309 Curtis Mathes Way #147",
+"lat": 32.68074,
+"lng": -97.107349,
+"url": "https://www.ticketweb.com/event/jose-hoozay-velasquez-arlington-improv-tickets/15029593?REFERRAL_ID=tmfeed",
+"priceMin": null,
+"priceMax": null,
+"subGenre": "Comedy",
+"attractions": [],
+"ageRestricted": false
+},
+{
+"city": "DFW",
 "id": "1Ae0Z_9GkzU-oK5",
 "name": "Test Your Mic",
 "date": "2026-12-09",
@@ -46670,6 +46690,28 @@
 "subGenre": "Comedy",
 "attractions": [
 "Kyle Kinane"
+],
+"ageRestricted": false
+},
+{
+"city": "SFO",
+"id": "G5vYZ_fjP-L8G",
+"name": "E-DI WOW Featuring Ai Ai Delas Alas with Flipside & Friends",
+"date": "2026-12-04",
+"time": "19:00",
+"status": "onsale",
+"venue": "Historic BAL Theatre",
+"venueCity": "San Leandro",
+"state": "CA",
+"address": "14808 E 14th Street",
+"lat": 37.708592,
+"lng": -122.133066,
+"url": "https://www.ticketmaster.com/edi-wow-featuring-ai-ai-delas-san-leandro-california-12-04-2026/event/1C0065472585F40C",
+"priceMin": null,
+"priceMax": null,
+"subGenre": "Comedy",
+"attractions": [
+"Ai Ai Delas Alas"
 ],
 "ageRestricted": false
 },
