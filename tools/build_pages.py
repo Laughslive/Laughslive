@@ -68,6 +68,9 @@ console.log(JSON.stringify(out));
         os.unlink(path)
 
 def fmt_when(d, t):
+    if not t:
+        dt = datetime.datetime.strptime(d, "%Y-%m-%d")
+        return dt.strftime("%a, %b ") + str(dt.day) + " · time TBA"
     dt = datetime.datetime.strptime(d + " " + t, "%Y-%m-%d %H:%M")
     return dt.strftime("%a, %b ") + str(dt.day) + " · " + dt.strftime("%I:%M %p").lstrip("0")
 
