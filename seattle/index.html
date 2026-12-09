@@ -488,6 +488,10 @@ const V={
  masonicsf:{n:"The Masonic",area:"Nob Hill",b:"San Francisco",c:"SFO",lat:37.7912,lng:-122.4130},
  terracelb:{n:"Terrace Theater",area:"Long Beach Convention Center",b:"Long Beach",c:"LA",lat:33.7647,lng:-118.1889},
  capitolwv:{n:"The Capitol Theatre",area:"Downtown",b:"Wheeling, WV",c:"PIT",lat:40.0679,lng:-80.7232},
+ grandwilm:{n:"The Grand Opera House",area:"818 N Market St",b:"Wilmington, DE",c:"PHL",lat:39.7437,lng:-75.5487},
+ shutheatre:{n:"SHU Community Theatre",area:"1420 Post Rd",b:"Fairfield, CT",c:"NHV",lat:41.1428,lng:-73.2563},
+ kimballwmb:{n:"Kimball Theatre",area:"Merchants Square",b:"Williamsburg, VA",c:"ORF",lat:37.2710,lng:-76.7050},
+ comedyvault:{n:"The Comedy Vault",area:"18 E Wilson St",b:"Batavia, IL",c:"CHI",lat:41.8497,lng:-88.3098},
 // <tm-venues>  (added automatically from the Ticketmaster feed; rebuilt each update)
  tm_tabernacle_presented_by_ithi:{n:"Tabernacle Presented by iTHINK Financial",area:"Atlanta",b:"GA",c:"ATL",lat:33.7587,lng:-84.3914},
  tm_coca_cola_roxy:{n:"Coca-Cola Roxy",area:"Atlanta",b:"GA",c:"ATL",lat:33.8902,lng:-84.4697},
@@ -671,6 +675,10 @@ for(const k in V)V[k].c??=(V[k].b==="Philadelphia"?"PHL":"NYC");
 // Venues' own websites / box offices. Ticket buttons use these instead of
 // listing or resale sites whenever a show's link points at one of those.
 const SITES={
+ comedyvault:"https://www.comedyvaultbatavia.com/",
+ kimballwmb:"https://www.colonialwilliamsburg.org/",
+ shutheatre:"https://www.shucommunitytheatre.org/",
+ grandwilm:"https://www.thegrandwilmington.org/",
  terracelb:"https://www.longbeachcc.com/",
  masonicsf:"https://sfmasonic.com/",
  wylie:"https://www.livenation.com/en-ca/venue/KovZ917AYrv/citizens-live-at-the-wylie-events",
@@ -866,6 +874,8 @@ const U={
 const S="Stand-up",I="Improv & sketch",P="Live podcast & talk";
 // [date, time(24h), title, performers, venue, type, url, price, flags]
 const RAW=[
+ ["2026-12-11","19:00","Jerry Seinfeld","Jerry Seinfeld","beacon",S,"https://www.ticketmaster.com/event/3B0064A5D6D75C37",null],
+ ["2027-05-07","20:00","Tom Papa","Tom Papa","tarrytown",S,"https://tickets.tarrytownmusichall.org/eventperformances.asp?evt=3310",null],
  ["2027-01-26","19:30","That's Messed Up LIVE!","","bell",P,"https://www.ticketmaster.com/thats-messed-up-live-brooklyn-new-york-01-26-2027/event/3000653B18A397BB",null],
  ["2026-12-16","20:00","The Moth StorySLAM","","bell",P,"https://www.ticketmaster.com/the-moth-storyslam-brooklyn-new-york-12-16-2026/event/300064BB208DEB87",null],
  ["2027-01-15","19:00","Jeff Dye","Jeff Dye","unclevinniesfh",S,"https://ci.ovationtix.com/35774/production/1293067",null],
@@ -1011,7 +1021,7 @@ const RAW=[
  ["2027-03-07","19:00","Saaniya Abbas: Hellarious","Saaniya Abbas","bananas",S,"https://www.bananascomedyclub.com/events/144562",null],
  ["2027-05-20","19:00","Karen Rontowski","Karen Rontowski","bananas",S,"https://www.bananascomedyclub.com/events/145330",null],
  ["2027-01-30","19:00|21:30","Brendan Sagalow","Brendan Sagalow","bananas",S,"https://www.bananascomedyclub.com/events/146708",null],
- ["2027-01-29","19:00|21:30","Brendan Sagalow","Brendan Sagalow","bananas",S,"https://www.bananascomedyclub.com/events/146708",null],
+ ["2027-01-29","19:00|21:15","Brendan Sagalow","Brendan Sagalow","bananas",S,"https://www.bananascomedyclub.com/events/146708",null],
  ["2026-12-11","19:00","Jerry Seinfeld","Jerry Seinfeld","beacon",S,U.ln],
  ["2026-12-13","19:30","John Oliver & Seth Meyers","John Oliver, Seth Meyers","beacon",S,U.oliver],
  ["2026-12-15","19:30","Trevor Noah","Trevor Noah","beacon",S,U.noah],
@@ -1203,6 +1213,7 @@ const RAW=[
  ["2027-01-16","19:00","Jim Florentine","Jim Florentine","governors",S,"https://govs.govs.com/shows/385974",null],
  ["2027-01-17","19:00","Sunday Night Funnies","","governors",S,"https://govs.govs.com/shows/387869",null],
  // Philadelphia
+ ["2027-04-02","20:00","Tom Papa","Tom Papa","grandwilm",S,"https://tickets.thegrandwilmington.org/9642/9643",null],
  ["2027-04-07","19:30","John Achkar: FEENA NEHKE?","John Achkar","helium",S,"https://philadelphia-heliumcomedy-com.seatengine.com/events/147862",null],
  ["2027-04-14","19:30","Maggie Hughes DePalo","Maggie Hughes DePalo","helium",S,"https://philadelphia-heliumcomedy-com.seatengine.com/events/146271",null],
  ["2027-04-15","19:30","JIMBO's JOAN! Can We Laugh?! Tour (A Parody)","Jimbo","helium",S,"https://philadelphia-heliumcomedy-com.seatengine.com/events/147787",null],
@@ -1990,6 +2001,11 @@ const RAW=[
  ["2027-04-01","19:00","Grace and Mamrie: This Might Get Weird","Grace and Mamrie","empire",S,"https://empirecomedyme.com/show/grace-and-mamrie-present-this-might-get-weird",null,["21"]],
  ["2027-04-04","18:00","Eddie Pepitone","Eddie Pepitone","empire",S,"https://empirecomedyme.com/show/eddie-pepitone",null,["21"]],
  // Chicago
+ ["2027-01-09","21:30","Brendan Sagalow","Brendan Sagalow","comedyvault",S,"https://www.comedyvaultbatavia.com/shows/398762",null],
+ ["2027-01-09","19:00","Brendan Sagalow","Brendan Sagalow","comedyvault",S,"https://www.comedyvaultbatavia.com/shows/398760",null],
+ ["2027-01-08","21:30","Brendan Sagalow","Brendan Sagalow","comedyvault",S,"https://www.comedyvaultbatavia.com/shows/398761",null],
+ ["2027-01-08","19:00","Brendan Sagalow","Brendan Sagalow","comedyvault",S,"https://www.comedyvaultbatavia.com/shows/398759",null],
+ ["2027-01-07","19:30","Brendan Sagalow","Brendan Sagalow","comedyvault",S,"https://www.comedyvaultbatavia.com/shows/398758",null],
  ["2026-12-11","21:30","Marcus D. Wiley","Marcus D. Wiley","chimprov",S,"https://www.ticketweb.com/event/marcus-d-wiley-chicago-improv-tickets/14986133?pl=chicagoimprov&REFID=chicagoWP","$33.14+"],
  ["2026-12-12","21:30","Marcus D. Wiley","Marcus D. Wiley","chimprov",S,"https://www.ticketweb.com/event/marcus-d-wiley-chicago-improv-tickets/14986153?pl=chicagoimprov&REFID=chicagoWP","$33.14+"],
  ["2026-12-18","21:30","Natasha Leggero","Natasha Leggero","chimprov",S,"https://www.ticketweb.com/event/natasha-leggero-chicago-improv-tickets/14271864?pl=chicagoimprov&REFID=chicagoWP","$33.14+"],
@@ -2379,6 +2395,7 @@ const RAW=[
  ["2027-02-26","19:00|21:45","Geoffrey Asmus","Geoffrey Asmus","fbric",S,"https://richmond.funnybone.com/events/category/series/geoffrey-asmus/richmond-funny-bone-comedy-club/","$39",["21"]],
  ["2027-02-27","18:30|21:15","Geoffrey Asmus","Geoffrey Asmus","fbric",S,"https://richmond.funnybone.com/events/category/series/geoffrey-asmus/richmond-funny-bone-comedy-club/","$39",["21"]],
  // Norfolk & Virginia Beach
+ ["2027-03-27","20:00","Tom Papa (Ampersand Arts Festival)","Tom Papa","kimballwmb",S,"https://avadventure.ticketsauce.com/e/2027-ampersand-festival",null],
  ["2027-02-20","19:00","Jim Gaffigan: Still Fighting It","Jim Gaffigan","riversportsmouth",S,"https://theater.guide/events/jim-gaffigan/",null],
  ["2027-05-09","19:00","Tom Segura: Preposterous","Tom Segura","domevb",S,"https://www.ticketmaster.com/tom-segura-preposterous-virginia-beach-virginia-05-09-2027/event/01006537B29D5C5A",null],
  ["2027-05-14","19:00","Killers of Kill Tony","Killers of Kill Tony","harrisonopera",S,"https://www.ticketmaster.com/killers-of-kill-tony-norfolk-virginia-05-14-2027/event/01006557C5CA2049",null],
@@ -2424,6 +2441,7 @@ const RAW=[
  ["2027-02-27","18:30|21:30","Marlon Wayans","Marlon Wayans","fbvb",S,"https://www.etix.com/ticket/p/48806830/marlon-wayans-virginia-beach-funny-bone-comedy-club-virginia-beach?partner_id=100","$60–70",["21"]],
  ["2027-02-28","18:00","Marlon Wayans","Marlon Wayans","fbvb",S,"https://www.etix.com/ticket/p/33960960/marlon-wayans-virginia-beach-funny-bone-comedy-club-virginia-beach?partner_id=100","$60–70",["21"]],
  // Hartford
+ ["2027-07-24","20:00","Jerry Seinfeld","Jerry Seinfeld","foxwoods",S,"https://www.ticketmaster.com/jerry-seinfeld-mashantucket-connecticut-07-24-2027/event/1D0065790A1E4BA7",null],
  ["2026-12-10","19:00","Eric André: Subtle","Eric André","fbhfd",S,"https://hartford.funnybone.com/events/category/series/eric-andre-subtle/hartford-funny-bone/","$48–65",["21"]],
  ["2026-12-11","19:00|21:30","Eric André: Subtle","Eric André","fbhfd",S,"https://hartford.funnybone.com/events/category/series/eric-andre-subtle/hartford-funny-bone/","$48–65",["21"]],
  ["2026-12-12","18:30","Eric André: Subtle","Eric André","fbhfd",S,"https://www.etix.com/ticket/p/90666999/eric-andr%C3%A9subtle-manchester-funny-bone-comedy-club-hartford?partner_id=100","$48–65",["21","out"]],
@@ -2476,6 +2494,7 @@ const RAW=[
  ["2026-12-31","19:00","NYE Comedy at Brew Ha Ha at River (dinner show)","","brewhaha",S,"https://www.comedycraftbeer.com/events/river2026early","$101.50"],
  ["2026-12-31","22:00","NYE Comedy at Brew Ha Ha at River","","brewhaha",S,"https://www.comedycraftbeer.com/events/river2026late","$66.50"],
  // New Haven & shoreline
+ ["2027-05-15","18:00|20:30","Tom Papa","Tom Papa","shutheatre",S,"http://shucommunitytheatre.showare.com/TomPapa",null],
  ["2027-02-28","20:00","Brian Regan","Brian Regan","collegest",S,"https://www.eventbrite.com/e/brian-regan-tickets-2000657087204",null],
  ["2026-12-11","19:30","Comedy Night at Water's Edge","Comedy Craft Beer","watersedge",S,U.ccb,"$25",["21"]],
  ["2026-12-18","19:30","Comedy Night at Water's Edge","Comedy Craft Beer","watersedge",S,"https://watersedgeresortandspa.com/events/category/comedy-at-the-edge/",null,["21"]],
