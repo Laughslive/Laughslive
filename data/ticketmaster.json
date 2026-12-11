@@ -1,5 +1,5 @@
 {
-"fetched": "2026-12-10T00:04:54+00:00",
+"fetched": "2026-12-11T02:36:39+00:00",
 "source": "Ticketmaster Discovery API",
 "events": [
 {
@@ -639,6 +639,50 @@
 "subGenre": "Comedy",
 "attractions": [
 "Georgie Carroll"
+],
+"ageRestricted": false
+},
+{
+"city": "AUS",
+"id": "G5dIZ_4Rqlski",
+"name": "Tim Dillon",
+"date": "2027-02-18",
+"time": "19:00",
+"status": "onsale",
+"venue": "Austin City Limits Live at The Moody Theater",
+"venueCity": "Austin",
+"state": "TX",
+"address": "310 Willie Nelson Boulevard",
+"lat": 30.26536691,
+"lng": -97.7471222,
+"url": "https://www.axs.com/events/1680072/tim-dillon-tickets?skin=acllive",
+"priceMin": null,
+"priceMax": null,
+"subGenre": "Comedy",
+"attractions": [
+"Tim Dillon"
+],
+"ageRestricted": false
+},
+{
+"city": "AUS",
+"id": "G5dIZ_GEpQod_",
+"name": "Puppers Presents Letterkenny Live",
+"date": "2027-02-18",
+"time": "19:30",
+"status": "cancelled",
+"venue": "H-E-B Center at Cedar Park",
+"venueCity": "Cedar Park",
+"state": "TX",
+"address": "2100 Avenue of the Stars",
+"lat": 30.54174064,
+"lng": -97.81977887,
+"url": "https://www.ticketmaster.com/puppers-presents-letterkenny-live-cedar-park-texas-02-18-2027/event/3A0064C9D66910D9",
+"priceMin": null,
+"priceMax": null,
+"subGenre": "Comedy",
+"attractions": [
+"Letterkenny"
 ],
 "ageRestricted": false
 },
@@ -2910,6 +2954,28 @@
 "ageRestricted": false
 },
 {
+"city": "BOS",
+"id": "vv1AvZkpvGkec1_No",
+"name": "OFF BOOK - THE IMPROVISED MUSICAL",
+"date": "2027-02-18",
+"time": "19:30",
+"status": "onsale",
+"venue": "The Wilbur",
+"venueCity": "Boston",
+"state": "MA",
+"address": "246 Tremont St.",
+"lat": 42.3504843,
+"lng": -71.065086,
+"url": "https://www.ticketmaster.com/off-book-the-improvised-musical-boston-massachusetts-02-18-2027/event/01006581AD2998D1",
+"priceMin": null,
+"priceMax": null,
+"subGenre": "Comedy",
+"attractions": [
+"Off Book: The Improvised Musical"
+],
+"ageRestricted": false
+},
+{
 "city": "CHI",
 "id": "vv1A7Zkf_GkdKJ-CD",
 "name": "Chicago Comedy Club",
@@ -3301,6 +3367,26 @@
 "attractions": [
 "Dean Edwards"
 ],
+"ageRestricted": false
+},
+{
+"city": "CHI",
+"id": "1Ae0Z_bGklJL-03",
+"name": "Ha/Ha To Hell - the Hottest Dark Comedy Show",
+"date": "2026-12-26",
+"time": "22:30",
+"status": "onsale",
+"venue": "Reggies Bananna's Shack ",
+"venueCity": "Chicago",
+"state": "IL",
+"address": "2105 South State Street",
+"lat": 41.853865,
+"lng": -87.626767,
+"url": "https://www.ticketweb.com/event/haha-to-hell-reggies-banannas-shack-tickets/15105313?REFERRAL_ID=tmfeed",
+"priceMin": null,
+"priceMax": null,
+"subGenre": "Comedy",
+"attractions": [],
 "ageRestricted": false
 },
 {
@@ -5152,6 +5238,28 @@
 },
 {
 "city": "DEN",
+"id": "rZ7HnEZ1A477PS",
+"name": "Mike Epps",
+"date": "2027-01-08",
+"time": "19:30",
+"status": "onsale",
+"venue": "Denver Improv",
+"venueCity": "Denver",
+"state": "CO",
+"address": "8246 E 49th Ave #1400",
+"lat": 39.782478,
+"lng": -104.89133,
+"url": "https://www.ticketweb.com/event/mike-epps-denver-improv-tickets/15104973",
+"priceMin": 83.16,
+"priceMax": 107.72,
+"subGenre": "Comedy",
+"attractions": [
+"Mike Epps"
+],
+"ageRestricted": false
+},
+{
+"city": "DEN",
 "id": "G5vzZ_pwjKfph",
 "name": "David Spade: I Got A Feel For It",
 "date": "2027-01-08",
@@ -5171,6 +5279,94 @@
 "David Spade"
 ],
 "ageRestricted": true
+},
+{
+"city": "DEN",
+"id": "rZ7HnEZ1A477JK",
+"name": "Mike Epps",
+"date": "2027-01-08",
+"time": "21:45",
+"status": "onsale",
+"venue": "Denver Improv",
+"venueCity": "Denver",
+"state": "CO",
+"address": "8246 E 49th Ave #1400",
+"lat": 39.782478,
+"lng": -104.89133,
+"url": "https://www.ticketweb.com/event/mike-epps-denver-improv-tickets/15104993",
+"priceMin": 83.16,
+"priceMax": 107.72,
+"subGenre": "Comedy",
+"attractions": [
+"Mike Epps"
+],
+"ageRestricted": false
+},
+{
+"city": "DEN",
+"id": "rZ7HnEZ1A477Jd",
+"name": "Mike Epps",
+"date": "2027-01-09",
+"time": "19:30",
+"status": "onsale",
+"venue": "Denver Improv",
+"venueCity": "Denver",
+"state": "CO",
+"address": "8246 E 49th Ave #1400",
+"lat": 39.782478,
+"lng": -104.89133,
+"url": "https://www.ticketweb.com/event/mike-epps-denver-improv-tickets/15104983",
+"priceMin": 83.16,
+"priceMax": 107.72,
+"subGenre": "Comedy",
+"attractions": [
+"Mike Epps"
+],
+"ageRestricted": false
+},
+{
+"city": "DEN",
+"id": "rZ7HnEZ1A47AZK",
+"name": "Mike Epps",
+"date": "2027-01-09",
+"time": "21:45",
+"status": "onsale",
+"venue": "Denver Improv",
+"venueCity": "Denver",
+"state": "CO",
+"address": "8246 E 49th Ave #1400",
+"lat": 39.782478,
+"lng": -104.89133,
+"url": "https://www.ticketweb.com/event/mike-epps-denver-improv-tickets/15105013",
+"priceMin": 83.16,
+"priceMax": 107.72,
+"subGenre": "Comedy",
+"attractions": [
+"Mike Epps"
+],
+"ageRestricted": false
+},
+{
+"city": "DEN",
+"id": "rZ7HnEZ1A47AZd",
+"name": "Mike Epps",
+"date": "2027-01-10",
+"time": "19:30",
+"status": "onsale",
+"venue": "Denver Improv",
+"venueCity": "Denver",
+"state": "CO",
+"address": "8246 E 49th Ave #1400",
+"lat": 39.782478,
+"lng": -104.89133,
+"url": "https://www.ticketweb.com/event/mike-epps-denver-improv-tickets/15105003",
+"priceMin": 83.16,
+"priceMax": 107.72,
+"subGenre": "Comedy",
+"attractions": [
+"Mike Epps"
+],
+"ageRestricted": false
 },
 {
 "city": "DEN",
@@ -5501,6 +5697,28 @@
 "Jimmy O. Yang"
 ],
 "ageRestricted": true
+},
+{
+"city": "DEN",
+"id": "G5vzZ_fBHQzRN",
+"name": "Anthony Jeselnik: Wrath of Man",
+"date": "2027-02-18",
+"time": "19:30",
+"status": "onsale",
+"venue": "Paramount Theatre",
+"venueCity": "Denver",
+"state": "CO",
+"address": "1621 Glenarm",
+"lat": 39.744362,
+"lng": -104.990271,
+"url": "https://www.ticketmaster.com/anthony-jeselnik-wrath-of-man-denver-colorado-02-18-2027/event/1E00654EBC6B8BE3",
+"priceMin": null,
+"priceMax": null,
+"subGenre": "Comedy",
+"attractions": [
+"Anthony Jeselnik"
+],
+"ageRestricted": false
 },
 {
 "city": "DET",
@@ -5903,48 +6121,6 @@
 "Desi Banks"
 ],
 "ageRestricted": true
-},
-{
-"city": "DFW",
-"id": "1Ae0Z_9GkzU-oK5",
-"name": "Test Your Mic",
-"date": "2026-12-09",
-"time": "18:30",
-"status": "onsale",
-"venue": "Arlington Improv",
-"venueCity": "Arlington",
-"state": "TX",
-"address": "309 Curtis Mathes Way #147",
-"lat": 32.68074,
-"lng": -97.107349,
-"url": "https://www.ticketweb.com/event/test-your-mic-arlington-improv-tickets/15045403?REFERRAL_ID=tmfeed",
-"priceMin": null,
-"priceMax": null,
-"subGenre": "Comedy",
-"attractions": [],
-"ageRestricted": false
-},
-{
-"city": "DFW",
-"id": "vvG1YZ_KKu8n57",
-"name": "J Valentino",
-"date": "2026-12-09",
-"time": "19:30",
-"status": "onsale",
-"venue": "Punch Line Irving",
-"venueCity": "Irving",
-"state": "TX",
-"address": "310 W Las Colinas Blvd., Suite 130",
-"lat": 32.86581,
-"lng": -96.93776,
-"url": "https://www.ticketmaster.com/j-valentino-irving-texas-12-09-2026/event/0C006534CD42A2C4",
-"priceMin": null,
-"priceMax": null,
-"subGenre": "Comedy",
-"attractions": [
-"J Valentino"
-],
-"ageRestricted": false
 },
 {
 "city": "DFW",
@@ -6932,6 +7108,28 @@
 },
 {
 "city": "DFW",
+"id": "1k18vP_oGAulYy_",
+"name": "Guy Torry",
+"date": "2026-12-27",
+"time": "18:00",
+"status": "onsale",
+"venue": "Arlington Improv",
+"venueCity": "Arlington",
+"state": "TX",
+"address": "309 Curtis Mathes Way #147",
+"lat": 32.68074,
+"lng": -97.107349,
+"url": "https://www.ticketweb.com/event/guy-torry-arlington-improv-tickets/14338894?REFERRAL_ID=tmfeed",
+"priceMin": null,
+"priceMax": null,
+"subGenre": "Comedy",
+"attractions": [
+"Guy Torry"
+],
+"ageRestricted": false
+},
+{
+"city": "DFW",
 "id": "vvG1YZ_oHfvVSb",
 "name": "LeMaire Lee",
 "date": "2026-12-27",
@@ -6954,32 +7152,10 @@
 },
 {
 "city": "DFW",
-"id": "1k18vP_oGAulYy_",
-"name": "Guy Torry",
-"date": "2026-12-27",
-"time": "19:00",
-"status": "onsale",
-"venue": "Arlington Improv",
-"venueCity": "Arlington",
-"state": "TX",
-"address": "309 Curtis Mathes Way #147",
-"lat": 32.68074,
-"lng": -97.107349,
-"url": "https://www.ticketweb.com/event/guy-torry-arlington-improv-tickets/14338894?REFERRAL_ID=tmfeed",
-"priceMin": null,
-"priceMax": null,
-"subGenre": "Comedy",
-"attractions": [
-"Guy Torry"
-],
-"ageRestricted": false
-},
-{
-"city": "DFW",
 "id": "1k18vP_oGAulYy5",
 "name": "Guy Torry",
 "date": "2026-12-27",
-"time": "21:30",
+"time": "20:30",
 "status": "onsale",
 "venue": "Arlington Improv",
 "venueCity": "Arlington",
@@ -7618,8 +7794,8 @@
 "lat": 32.95394,
 "lng": -96.82502,
 "url": "https://www.ticketweb.com/event/dl-hughley-addison-improv-tickets/14867613",
-"priceMin": 56.12,
-"priceMax": 445.46,
+"priceMin": 62.3,
+"priceMax": 494.9,
 "subGenre": "Comedy",
 "attractions": [
 "DL Hughley"
@@ -7704,8 +7880,8 @@
 "lat": 32.95394,
 "lng": -96.82502,
 "url": "https://www.ticketweb.com/event/dl-hughley-addison-improv-tickets/14867603",
-"priceMin": 56.12,
-"priceMax": 445.46,
+"priceMin": 62.3,
+"priceMax": 494.9,
 "subGenre": "Comedy",
 "attractions": [
 "DL Hughley"
@@ -8986,6 +9162,94 @@
 "ageRestricted": false
 },
 {
+"city": "DFW",
+"id": "vvG1YZ_bNi4DCX",
+"name": "The Spotlight: The Best Of DFW Comedy",
+"date": "2027-02-18",
+"time": "19:30",
+"status": "offsale",
+"venue": "Punch Line Irving",
+"venueCity": "Irving",
+"state": "TX",
+"address": "310 W Las Colinas Blvd., Suite 130",
+"lat": 32.86581,
+"lng": -96.93776,
+"url": "https://www.ticketmaster.com/the-spotlight-the-best-of-dfw-irving-texas-02-18-2027/event/0C006588EC57B3BE",
+"priceMin": null,
+"priceMax": null,
+"subGenre": "Comedy",
+"attractions": [
+"The Spotlight: The Best Of DFW Comedy"
+],
+"ageRestricted": false
+},
+{
+"city": "DFW",
+"id": "rZ7HnEZ1Af8437",
+"name": "Tony Rock",
+"date": "2027-02-18",
+"time": "19:30",
+"status": "onsale",
+"venue": "Addison Improv",
+"venueCity": "Addison",
+"state": "TX",
+"address": "4980 Beltline Road #250",
+"lat": 32.95394,
+"lng": -96.82502,
+"url": "https://www.ticketweb.com/event/tony-rock-addison-improv-tickets/14415484",
+"priceMin": 31.4,
+"priceMax": 260.06,
+"subGenre": "Comedy",
+"attractions": [
+"Tony Rock"
+],
+"ageRestricted": false
+},
+{
+"city": "DFW",
+"id": "1AtZk40Gkdiq8l1",
+"name": "Desi Banks",
+"date": "2027-02-18",
+"time": "19:30",
+"status": "onsale",
+"venue": "Arlington Improv",
+"venueCity": "Arlington",
+"state": "TX",
+"address": "309 Curtis Mathes Way #147",
+"lat": 32.68074,
+"lng": -97.107349,
+"url": "https://www.ticketweb.com/event/desi-banks-arlington-improv-tickets/14420234?REFERRAL_ID=tmfeed",
+"priceMin": null,
+"priceMax": null,
+"subGenre": "Comedy",
+"attractions": [
+"Desi Banks"
+],
+"ageRestricted": false
+},
+{
+"city": "DFW",
+"id": "vvG1YZ_K02a5f5",
+"name": "Bored Teachers: \"Is It Friday Yet?!\" Comedy Tour",
+"date": "2027-02-18",
+"time": "19:30",
+"status": "onsale",
+"venue": "Will Rogers Auditorium",
+"venueCity": "Fort Worth",
+"state": "TX",
+"address": "3401 W. Lancaster Ave.",
+"lat": 32.74571287,
+"lng": -97.36582138,
+"url": "https://www.ticketmaster.com/bored-teachers-is-it-friday-yet-fort-worth-texas-02-18-2027/event/0C0065390F24B50B",
+"priceMin": null,
+"priceMax": null,
+"subGenre": "Comedy",
+"attractions": [
+"Bored Teachers"
+],
+"ageRestricted": false
+},
+{
 "city": "HFD",
 "id": "vv177Z_3GkRfelcB",
 "name": "ROAR! Comedy: Justin Silva",
@@ -9640,48 +9904,6 @@
 "Courtney Maginnis",
 "Abbi Crutchfield"
 ],
-"ageRestricted": false
-},
-{
-"city": "HOU",
-"id": "G5dIZ_okDTgfj",
-"name": "Ola Dada",
-"date": "2026-12-09",
-"time": "19:30",
-"status": "onsale",
-"venue": "Punch Line Houston",
-"venueCity": "Houston",
-"state": "TX",
-"address": "1204 Caroline Street",
-"lat": 29.75338,
-"lng": -95.36397,
-"url": "https://www.ticketmaster.com/ola-dada-houston-texas-12-09-2026/event/3A006511BBFF551C",
-"priceMin": null,
-"priceMax": null,
-"subGenre": "Comedy",
-"attractions": [
-"Ola Dada"
-],
-"ageRestricted": false
-},
-{
-"city": "HOU",
-"id": "1718v0G6uZc8Ox8",
-"name": "Liz Faublas-Wallace",
-"date": "2026-12-09",
-"time": "20:00",
-"status": "onsale",
-"venue": "Houston Improv",
-"venueCity": "Houston",
-"state": "TX",
-"address": "7620 Katy Freeway, Ste. 455",
-"lat": 29.785454,
-"lng": -95.463962,
-"url": "https://www.ticketweb.com/event/liz-faublas-wallace-houston-improv-tickets/14202124?REFERRAL_ID=tmfeed",
-"priceMin": null,
-"priceMax": null,
-"subGenre": "Comedy",
-"attractions": [],
 "ageRestricted": false
 },
 {
@@ -12803,52 +13025,6 @@
 },
 {
 "city": "LA",
-"id": "rZ7HnEZ1Afa6-7",
-"name": "*JUST ADDED SUPRISE SPECIAL GUEST* Comedy Crush ft. Nikki Glaser, Iliza Shlesinger, Ron Funches, Justine Marino & Avery Pearson - 2 year Crush-ivrsary",
-"date": "2026-12-09",
-"time": "19:30",
-"status": "onsale",
-"venue": "Hollywood Improv (The Main Room) ",
-"venueCity": "Hollywood",
-"state": "CA",
-"address": "8162 Melrose Avenue",
-"lat": 34.083418,
-"lng": -118.366556,
-"url": "https://www.ticketweb.com/event/just-added-suprise-special-guest-hollywood-improv-the-main-room-tickets/14247844",
-"priceMin": 0.0,
-"priceMax": 0.0,
-"subGenre": "Comedy",
-"attractions": [
-"Nikki Glaser",
-"Iliza Shlesinger",
-"Ron Funches"
-],
-"ageRestricted": false
-},
-{
-"city": "LA",
-"id": "rZ7HnEZ1AfuFjV",
-"name": " Chinedu Unaka ",
-"date": "2026-12-09",
-"time": "20:00",
-"status": "onsale",
-"venue": "Brea Improv",
-"venueCity": "Brea",
-"state": "CA",
-"address": "180 S Brea Blvd",
-"lat": 33.919902,
-"lng": -117.897147,
-"url": "https://www.ticketweb.com/event/-chinedu-unaka-brea-improv-tickets/14348734",
-"priceMin": 31.14,
-"priceMax": 83.16,
-"subGenre": "Comedy",
-"attractions": [
-"Chinedu Unaka"
-],
-"ageRestricted": false
-},
-{
-"city": "LA",
 "id": "rZ7HnEZ1AfGJ00",
 "name": "Comedy Juice Featuring: Shang, Fumi Abe, Chris Millhouse, Melanie Iglesias and Celia Hervas",
 "date": "2026-12-10",
@@ -13250,7 +13426,7 @@
 {
 "city": "LA",
 "id": "rZ7HnEZ1A4eabS",
-"name": "Ali Wong: Work In Progress",
+"name": "Ali Wong: Work In Progress ft. Frankie Quinones",
 "date": "2026-12-12",
 "time": "19:30",
 "status": "onsale",
@@ -13261,11 +13437,12 @@
 "lat": 34.0834329,
 "lng": -118.367284,
 "url": "https://www.ticketweb.com/event/ali-wong-work-in-progress-hollywood-improv-the-lab-tickets/15089633",
-"priceMin": 85.99,
-"priceMax": 85.99,
+"priceMin": 0.0,
+"priceMax": 0.0,
 "subGenre": "Comedy",
 "attractions": [
-"Ali Wong"
+"Ali Wong",
+"Frankie Quinones"
 ],
 "ageRestricted": false
 },
@@ -13472,7 +13649,7 @@
 {
 "city": "LA",
 "id": "rZ7HnEZ1A4ekbd",
-"name": "Tonight at the Improv ft. Nikki Glaser, Donnell Rawlings, Kirk Fox, Erica Rhodes, Asif Ali, Gary Cannon and More TBA",
+"name": "Tonight at the Improv ft. Nikki Glaser, Shapel Lacey, Donnell Rawlings, Moshe Kasher, Kirk Fox, Erica Rhodes, Asif Ali, Gary Cannon and More TBA",
 "date": "2026-12-13",
 "time": "19:00",
 "status": "onsale",
@@ -13489,6 +13666,7 @@
 "attractions": [
 "Nikki Glaser",
 "Donnell Rawlings",
+"Moshe Kasher",
 "Kirk Fox",
 "Asif Ali",
 "Gary Cannon"
@@ -13498,7 +13676,7 @@
 {
 "city": "LA",
 "id": "rZ7HnEZ1AfPE-S",
-"name": "Ron Funches: Funchadelic",
+"name": "Ron Funches: Funchadelic ft. Babs Gray, Joey Cerone, Gabe Dinger",
 "date": "2026-12-13",
 "time": "19:00",
 "status": "onsale",
@@ -13508,7 +13686,7 @@
 "address": "8162 Melrose Avenue",
 "lat": 34.0834329,
 "lng": -118.367284,
-"url": "https://www.ticketweb.com/event/ron-funches-funchadelic-hollywood-improv-the-lab-tickets/14967873",
+"url": "https://www.ticketweb.com/event/ron-funches-funchadelic-ft-babs-hollywood-improv-the-lab-tickets/14967873",
 "priceMin": 34.49,
 "priceMax": 34.49,
 "subGenre": "Comedy",
@@ -13542,7 +13720,7 @@
 {
 "city": "LA",
 "id": "rZ7HnEZ1AfC7_7",
-"name": "Jess Hopkins & Friends ft. Jess Hopkins, Nikki Glaser, Andrew Santino, Anthony Jeselnik, Craig Robinson and more TBA",
+"name": "Jess Hopkins & Friends ft. Jess Hopkins, Nikki Glaser, Andrew Santino, Anthony Jeselnik, Adam Ray, Craig Robinson, Pat Regan and more TBA",
 "date": "2026-12-14",
 "time": "19:15",
 "status": "onsale",
@@ -13560,7 +13738,9 @@
 "Nikki Glaser",
 "Andrew Santino",
 "Anthony Jeselnik",
-"Craig Robinson"
+"Adam Ray",
+"Craig Robinson",
+"Pat Regan"
 ],
 "ageRestricted": false
 },
@@ -13957,7 +14137,7 @@
 "lat": 33.8139578,
 "lng": -117.5096982,
 "url": "https://www.ticketweb.com/event/eddie-ifft-corona-improv-tickets/14295094",
-"priceMin": 25.22,
+"priceMin": 5.0,
 "priceMax": 25.22,
 "subGenre": "Comedy",
 "attractions": [
@@ -14045,7 +14225,7 @@
 "lat": 33.8139578,
 "lng": -117.5096982,
 "url": "https://www.ticketweb.com/event/eddie-ifft-corona-improv-tickets/14295124",
-"priceMin": 25.22,
+"priceMin": 5.0,
 "priceMax": 25.22,
 "subGenre": "Comedy",
 "attractions": [
@@ -14089,7 +14269,7 @@
 "lat": 33.8139578,
 "lng": -117.5096982,
 "url": "https://www.ticketweb.com/event/eddie-ifft-corona-improv-tickets/14295114",
-"priceMin": 25.22,
+"priceMin": 5.0,
 "priceMax": 25.22,
 "subGenre": "Comedy",
 "attractions": [
@@ -14177,7 +14357,7 @@
 "lat": 33.8139578,
 "lng": -117.5096982,
 "url": "https://www.ticketweb.com/event/eddie-ifft-corona-improv-tickets/14295134",
-"priceMin": 25.22,
+"priceMin": 5.0,
 "priceMax": 25.22,
 "subGenre": "Comedy",
 "attractions": [
@@ -14353,7 +14533,7 @@
 "lat": 33.8139578,
 "lng": -117.5096982,
 "url": "https://www.ticketweb.com/event/eddie-ifft-corona-improv-tickets/14295104",
-"priceMin": 25.22,
+"priceMin": 5.0,
 "priceMax": 25.22,
 "subGenre": "Comedy",
 "attractions": [
@@ -14426,6 +14606,28 @@
 "Nikki Glaser",
 "Anthony Jeselnik",
 "Jay Leno"
+],
+"ageRestricted": false
+},
+{
+"city": "LA",
+"id": "rZ7HnEZ1AfoAq7",
+"name": "Comedy and Cocktails ft. Bill Devlin, Dwayne Perkins, Murray Valeriano, Michael Gelbart, Jamie Kaler, Jann Karam",
+"date": "2026-12-21",
+"time": "19:30",
+"status": "onsale",
+"venue": "Hollywood Improv (The Lab)",
+"venueCity": "Hollywood",
+"state": "CA",
+"address": "8162 Melrose Avenue",
+"lat": 34.0834329,
+"lng": -118.367284,
+"url": "https://www.ticketweb.com/event/comedy-and-cocktails-ft-bill-hollywood-improv-the-lab-tickets/14445744",
+"priceMin": 19.04,
+"priceMax": 19.04,
+"subGenre": "Comedy",
+"attractions": [
+"Dwayne Perkins"
 ],
 "ageRestricted": false
 },
@@ -14520,7 +14722,7 @@
 {
 "city": "LA",
 "id": "rZ7HnEZ1A4eZqK",
-"name": "Mark Hayes and Friends ft. Earthquake and more TBA",
+"name": "Mark Hayes and Friends ft. Nikki Glaser, Earthquake and more TBA",
 "date": "2026-12-22",
 "time": "21:30",
 "status": "onsale",
@@ -14535,6 +14737,7 @@
 "priceMax": 26.25,
 "subGenre": "Comedy",
 "attractions": [
+"Nikki Glaser",
 "Earthquake"
 ],
 "ageRestricted": false
@@ -15753,6 +15956,28 @@
 },
 {
 "city": "LA",
+"id": "rZ7HnEZ1A47k4S",
+"name": "Deon Cole: Does This Work?",
+"date": "2027-01-02",
+"time": "19:30",
+"status": "onsale",
+"venue": "Hollywood Improv (The Lab)",
+"venueCity": "Hollywood",
+"state": "CA",
+"address": "8162 Melrose Avenue",
+"lat": 34.0834329,
+"lng": -118.367284,
+"url": "https://www.ticketweb.com/event/deon-cole-does-this-work-hollywood-improv-the-lab-tickets/15106573",
+"priceMin": 24.19,
+"priceMax": 24.19,
+"subGenre": "Comedy",
+"attractions": [
+"Deon Cole"
+],
+"ageRestricted": false
+},
+{
+"city": "LA",
 "id": "rZ7HnEZ1A4ek0S",
 "name": "Whitney Cummings",
 "date": "2027-01-02",
@@ -15929,6 +16154,28 @@
 },
 {
 "city": "LA",
+"id": "rZ7HnEZ1A47kbS",
+"name": "Deon Cole: Does This Work?",
+"date": "2027-01-03",
+"time": "19:00",
+"status": "onsale",
+"venue": "Hollywood Improv (The Lab)",
+"venueCity": "Hollywood",
+"state": "CA",
+"address": "8162 Melrose Avenue",
+"lat": 34.0834329,
+"lng": -118.367284,
+"url": "https://www.ticketweb.com/event/deon-cole-does-this-work-hollywood-improv-the-lab-tickets/15106633",
+"priceMin": 24.19,
+"priceMax": 24.19,
+"subGenre": "Comedy",
+"attractions": [
+"Deon Cole"
+],
+"ageRestricted": false
+},
+{
+"city": "LA",
 "id": "vv1AaZkpFGkd0Vj0P",
 "name": "50 First Jokes LA 2026",
 "date": "2027-01-03",
@@ -15945,6 +16192,28 @@
 "priceMax": null,
 "subGenre": "Comedy",
 "attractions": [],
+"ageRestricted": false
+},
+{
+"city": "LA",
+"id": "rZ7HnEZ1A47kbK",
+"name": "Deon Cole: Does This Work?",
+"date": "2027-01-03",
+"time": "21:00",
+"status": "onsale",
+"venue": "Hollywood Improv (The Lab)",
+"venueCity": "Hollywood",
+"state": "CA",
+"address": "8162 Melrose Avenue",
+"lat": 34.0834329,
+"lng": -118.367284,
+"url": "https://www.ticketweb.com/event/deon-cole-does-this-work-hollywood-improv-the-lab-tickets/15106613",
+"priceMin": 24.19,
+"priceMax": 24.19,
+"subGenre": "Comedy",
+"attractions": [
+"Deon Cole"
+],
 "ageRestricted": false
 },
 {
@@ -15988,6 +16257,28 @@
 "subGenre": "Comedy",
 "attractions": [
 "JF Harris"
+],
+"ageRestricted": false
+},
+{
+"city": "LA",
+"id": "rZ7HnEZ1A47kbd",
+"name": "Deon Cole: Does This Work?",
+"date": "2027-01-04",
+"time": "21:30",
+"status": "onsale",
+"venue": "Hollywood Improv (The Lab)",
+"venueCity": "Hollywood",
+"state": "CA",
+"address": "8162 Melrose Avenue",
+"lat": 34.0834329,
+"lng": -118.367284,
+"url": "https://www.ticketweb.com/event/deon-cole-does-this-work-hollywood-improv-the-lab-tickets/15106603",
+"priceMin": 24.19,
+"priceMax": 24.19,
+"subGenre": "Comedy",
+"attractions": [
+"Deon Cole"
 ],
 "ageRestricted": false
 },
@@ -16054,6 +16345,28 @@
 "subGenre": "Comedy",
 "attractions": [
 "Shang"
+],
+"ageRestricted": false
+},
+{
+"city": "LA",
+"id": "rZ7HnEZ1A47k_N",
+"name": "Deon Cole: Does This Work?",
+"date": "2027-01-06",
+"time": "20:30",
+"status": "onsale",
+"venue": "Hollywood Improv (The Lab)",
+"venueCity": "Hollywood",
+"state": "CA",
+"address": "8162 Melrose Avenue",
+"lat": 34.0834329,
+"lng": -118.367284,
+"url": "https://www.ticketweb.com/event/deon-cole-does-this-work-hollywood-improv-the-lab-tickets/15106663",
+"priceMin": 24.19,
+"priceMax": 24.19,
+"subGenre": "Comedy",
+"attractions": [
+"Deon Cole"
 ],
 "ageRestricted": false
 },
@@ -16186,6 +16499,28 @@
 "subGenre": "Comedy",
 "attractions": [
 "Martin Amini"
+],
+"ageRestricted": false
+},
+{
+"city": "LA",
+"id": "rZ7HnEZ1A47kbN",
+"name": "Deon Cole: Does This Work?",
+"date": "2027-01-07",
+"time": "21:30",
+"status": "onsale",
+"venue": "Hollywood Improv (The Lab)",
+"venueCity": "Hollywood",
+"state": "CA",
+"address": "8162 Melrose Avenue",
+"lat": 34.0834329,
+"lng": -118.367284,
+"url": "https://www.ticketweb.com/event/deon-cole-does-this-work-hollywood-improv-the-lab-tickets/15106623",
+"priceMin": 24.19,
+"priceMax": 24.19,
+"subGenre": "Comedy",
+"attractions": [
+"Deon Cole"
 ],
 "ageRestricted": false
 },
@@ -16765,6 +17100,50 @@
 },
 {
 "city": "LA",
+"id": "rZ7HnEZ1A477qK",
+"name": "Ron Funches: Funchadelic",
+"date": "2027-01-10",
+"time": "19:00",
+"status": "onsale",
+"venue": "Hollywood Improv (The Lab)",
+"venueCity": "Hollywood",
+"state": "CA",
+"address": "8162 Melrose Avenue",
+"lat": 34.0834329,
+"lng": -118.367284,
+"url": "https://www.ticketweb.com/event/ron-funches-funchadelic-hollywood-improv-the-lab-tickets/15104753",
+"priceMin": 34.49,
+"priceMax": 34.49,
+"subGenre": "Comedy",
+"attractions": [
+"Ron Funches"
+],
+"ageRestricted": false
+},
+{
+"city": "LA",
+"id": "rZ7HnEZ1A47kQd",
+"name": "Deon Cole: Does This Work?",
+"date": "2027-01-11",
+"time": "21:30",
+"status": "onsale",
+"venue": "Hollywood Improv (The Lab)",
+"venueCity": "Hollywood",
+"state": "CA",
+"address": "8162 Melrose Avenue",
+"lat": 34.0834329,
+"lng": -118.367284,
+"url": "https://www.ticketweb.com/event/deon-cole-does-this-work-hollywood-improv-the-lab-tickets/15106683",
+"priceMin": 24.19,
+"priceMax": 24.19,
+"subGenre": "Comedy",
+"attractions": [
+"Deon Cole"
+],
+"ageRestricted": false
+},
+{
+"city": "LA",
 "id": "rZ7HnEZ1A4vbjN",
 "name": "Set Me Up ft. Vinny Fasline and More TBA",
 "date": "2027-01-12",
@@ -16782,6 +17161,28 @@
 "subGenre": "Comedy",
 "attractions": [
 "Vinny Fasline"
+],
+"ageRestricted": false
+},
+{
+"city": "LA",
+"id": "rZ7HnEZ1A47kpK",
+"name": "Deon Cole: Does This Work?",
+"date": "2027-01-12",
+"time": "21:30",
+"status": "onsale",
+"venue": "Hollywood Improv (The Lab)",
+"venueCity": "Hollywood",
+"state": "CA",
+"address": "8162 Melrose Avenue",
+"lat": 34.0834329,
+"lng": -118.367284,
+"url": "https://www.ticketweb.com/event/deon-cole-does-this-work-hollywood-improv-the-lab-tickets/15106593",
+"priceMin": 24.19,
+"priceMax": 24.19,
+"subGenre": "Comedy",
+"attractions": [
+"Deon Cole"
 ],
 "ageRestricted": false
 },
@@ -17002,6 +17403,28 @@
 "subGenre": "Comedy",
 "attractions": [
 "Ryan Hamilton"
+],
+"ageRestricted": false
+},
+{
+"city": "LA",
+"id": "rZ7HnEZ1A47k_d",
+"name": "Deon Cole: Does This Work?",
+"date": "2027-01-17",
+"time": "21:00",
+"status": "onsale",
+"venue": "Hollywood Improv (The Lab)",
+"venueCity": "Hollywood",
+"state": "CA",
+"address": "8162 Melrose Avenue",
+"lat": 34.0834329,
+"lng": -118.367284,
+"url": "https://www.ticketweb.com/event/deon-cole-does-this-work-hollywood-improv-the-lab-tickets/15106643",
+"priceMin": 24.19,
+"priceMax": 24.19,
+"subGenre": "Comedy",
+"attractions": [
+"Deon Cole"
 ],
 "ageRestricted": false
 },
@@ -17472,6 +17895,28 @@
 },
 {
 "city": "LA",
+"id": "rZ7HnEZ1A47k_K",
+"name": "Deon Cole: Does This Work?",
+"date": "2027-01-24",
+"time": "21:00",
+"status": "onsale",
+"venue": "Hollywood Improv (The Lab)",
+"venueCity": "Hollywood",
+"state": "CA",
+"address": "8162 Melrose Avenue",
+"lat": 34.0834329,
+"lng": -118.367284,
+"url": "https://www.ticketweb.com/event/deon-cole-does-this-work-hollywood-improv-the-lab-tickets/15106653",
+"priceMin": 24.19,
+"priceMax": 24.19,
+"subGenre": "Comedy",
+"attractions": [
+"Deon Cole"
+],
+"ageRestricted": false
+},
+{
+"city": "LA",
 "id": "rZ7HnEZ1A4vb_K",
 "name": "New Joke Night ft. J.F. Harris, Mike Falzone and more TBA",
 "date": "2027-01-25",
@@ -17494,6 +17939,28 @@
 },
 {
 "city": "LA",
+"id": "rZ7HnEZ1A47k_S",
+"name": "Deon Cole: Does This Work?",
+"date": "2027-01-25",
+"time": "21:30",
+"status": "onsale",
+"venue": "Hollywood Improv (The Lab)",
+"venueCity": "Hollywood",
+"state": "CA",
+"address": "8162 Melrose Avenue",
+"lat": 34.0834329,
+"lng": -118.367284,
+"url": "https://www.ticketweb.com/event/deon-cole-does-this-work-hollywood-improv-the-lab-tickets/15106673",
+"priceMin": 24.19,
+"priceMax": 24.19,
+"subGenre": "Comedy",
+"attractions": [
+"Deon Cole"
+],
+"ageRestricted": false
+},
+{
+"city": "LA",
 "id": "rZ7HnEZ1AfG9b7",
 "name": "Will Burkart",
 "date": "2027-01-27",
@@ -17511,6 +17978,28 @@
 "subGenre": "Comedy",
 "attractions": [
 "Will Burkart"
+],
+"ageRestricted": false
+},
+{
+"city": "LA",
+"id": "rZ7HnEZ1A47kOd",
+"name": "Deon Cole: Does This Work?",
+"date": "2027-01-27",
+"time": "20:30",
+"status": "onsale",
+"venue": "Hollywood Improv (The Lab)",
+"venueCity": "Hollywood",
+"state": "CA",
+"address": "8162 Melrose Avenue",
+"lat": 34.0834329,
+"lng": -118.367284,
+"url": "https://www.ticketweb.com/event/deon-cole-does-this-work-hollywood-improv-the-lab-tickets/15106803",
+"priceMin": 24.19,
+"priceMax": 24.19,
+"subGenre": "Comedy",
+"attractions": [
+"Deon Cole"
 ],
 "ageRestricted": false
 },
@@ -17643,6 +18132,28 @@
 "subGenre": "Comedy",
 "attractions": [
 "Anthony Rodia"
+],
+"ageRestricted": false
+},
+{
+"city": "LA",
+"id": "rZ7HnEZ1A47kjK",
+"name": "Deon Cole: Does This Work?",
+"date": "2027-01-28",
+"time": "21:30",
+"status": "onsale",
+"venue": "Hollywood Improv (The Lab)",
+"venueCity": "Hollywood",
+"state": "CA",
+"address": "8162 Melrose Avenue",
+"lat": 34.0834329,
+"lng": -118.367284,
+"url": "https://www.ticketweb.com/event/deon-cole-does-this-work-hollywood-improv-the-lab-tickets/15106713",
+"priceMin": 24.19,
+"priceMax": 24.19,
+"subGenre": "Comedy",
+"attractions": [
+"Deon Cole"
 ],
 "ageRestricted": false
 },
@@ -18106,6 +18617,28 @@
 "subGenre": "Comedy",
 "attractions": [
 "Kristin Key"
+],
+"ageRestricted": false
+},
+{
+"city": "LA",
+"id": "rZ7HnEZ1A477fK",
+"name": "Comedy Mayhem ft. Pardis Parker and more TBA",
+"date": "2027-01-31",
+"time": "21:00",
+"status": "onsale",
+"venue": "Hollywood Improv (The Lab)",
+"venueCity": "Hollywood",
+"state": "CA",
+"address": "8162 Melrose Avenue",
+"lat": 34.0834329,
+"lng": -118.367284,
+"url": "https://www.ticketweb.com/event/comedy-mayhem-ft-pardis-parker-hollywood-improv-the-lab-tickets/15104513",
+"priceMin": 19.04,
+"priceMax": 19.04,
+"subGenre": "Comedy",
+"attractions": [
+"Pardis Parker"
 ],
 "ageRestricted": false
 },
@@ -19019,299 +19552,6 @@
 },
 {
 "city": "LAS",
-"id": "1AyZkfMGkdxlJel",
-"name": "Rich Little at Laugh Factory Comedy Club",
-"date": "2026-12-09",
-"time": "18:30",
-"status": "onsale",
-"venue": "Laugh Factory at Horseshoe Las Vegas",
-"venueCity": "Las Vegas",
-"state": "NV",
-"address": "3645 Las Vegas Blvd. South",
-"lat": 36.11376452,
-"lng": -115.16889906,
-"url": "https://www.ticketmaster.com/rich-little-at-laugh-factory-comedy-las-vegas-nevada-12-09-2026/event/39006537E2AE60AB",
-"priceMin": null,
-"priceMax": null,
-"subGenre": "Comedy",
-"attractions": [
-"Rich Little",
-"Laugh Factory Las Vegas"
-],
-"ageRestricted": false
-},
-{
-"city": "LAS",
-"id": "1Ad0Z_eGkS9VlI8",
-"name": "Comedy Cellar (Las Vegas)",
-"date": "2026-12-09",
-"time": "19:00",
-"status": "onsale",
-"venue": "Comedy Cellar at Rio Las Vegas",
-"venueCity": "Las Vegas",
-"state": "NV",
-"address": "3700 W Flamingo Rd",
-"lat": 36.117575,
-"lng": -115.187717,
-"url": "https://www.ticketmaster.com/comedy-cellar-las-vegas-las-vegas-nevada-12-09-2026/event/3900642CD7D2BA10",
-"priceMin": null,
-"priceMax": null,
-"subGenre": "Comedy",
-"attractions": [
-"Comedy Cellar (Las Vegas)"
-],
-"ageRestricted": false
-},
-{
-"city": "LAS",
-"id": "16yZku_PSZA51aGG",
-"name": "Michael Yo Clean Not Spotless Comedy at Jimmy Kimmel's Comedy Club",
-"date": "2026-12-09",
-"time": "19:30",
-"status": "onsale",
-"venue": "Jimmy Kimmel's Comedy Club",
-"venueCity": "Las Vegas",
-"state": "NV",
-"address": "3545 S Las Vegas Blvd",
-"lat": 36.11793,
-"lng": -115.171531,
-"url": "https://www.ticketmaster.com/michael-yo-clean-not-spotless-comedy-las-vegas-nevada-12-09-2026/event/39006359973A98BB",
-"priceMin": null,
-"priceMax": null,
-"subGenre": "Comedy",
-"attractions": [
-"Michael Yo",
-"Jimmy Kimmel's Comedy Club - Las Vegas"
-],
-"ageRestricted": false
-},
-{
-"city": "LAS",
-"id": "G5ezZ_Gn-Ro7a",
-"name": "BGCC: Derek Richards with Paul Ogata",
-"date": "2026-12-09",
-"time": "20:00",
-"status": "onsale",
-"venue": "Brad Garrett's Comedy Club",
-"venueCity": "Las Vegas",
-"state": "NV",
-"address": "3799 Las Vegas Blvd South Las Vegas",
-"lat": 36.102906,
-"lng": -115.168696,
-"url": "https://www.ticketmaster.com/bgcc-derek-richards-with-paul-ogata-las-vegas-nevada-12-09-2026/event/2E0064CAA1BD1109",
-"priceMin": null,
-"priceMax": null,
-"subGenre": "Comedy",
-"attractions": [
-"Brad Garrett's Comedy Club",
-"Derek Richards",
-"Paul Ogata"
-],
-"ageRestricted": false
-},
-{
-"city": "LAS",
-"id": "G5ezZ_1UmseFL",
-"name": "Steve Falcon",
-"date": "2026-12-09",
-"time": "20:00",
-"status": "onsale",
-"venue": "Underground Theater at MGM Grand",
-"venueCity": "Las Vegas",
-"state": "NV",
-"address": "3799 Las Vegas Blvd South",
-"lat": 36.10226,
-"lng": -115.167991,
-"url": "https://www.ticketmaster.com/steve-falcon-las-vegas-nevada-12-09-2026/event/2E0064ADAEC4221F",
-"priceMin": null,
-"priceMax": null,
-"subGenre": "Comedy",
-"attractions": [
-"Steve Falcon"
-],
-"ageRestricted": false
-},
-{
-"city": "LAS",
-"id": "17AYv0G62URxcZM",
-"name": "Nate Bargatze Live",
-"date": "2026-12-09",
-"time": "20:00",
-"status": "onsale",
-"venue": "Encore Theater at Wynn Las Vegas",
-"venueCity": "Las Vegas",
-"state": "NV",
-"address": "3131 Las Vegas Boulevard South",
-"lat": 36.1276013,
-"lng": -115.1676835,
-"url": "https://www.ticketmaster.com/nate-bargatze-live-las-vegas-nevada-12-09-2026/event/170064FDAF8AD037",
-"priceMin": null,
-"priceMax": null,
-"subGenre": "Comedy",
-"attractions": [
-"Nate Bargatze"
-],
-"ageRestricted": false
-},
-{
-"city": "LAS",
-"id": "G5ezZbY9Ruxj9",
-"name": "Carrot Top",
-"date": "2026-12-09",
-"time": "20:00",
-"status": "onsale",
-"venue": "Atrium Showroom at Luxor Hotel and Casino",
-"venueCity": "Las Vegas",
-"state": "NV",
-"address": "3900 Las Vegas Blvd South",
-"lat": 36.095325,
-"lng": -115.175975,
-"url": "https://www.ticketmaster.com/carrot-top-las-vegas-nevada-12-09-2026/event/2E006305EF362717",
-"priceMin": null,
-"priceMax": null,
-"subGenre": "Comedy",
-"attractions": [
-"Carrot Top"
-],
-"ageRestricted": false
-},
-{
-"city": "LAS",
-"id": "1Ad0ZbzGkStbqjH",
-"name": "Bill Dawes at Laugh Factory Las Vegas",
-"date": "2026-12-09",
-"time": "20:30",
-"status": "onsale",
-"venue": "Laugh Factory at Horseshoe Las Vegas",
-"venueCity": "Las Vegas",
-"state": "NV",
-"address": "3645 Las Vegas Blvd. South",
-"lat": 36.11376452,
-"lng": -115.16889906,
-"url": "https://www.ticketmaster.com/bill-dawes-at-laugh-factory-las-las-vegas-nevada-12-09-2026/event/3900638CE961D73C",
-"priceMin": null,
-"priceMax": null,
-"subGenre": "Comedy",
-"attractions": [
-"Laugh Factory Las Vegas",
-"Bill Dawes"
-],
-"ageRestricted": false
-},
-{
-"city": "LAS",
-"id": "17AYv0G6GGHjKAR",
-"name": "Eddie Griffin (Las Vegas)",
-"date": "2026-12-09",
-"time": "20:30",
-"status": "onsale",
-"venue": "Saxe Theater at Planet Hollywood Inside the Miracle Mile Mall",
-"venueCity": "Las Vegas",
-"state": "NV",
-"address": "3663 Las Vegas Blvd South Suite 454A",
-"lat": 36.11012884,
-"lng": -115.1708107,
-"url": "https://www.ticketmaster.com/eddie-griffin-las-vegas-las-vegas-nevada-12-09-2026/event/170064C33C71316F",
-"priceMin": null,
-"priceMax": null,
-"subGenre": "Comedy",
-"attractions": [
-"Eddie Griffin (Las Vegas)"
-],
-"ageRestricted": false
-},
-{
-"city": "LAS",
-"id": "17AYv0G6GKif5AB",
-"name": "Big Black Comedy Show",
-"date": "2026-12-09",
-"time": "20:30",
-"status": "onsale",
-"venue": "V Theater at Planet Hollywood Inside the Miracle Mile Mall",
-"venueCity": "Las Vegas",
-"state": "NV",
-"address": "3663 Las Vegas Blvd South Suite 360A",
-"lat": 36.1101115,
-"lng": -115.1708107,
-"url": "https://www.ticketmaster.com/big-black-comedy-show-las-vegas-nevada-12-09-2026/event/170064C4EC50B17A",
-"priceMin": null,
-"priceMax": null,
-"subGenre": "Comedy",
-"attractions": [
-"Big Black Comedy Show"
-],
-"ageRestricted": false
-},
-{
-"city": "LAS",
-"id": "17C8v0G61QqVHac",
-"name": "Carlos Mencia Vegas Residency  At Jimmy Kimmel's Comedy Club",
-"date": "2026-12-09",
-"time": "21:30",
-"status": "onsale",
-"venue": "Jimmy Kimmel's Comedy Club",
-"venueCity": "Las Vegas",
-"state": "NV",
-"address": "3545 S Las Vegas Blvd",
-"lat": 36.11793,
-"lng": -115.171531,
-"url": "https://www.ticketmaster.com/carlos-mencia-vegas-residency-at-jimmy-las-vegas-nevada-12-09-2026/event/390064A69DD3C26D",
-"priceMin": null,
-"priceMax": null,
-"subGenre": "Comedy",
-"attractions": [
-"Carlos Mencia",
-"Jimmy Kimmel's Comedy Club - Las Vegas"
-],
-"ageRestricted": false
-},
-{
-"city": "LAS",
-"id": "1Ad0Z_eGkS9U5IK",
-"name": "Comedy Cellar (Las Vegas)",
-"date": "2026-12-09",
-"time": "21:30",
-"status": "onsale",
-"venue": "Comedy Cellar at Rio Las Vegas",
-"venueCity": "Las Vegas",
-"state": "NV",
-"address": "3700 W Flamingo Rd",
-"lat": 36.117575,
-"lng": -115.187717,
-"url": "https://www.ticketmaster.com/comedy-cellar-las-vegas-las-vegas-nevada-12-09-2026/event/3900642CD7D8BA13",
-"priceMin": null,
-"priceMax": null,
-"subGenre": "Comedy",
-"attractions": [
-"Comedy Cellar (Las Vegas)"
-],
-"ageRestricted": false
-},
-{
-"city": "LAS",
-"id": "1AyZkfKGkdpfrbu",
-"name": "Willie Barcena at Laugh Factory Las Vegas",
-"date": "2026-12-09",
-"time": "22:00",
-"status": "onsale",
-"venue": "Laugh Factory at Horseshoe Las Vegas",
-"venueCity": "Las Vegas",
-"state": "NV",
-"address": "3645 Las Vegas Blvd. South",
-"lat": 36.11376452,
-"lng": -115.16889906,
-"url": "https://www.ticketmaster.com/willie-barcena-at-laugh-factory-las-las-vegas-nevada-12-09-2026/event/39006513D651E60D",
-"priceMin": null,
-"priceMax": null,
-"subGenre": "Comedy",
-"attractions": [
-"Willie Barcena",
-"Laugh Factory Las Vegas"
-],
-"ageRestricted": false
-},
-{
-"city": "LAS",
 "id": "1Ad0Z_eGkS9MlIb",
 "name": "Comedy Cellar (Las Vegas)",
 "date": "2026-12-10",
@@ -19328,7 +19568,12 @@
 "priceMax": null,
 "subGenre": "Comedy",
 "attractions": [
-"Comedy Cellar (Las Vegas)"
+"Comedy Cellar (Las Vegas)",
+"Mark Cohen",
+"Kevin Iso",
+"Omid Singh",
+"Amy Miller",
+"Owen Smith"
 ],
 "ageRestricted": false
 },
@@ -19531,7 +19776,12 @@
 "priceMax": null,
 "subGenre": "Comedy",
 "attractions": [
-"Comedy Cellar (Las Vegas)"
+"Comedy Cellar (Las Vegas)",
+"Mark Cohen",
+"Kevin Iso",
+"Omid Singh",
+"Amy Miller",
+"Owen Smith"
 ],
 "ageRestricted": false
 },
@@ -19643,7 +19893,12 @@
 "priceMax": null,
 "subGenre": "Comedy",
 "attractions": [
-"Comedy Cellar (Las Vegas)"
+"Comedy Cellar (Las Vegas)",
+"Mark Cohen",
+"Kevin Iso",
+"Omid Singh",
+"Amy Miller",
+"Owen Smith"
 ],
 "ageRestricted": false
 },
@@ -19867,7 +20122,12 @@
 "priceMax": null,
 "subGenre": "Comedy",
 "attractions": [
-"Comedy Cellar (Las Vegas)"
+"Comedy Cellar (Las Vegas)",
+"Mark Cohen",
+"Kevin Iso",
+"Omid Singh",
+"Amy Miller",
+"Owen Smith"
 ],
 "ageRestricted": false
 },
@@ -19979,7 +20239,12 @@
 "priceMax": null,
 "subGenre": "Comedy",
 "attractions": [
-"Comedy Cellar (Las Vegas)"
+"Comedy Cellar (Las Vegas)",
+"Mark Cohen",
+"Kevin Iso",
+"Omid Singh",
+"Amy Miller",
+"Owen Smith"
 ],
 "ageRestricted": false
 },
@@ -20248,7 +20513,12 @@
 "priceMax": null,
 "subGenre": "Comedy",
 "attractions": [
-"Comedy Cellar (Las Vegas)"
+"Comedy Cellar (Las Vegas)",
+"Mark Cohen",
+"Kevin Iso",
+"Omid Singh",
+"Amy Miller",
+"Owen Smith"
 ],
 "ageRestricted": false
 },
@@ -20382,7 +20652,12 @@
 "priceMax": null,
 "subGenre": "Comedy",
 "attractions": [
-"Comedy Cellar (Las Vegas)"
+"Comedy Cellar (Las Vegas)",
+"Mark Cohen",
+"Kevin Iso",
+"Omid Singh",
+"Amy Miller",
+"Owen Smith"
 ],
 "ageRestricted": false
 },
@@ -20519,7 +20794,12 @@
 "priceMax": null,
 "subGenre": "Comedy",
 "attractions": [
-"Comedy Cellar (Las Vegas)"
+"Comedy Cellar (Las Vegas)",
+"Mark Cohen",
+"Kevin Iso",
+"Omid Singh",
+"Amy Miller",
+"Owen Smith"
 ],
 "ageRestricted": false
 },
@@ -20609,7 +20889,12 @@
 "priceMax": null,
 "subGenre": "Comedy",
 "attractions": [
-"Comedy Cellar (Las Vegas)"
+"Comedy Cellar (Las Vegas)",
+"Mark Cohen",
+"Julio Diaz",
+"Ty Barnett",
+"James Mattern",
+"Jamie Wolf"
 ],
 "ageRestricted": false
 },
@@ -20813,7 +21098,12 @@
 "priceMax": null,
 "subGenre": "Comedy",
 "attractions": [
-"Comedy Cellar (Las Vegas)"
+"Comedy Cellar (Las Vegas)",
+"Mark Cohen",
+"Julio Diaz",
+"Ty Barnett",
+"James Mattern",
+"Jamie Wolf"
 ],
 "ageRestricted": false
 },
@@ -20902,7 +21192,12 @@
 "priceMax": null,
 "subGenre": "Comedy",
 "attractions": [
-"Comedy Cellar (Las Vegas)"
+"Comedy Cellar (Las Vegas)",
+"Mark Cohen",
+"Julio Diaz",
+"Ty Barnett",
+"James Mattern",
+"Jamie Wolf"
 ],
 "ageRestricted": false
 },
@@ -21038,7 +21333,12 @@
 "priceMax": null,
 "subGenre": "Comedy",
 "attractions": [
-"Comedy Cellar (Las Vegas)"
+"Comedy Cellar (Las Vegas)",
+"Mark Cohen",
+"Julio Diaz",
+"Ty Barnett",
+"James Mattern",
+"Jamie Wolf"
 ],
 "ageRestricted": false
 },
@@ -21127,7 +21427,12 @@
 "priceMax": null,
 "subGenre": "Comedy",
 "attractions": [
-"Comedy Cellar (Las Vegas)"
+"Comedy Cellar (Las Vegas)",
+"Mark Cohen",
+"Julio Diaz",
+"Ty Barnett",
+"James Mattern",
+"Jamie Wolf"
 ],
 "ageRestricted": false
 },
@@ -21330,7 +21635,12 @@
 "priceMax": null,
 "subGenre": "Comedy",
 "attractions": [
-"Comedy Cellar (Las Vegas)"
+"Comedy Cellar (Las Vegas)",
+"Mark Cohen",
+"Julio Diaz",
+"Ty Barnett",
+"James Mattern",
+"Jamie Wolf"
 ],
 "ageRestricted": false
 },
@@ -21374,7 +21684,12 @@
 "priceMax": null,
 "subGenre": "Comedy",
 "attractions": [
-"Comedy Cellar (Las Vegas)"
+"Comedy Cellar (Las Vegas)",
+"Mark Cohen",
+"Julio Diaz",
+"Ty Barnett",
+"James Mattern",
+"Jamie Wolf"
 ],
 "ageRestricted": false
 },
@@ -21555,7 +21870,12 @@
 "priceMax": null,
 "subGenre": "Comedy",
 "attractions": [
-"Comedy Cellar (Las Vegas)"
+"Comedy Cellar (Las Vegas)",
+"Mark Cohen",
+"Julio Diaz",
+"Ty Barnett",
+"James Mattern",
+"Jamie Wolf"
 ],
 "ageRestricted": false
 },
@@ -21644,7 +21964,12 @@
 "priceMax": null,
 "subGenre": "Comedy",
 "attractions": [
-"Comedy Cellar (Las Vegas)"
+"Comedy Cellar (Las Vegas)",
+"Mark Cohen",
+"Julio Diaz",
+"Ty Barnett",
+"James Mattern",
+"Jamie Wolf"
 ],
 "ageRestricted": false
 },
@@ -21847,7 +22172,12 @@
 "priceMax": null,
 "subGenre": "Comedy",
 "attractions": [
-"Comedy Cellar (Las Vegas)"
+"Comedy Cellar (Las Vegas)",
+"Mark Cohen",
+"Julio Diaz",
+"Ty Barnett",
+"James Mattern",
+"Jamie Wolf"
 ],
 "ageRestricted": false
 },
@@ -21936,7 +22266,12 @@
 "priceMax": null,
 "subGenre": "Comedy",
 "attractions": [
-"Comedy Cellar (Las Vegas)"
+"Comedy Cellar (Las Vegas)",
+"Mark Cohen",
+"Julio Diaz",
+"Ty Barnett",
+"James Mattern",
+"Jamie Wolf"
 ],
 "ageRestricted": false
 },
@@ -22162,7 +22497,12 @@
 "priceMax": null,
 "subGenre": "Comedy",
 "attractions": [
-"Comedy Cellar (Las Vegas)"
+"Comedy Cellar (Las Vegas)",
+"Mark Cohen",
+"Julio Diaz",
+"Ty Barnett",
+"James Mattern",
+"Jamie Wolf"
 ],
 "ageRestricted": false
 },
@@ -22295,7 +22635,12 @@
 "priceMax": null,
 "subGenre": "Comedy",
 "attractions": [
-"Comedy Cellar (Las Vegas)"
+"Comedy Cellar (Las Vegas)",
+"Mark Cohen",
+"Julio Diaz",
+"Ty Barnett",
+"James Mattern",
+"Jamie Wolf"
 ],
 "ageRestricted": false
 },
@@ -22432,7 +22777,12 @@
 "priceMax": null,
 "subGenre": "Comedy",
 "attractions": [
-"Comedy Cellar (Las Vegas)"
+"Comedy Cellar (Las Vegas)",
+"Mark Cohen",
+"Julio Diaz",
+"Ty Barnett",
+"James Mattern",
+"Jamie Wolf"
 ],
 "ageRestricted": false
 },
@@ -22566,7 +22916,12 @@
 "priceMax": null,
 "subGenre": "Comedy",
 "attractions": [
-"Comedy Cellar (Las Vegas)"
+"Comedy Cellar (Las Vegas)",
+"Mark Cohen",
+"Traci Skene",
+"Brian McKim",
+"Aminah Imani",
+"Forrest Shaw"
 ],
 "ageRestricted": false
 },
@@ -22747,7 +23102,12 @@
 "priceMax": null,
 "subGenre": "Comedy",
 "attractions": [
-"Comedy Cellar (Las Vegas)"
+"Comedy Cellar (Las Vegas)",
+"Mark Cohen",
+"Traci Skene",
+"Brian McKim",
+"Aminah Imani",
+"Forrest Shaw"
 ],
 "ageRestricted": false
 },
@@ -22858,7 +23218,12 @@
 "priceMax": null,
 "subGenre": "Comedy",
 "attractions": [
-"Comedy Cellar (Las Vegas)"
+"Comedy Cellar (Las Vegas)",
+"Mark Cohen",
+"Traci Skene",
+"Brian McKim",
+"Aminah Imani",
+"Forrest Shaw"
 ],
 "ageRestricted": false
 },
@@ -22993,7 +23358,12 @@
 "priceMax": null,
 "subGenre": "Comedy",
 "attractions": [
-"Comedy Cellar (Las Vegas)"
+"Comedy Cellar (Las Vegas)",
+"Mark Cohen",
+"Traci Skene",
+"Brian McKim",
+"Aminah Imani",
+"Forrest Shaw"
 ],
 "ageRestricted": false
 },
@@ -23104,7 +23474,12 @@
 "priceMax": null,
 "subGenre": "Comedy",
 "attractions": [
-"Comedy Cellar (Las Vegas)"
+"Comedy Cellar (Las Vegas)",
+"Mark Cohen",
+"Traci Skene",
+"Brian McKim",
+"Aminah Imani",
+"Forrest Shaw"
 ],
 "ageRestricted": false
 },
@@ -23308,7 +23683,12 @@
 "priceMax": null,
 "subGenre": "Comedy",
 "attractions": [
-"Comedy Cellar (Las Vegas)"
+"Comedy Cellar (Las Vegas)",
+"Mark Cohen",
+"Traci Skene",
+"Brian McKim",
+"Aminah Imani",
+"Forrest Shaw"
 ],
 "ageRestricted": false
 },
@@ -23374,7 +23754,12 @@
 "priceMax": null,
 "subGenre": "Comedy",
 "attractions": [
-"Comedy Cellar (Las Vegas)"
+"Comedy Cellar (Las Vegas)",
+"Mark Cohen",
+"Traci Skene",
+"Brian McKim",
+"Aminah Imani",
+"Forrest Shaw"
 ],
 "ageRestricted": false
 },
@@ -23464,7 +23849,12 @@
 "priceMax": null,
 "subGenre": "Comedy",
 "attractions": [
-"Comedy Cellar (Las Vegas)"
+"Comedy Cellar (Las Vegas)",
+"Mark Cohen",
+"Traci Skene",
+"Brian McKim",
+"Aminah Imani",
+"Forrest Shaw"
 ],
 "ageRestricted": false
 },
@@ -23553,7 +23943,12 @@
 "priceMax": null,
 "subGenre": "Comedy",
 "attractions": [
-"Comedy Cellar (Las Vegas)"
+"Comedy Cellar (Las Vegas)",
+"Mark Cohen",
+"Traci Skene",
+"Brian McKim",
+"Aminah Imani",
+"Forrest Shaw"
 ],
 "ageRestricted": false
 },
@@ -23711,7 +24106,12 @@
 "priceMax": null,
 "subGenre": "Comedy",
 "attractions": [
-"Comedy Cellar (Las Vegas)"
+"Comedy Cellar (Las Vegas)",
+"Mark Cohen",
+"Traci Skene",
+"Brian McKim",
+"Aminah Imani",
+"Forrest Shaw"
 ],
 "ageRestricted": false
 },
@@ -23777,7 +24177,12 @@
 "priceMax": null,
 "subGenre": "Comedy",
 "attractions": [
-"Comedy Cellar (Las Vegas)"
+"Comedy Cellar (Las Vegas)",
+"Mark Cohen",
+"Traci Skene",
+"Brian McKim",
+"Aminah Imani",
+"Forrest Shaw"
 ],
 "ageRestricted": false
 },
@@ -23980,7 +24385,12 @@
 "priceMax": null,
 "subGenre": "Comedy",
 "attractions": [
-"Comedy Cellar (Las Vegas)"
+"Comedy Cellar (Las Vegas)",
+"Mark Cohen",
+"Traci Skene",
+"Brian McKim",
+"Aminah Imani",
+"Forrest Shaw"
 ],
 "ageRestricted": false
 },
@@ -24113,7 +24523,12 @@
 "priceMax": null,
 "subGenre": "Comedy",
 "attractions": [
-"Comedy Cellar (Las Vegas)"
+"Comedy Cellar (Las Vegas)",
+"Mark Cohen",
+"Traci Skene",
+"Brian McKim",
+"Aminah Imani",
+"Forrest Shaw"
 ],
 "ageRestricted": false
 },
@@ -24272,7 +24687,12 @@
 "priceMax": null,
 "subGenre": "Comedy",
 "attractions": [
-"Comedy Cellar (Las Vegas)"
+"Comedy Cellar (Las Vegas)",
+"Mark Cohen",
+"Traci Skene",
+"Brian McKim",
+"Aminah Imani",
+"Forrest Shaw"
 ],
 "ageRestricted": false
 },
@@ -24368,7 +24788,7 @@
 {
 "city": "LAS",
 "id": "1Ad0Z_eGkSbtllB",
-"name": "Comedy Cellar (Las Vegas)",
+"name": "Alonzo Bodden",
 "date": "2026-12-28",
 "time": "19:00",
 "status": "onsale",
@@ -24378,12 +24798,17 @@
 "address": "3700 W Flamingo Rd",
 "lat": 36.117575,
 "lng": -115.187717,
-"url": "https://www.ticketmaster.com/comedy-cellar-las-vegas-las-vegas-nevada-12-28-2026/event/3900642CD8A6BAFA",
+"url": "https://www.ticketmaster.com/alonzo-bodden-las-vegas-nevada-12-28-2026/event/3900642CD8A6BAFA",
 "priceMin": null,
 "priceMax": null,
 "subGenre": "Comedy",
 "attractions": [
-"Comedy Cellar (Las Vegas)"
+"Alonzo Bodden",
+"Comedy Cellar (Las Vegas)",
+"Gary Cannon",
+"Mark Cohen",
+"Tom Rhodes",
+"Yamaneika Saunders"
 ],
 "ageRestricted": false
 },
@@ -24571,7 +24996,7 @@
 {
 "city": "LAS",
 "id": "1Ad0Z_eGkSbnDiZ",
-"name": "Comedy Cellar (Las Vegas)",
+"name": "Alonzo Bodden",
 "date": "2026-12-28",
 "time": "21:30",
 "status": "onsale",
@@ -24581,12 +25006,17 @@
 "address": "3700 W Flamingo Rd",
 "lat": 36.117575,
 "lng": -115.187717,
-"url": "https://www.ticketmaster.com/comedy-cellar-las-vegas-las-vegas-nevada-12-28-2026/event/3900642CD8ABBB00",
+"url": "https://www.ticketmaster.com/alonzo-bodden-las-vegas-nevada-12-28-2026/event/3900642CD8ABBB00",
 "priceMin": null,
 "priceMax": null,
 "subGenre": "Comedy",
 "attractions": [
-"Comedy Cellar (Las Vegas)"
+"Alonzo Bodden",
+"Comedy Cellar (Las Vegas)",
+"Gary Cannon",
+"Mark Cohen",
+"Tom Rhodes",
+"Yamaneika Saunders"
 ],
 "ageRestricted": false
 },
@@ -24682,7 +25112,7 @@
 {
 "city": "LAS",
 "id": "1Ad0Z_eGkSblDiF",
-"name": "Comedy Cellar (Las Vegas)",
+"name": "Alonzo Bodden",
 "date": "2026-12-29",
 "time": "19:00",
 "status": "onsale",
@@ -24692,12 +25122,17 @@
 "address": "3700 W Flamingo Rd",
 "lat": 36.117575,
 "lng": -115.187717,
-"url": "https://www.ticketmaster.com/comedy-cellar-las-vegas-las-vegas-nevada-12-29-2026/event/3900642CD8AFBB08",
+"url": "https://www.ticketmaster.com/alonzo-bodden-las-vegas-nevada-12-29-2026/event/3900642CD8AFBB08",
 "priceMin": null,
 "priceMax": null,
 "subGenre": "Comedy",
 "attractions": [
-"Comedy Cellar (Las Vegas)"
+"Alonzo Bodden",
+"Comedy Cellar (Las Vegas)",
+"Gary Cannon",
+"Mark Cohen",
+"Tom Rhodes",
+"Yamaneika Saunders"
 ],
 "ageRestricted": false
 },
@@ -24839,7 +25274,7 @@
 {
 "city": "LAS",
 "id": "1Ad0Z_eGkSbc5iG",
-"name": "Comedy Cellar (Las Vegas)",
+"name": "Alonzo Bodden",
 "date": "2026-12-29",
 "time": "21:30",
 "status": "onsale",
@@ -24849,12 +25284,17 @@
 "address": "3700 W Flamingo Rd",
 "lat": 36.117575,
 "lng": -115.187717,
-"url": "https://www.ticketmaster.com/comedy-cellar-las-vegas-las-vegas-nevada-12-29-2026/event/3900642CD8B4BB0C",
+"url": "https://www.ticketmaster.com/alonzo-bodden-las-vegas-nevada-12-29-2026/event/3900642CD8B4BB0C",
 "priceMin": null,
 "priceMax": null,
 "subGenre": "Comedy",
 "attractions": [
-"Comedy Cellar (Las Vegas)"
+"Alonzo Bodden",
+"Comedy Cellar (Las Vegas)",
+"Gary Cannon",
+"Mark Cohen",
+"Tom Rhodes",
+"Yamaneika Saunders"
 ],
 "ageRestricted": false
 },
@@ -24973,7 +25413,7 @@
 {
 "city": "LAS",
 "id": "1Ad0Z_eGkSbmli2",
-"name": "Comedy Cellar (Las Vegas)",
+"name": "Alonzo Bodden",
 "date": "2026-12-30",
 "time": "19:00",
 "status": "onsale",
@@ -24983,12 +25423,17 @@
 "address": "3700 W Flamingo Rd",
 "lat": 36.117575,
 "lng": -115.187717,
-"url": "https://www.ticketmaster.com/comedy-cellar-las-vegas-las-vegas-nevada-12-30-2026/event/3900642CD8BABB0F",
+"url": "https://www.ticketmaster.com/alonzo-bodden-las-vegas-nevada-12-30-2026/event/3900642CD8BABB0F",
 "priceMin": null,
 "priceMax": null,
 "subGenre": "Comedy",
 "attractions": [
-"Comedy Cellar (Las Vegas)"
+"Alonzo Bodden",
+"Comedy Cellar (Las Vegas)",
+"Gary Cannon",
+"Mark Cohen",
+"Tom Rhodes",
+"Yamaneika Saunders"
 ],
 "ageRestricted": false
 },
@@ -25177,7 +25622,7 @@
 {
 "city": "LAS",
 "id": "1Ad0Z_eGkSbRDio",
-"name": "Comedy Cellar (Las Vegas)",
+"name": "Alonzo Bodden",
 "date": "2026-12-30",
 "time": "21:30",
 "status": "onsale",
@@ -25187,12 +25632,17 @@
 "address": "3700 W Flamingo Rd",
 "lat": 36.117575,
 "lng": -115.187717,
-"url": "https://www.ticketmaster.com/comedy-cellar-las-vegas-las-vegas-nevada-12-30-2026/event/3900642CD8BFBB11",
+"url": "https://www.ticketmaster.com/alonzo-bodden-las-vegas-nevada-12-30-2026/event/3900642CD8BFBB11",
 "priceMin": null,
 "priceMax": null,
 "subGenre": "Comedy",
 "attractions": [
-"Comedy Cellar (Las Vegas)"
+"Alonzo Bodden",
+"Comedy Cellar (Las Vegas)",
+"Gary Cannon",
+"Mark Cohen",
+"Tom Rhodes",
+"Yamaneika Saunders"
 ],
 "ageRestricted": false
 },
@@ -25289,7 +25739,7 @@
 {
 "city": "LAS",
 "id": "1Ad0Z_eGkSbs5if",
-"name": "Comedy Cellar (Las Vegas)",
+"name": "Alonzo Bodden",
 "date": "2026-12-31",
 "time": "19:00",
 "status": "onsale",
@@ -25299,12 +25749,17 @@
 "address": "3700 W Flamingo Rd",
 "lat": 36.117575,
 "lng": -115.187717,
-"url": "https://www.ticketmaster.com/comedy-cellar-las-vegas-las-vegas-nevada-12-31-2026/event/3900642CD8C4BB14",
+"url": "https://www.ticketmaster.com/alonzo-bodden-las-vegas-nevada-12-31-2026/event/3900642CD8C4BB14",
 "priceMin": null,
 "priceMax": null,
 "subGenre": "Comedy",
 "attractions": [
-"Comedy Cellar (Las Vegas)"
+"Alonzo Bodden",
+"Comedy Cellar (Las Vegas)",
+"Gary Cannon",
+"Mark Cohen",
+"Tom Rhodes",
+"Yamaneika Saunders"
 ],
 "ageRestricted": false
 },
@@ -25426,7 +25881,7 @@
 {
 "city": "LAS",
 "id": "1Ad0Z_4GkBlz1SH",
-"name": "Comedy Cellar (Las Vegas)",
+"name": "Alonzo Bodden",
 "date": "2027-01-01",
 "time": "19:00",
 "status": "onsale",
@@ -25436,12 +25891,17 @@
 "address": "3700 W Flamingo Rd",
 "lat": 36.117575,
 "lng": -115.187717,
-"url": "https://www.ticketmaster.com/comedy-cellar-las-vegas-las-vegas-nevada-01-01-2027/event/3900655EABE0ACFC",
+"url": "https://www.ticketmaster.com/alonzo-bodden-las-vegas-nevada-01-01-2027/event/3900655EABE0ACFC",
 "priceMin": null,
 "priceMax": null,
 "subGenre": "Comedy",
 "attractions": [
-"Comedy Cellar (Las Vegas)"
+"Alonzo Bodden",
+"Comedy Cellar (Las Vegas)",
+"Gary Cannon",
+"Mark Cohen",
+"Tom Rhodes",
+"Yamaneika Saunders"
 ],
 "ageRestricted": false
 },
@@ -25464,6 +25924,29 @@
 "subGenre": "Comedy",
 "attractions": [
 "Carlos Mencia",
+"Jimmy Kimmel's Comedy Club - Las Vegas"
+],
+"ageRestricted": false
+},
+{
+"city": "LAS",
+"id": "1Ad0Z_bGkn_ZVdU",
+"name": "Michael Yo at Jimmy Kimmel's Comedy Club",
+"date": "2027-01-01",
+"time": "19:30",
+"status": "onsale",
+"venue": "Jimmy Kimmel's Comedy Club",
+"venueCity": "Las Vegas",
+"state": "NV",
+"address": "3545 S Las Vegas Blvd",
+"lat": 36.11793,
+"lng": -115.171531,
+"url": "https://www.ticketmaster.com/michael-yo-at-jimmy-kimmels-comedy-las-vegas-nevada-01-01-2027/event/3900658A990340F6",
+"priceMin": null,
+"priceMax": null,
+"subGenre": "Comedy",
+"attractions": [
+"Michael Yo",
 "Jimmy Kimmel's Comedy Club - Las Vegas"
 ],
 "ageRestricted": false
@@ -25585,8 +26068,31 @@
 },
 {
 "city": "LAS",
+"id": "1Ad0Z_bGknbT0dV",
+"name": "Michael Yo at Jimmy Kimmel's Comedy Club",
+"date": "2027-01-01",
+"time": "21:30",
+"status": "onsale",
+"venue": "Jimmy Kimmel's Comedy Club",
+"venueCity": "Las Vegas",
+"state": "NV",
+"address": "3545 S Las Vegas Blvd",
+"lat": 36.11793,
+"lng": -115.171531,
+"url": "https://www.ticketmaster.com/michael-yo-at-jimmy-kimmels-comedy-las-vegas-nevada-01-01-2027/event/3900658A98FE40F4",
+"priceMin": null,
+"priceMax": null,
+"subGenre": "Comedy",
+"attractions": [
+"Michael Yo",
+"Jimmy Kimmel's Comedy Club - Las Vegas"
+],
+"ageRestricted": false
+},
+{
+"city": "LAS",
 "id": "1Ad0Z_4GkBlB1SX",
-"name": "Comedy Cellar (Las Vegas)",
+"name": "Alonzo Bodden",
 "date": "2027-01-01",
 "time": "21:30",
 "status": "onsale",
@@ -25596,12 +26102,17 @@
 "address": "3700 W Flamingo Rd",
 "lat": 36.117575,
 "lng": -115.187717,
-"url": "https://www.ticketmaster.com/comedy-cellar-las-vegas-las-vegas-nevada-01-01-2027/event/3900655EABE8ACFE",
+"url": "https://www.ticketmaster.com/alonzo-bodden-las-vegas-nevada-01-01-2027/event/3900655EABE8ACFE",
 "priceMin": null,
 "priceMax": null,
 "subGenre": "Comedy",
 "attractions": [
-"Comedy Cellar (Las Vegas)"
+"Alonzo Bodden",
+"Comedy Cellar (Las Vegas)",
+"Gary Cannon",
+"Mark Cohen",
+"Tom Rhodes",
+"Yamaneika Saunders"
 ],
 "ageRestricted": false
 },
@@ -25631,7 +26142,7 @@
 {
 "city": "LAS",
 "id": "1Ad0Z_4GkBlDQVv",
-"name": "Comedy Cellar (Las Vegas)",
+"name": "Alonzo Bodden",
 "date": "2027-01-02",
 "time": "19:00",
 "status": "onsale",
@@ -25641,12 +26152,17 @@
 "address": "3700 W Flamingo Rd",
 "lat": 36.117575,
 "lng": -115.187717,
-"url": "https://www.ticketmaster.com/comedy-cellar-las-vegas-las-vegas-nevada-01-02-2027/event/3900655EABEDAD01",
+"url": "https://www.ticketmaster.com/alonzo-bodden-las-vegas-nevada-01-02-2027/event/3900655EABEDAD01",
 "priceMin": null,
 "priceMax": null,
 "subGenre": "Comedy",
 "attractions": [
-"Comedy Cellar (Las Vegas)"
+"Alonzo Bodden",
+"Comedy Cellar (Las Vegas)",
+"Gary Cannon",
+"Mark Cohen",
+"Tom Rhodes",
+"Yamaneika Saunders"
 ],
 "ageRestricted": false
 },
@@ -25669,6 +26185,29 @@
 "subGenre": "Comedy",
 "attractions": [
 "Carlos Mencia",
+"Jimmy Kimmel's Comedy Club - Las Vegas"
+],
+"ageRestricted": false
+},
+{
+"city": "LAS",
+"id": "1Ad0Z_bGkn_d0dD",
+"name": "Michael Yo at Jimmy Kimmel's Comedy Club",
+"date": "2027-01-02",
+"time": "19:30",
+"status": "onsale",
+"venue": "Jimmy Kimmel's Comedy Club",
+"venueCity": "Las Vegas",
+"state": "NV",
+"address": "3545 S Las Vegas Blvd",
+"lat": 36.11793,
+"lng": -115.171531,
+"url": "https://www.ticketmaster.com/michael-yo-at-jimmy-kimmels-comedy-las-vegas-nevada-01-02-2027/event/3900658A990E40FB",
+"priceMin": null,
+"priceMax": null,
+"subGenre": "Comedy",
+"attractions": [
+"Michael Yo",
 "Jimmy Kimmel's Comedy Club - Las Vegas"
 ],
 "ageRestricted": false
@@ -25790,6 +26329,29 @@
 },
 {
 "city": "LAS",
+"id": "1Ad0Z_bGkn_efdy",
+"name": "Michael Yo at Jimmy Kimmel's Comedy Club",
+"date": "2027-01-02",
+"time": "21:30",
+"status": "onsale",
+"venue": "Jimmy Kimmel's Comedy Club",
+"venueCity": "Las Vegas",
+"state": "NV",
+"address": "3545 S Las Vegas Blvd",
+"lat": 36.11793,
+"lng": -115.171531,
+"url": "https://www.ticketmaster.com/michael-yo-at-jimmy-kimmels-comedy-las-vegas-nevada-01-02-2027/event/3900658A990940F9",
+"priceMin": null,
+"priceMax": null,
+"subGenre": "Comedy",
+"attractions": [
+"Michael Yo",
+"Jimmy Kimmel's Comedy Club - Las Vegas"
+],
+"ageRestricted": false
+},
+{
+"city": "LAS",
 "id": "1A9ZkffGkdOP0ap",
 "name": "Usama Siddiquee",
 "date": "2027-01-02",
@@ -25835,7 +26397,7 @@
 {
 "city": "LAS",
 "id": "1Ad0Z_4GkBlW1VA",
-"name": "Comedy Cellar (Las Vegas)",
+"name": "Alonzo Bodden",
 "date": "2027-01-02",
 "time": "21:30",
 "status": "onsale",
@@ -25845,12 +26407,17 @@
 "address": "3700 W Flamingo Rd",
 "lat": 36.117575,
 "lng": -115.187717,
-"url": "https://www.ticketmaster.com/comedy-cellar-las-vegas-las-vegas-nevada-01-02-2027/event/3900655EABF4AD05",
+"url": "https://www.ticketmaster.com/alonzo-bodden-las-vegas-nevada-01-02-2027/event/3900655EABF4AD05",
 "priceMin": null,
 "priceMax": null,
 "subGenre": "Comedy",
 "attractions": [
-"Comedy Cellar (Las Vegas)"
+"Alonzo Bodden",
+"Comedy Cellar (Las Vegas)",
+"Gary Cannon",
+"Mark Cohen",
+"Tom Rhodes",
+"Yamaneika Saunders"
 ],
 "ageRestricted": false
 },
@@ -25880,7 +26447,7 @@
 {
 "city": "LAS",
 "id": "1Ad0Z_4GkBlXnVF",
-"name": "Comedy Cellar (Las Vegas)",
+"name": "Alonzo Bodden",
 "date": "2027-01-03",
 "time": "19:00",
 "status": "onsale",
@@ -25890,12 +26457,17 @@
 "address": "3700 W Flamingo Rd",
 "lat": 36.117575,
 "lng": -115.187717,
-"url": "https://www.ticketmaster.com/comedy-cellar-las-vegas-las-vegas-nevada-01-03-2027/event/3900655EABFAAD08",
+"url": "https://www.ticketmaster.com/alonzo-bodden-las-vegas-nevada-01-03-2027/event/3900655EABFAAD08",
 "priceMin": null,
 "priceMax": null,
 "subGenre": "Comedy",
 "attractions": [
-"Comedy Cellar (Las Vegas)"
+"Alonzo Bodden",
+"Comedy Cellar (Las Vegas)",
+"Gary Cannon",
+"Mark Cohen",
+"Tom Rhodes",
+"Yamaneika Saunders"
 ],
 "ageRestricted": false
 },
@@ -26040,7 +26612,7 @@
 {
 "city": "LAS",
 "id": "1Ad0Z_4GkBlTBV1",
-"name": "Comedy Cellar (Las Vegas)",
+"name": "Alonzo Bodden",
 "date": "2027-01-03",
 "time": "21:30",
 "status": "onsale",
@@ -26050,12 +26622,17 @@
 "address": "3700 W Flamingo Rd",
 "lat": 36.117575,
 "lng": -115.187717,
-"url": "https://www.ticketmaster.com/comedy-cellar-las-vegas-las-vegas-nevada-01-03-2027/event/3900655EABFFAD0A",
+"url": "https://www.ticketmaster.com/alonzo-bodden-las-vegas-nevada-01-03-2027/event/3900655EABFFAD0A",
 "priceMin": null,
 "priceMax": null,
 "subGenre": "Comedy",
 "attractions": [
-"Comedy Cellar (Las Vegas)"
+"Alonzo Bodden",
+"Comedy Cellar (Las Vegas)",
+"Gary Cannon",
+"Mark Cohen",
+"Tom Rhodes",
+"Yamaneika Saunders"
 ],
 "ageRestricted": false
 },
@@ -26100,7 +26677,12 @@
 "priceMax": null,
 "subGenre": "Comedy",
 "attractions": [
-"Comedy Cellar (Las Vegas)"
+"Comedy Cellar (Las Vegas)",
+"Danny Jolles",
+"Helen Hong",
+"Jesus Trejo",
+"Mark Cohen",
+"Mike E. Winfield"
 ],
 "ageRestricted": false
 },
@@ -26236,7 +26818,12 @@
 "priceMax": null,
 "subGenre": "Comedy",
 "attractions": [
-"Comedy Cellar (Las Vegas)"
+"Comedy Cellar (Las Vegas)",
+"Danny Jolles",
+"Helen Hong",
+"Jesus Trejo",
+"Mark Cohen",
+"Mike E. Winfield"
 ],
 "ageRestricted": false
 },
@@ -26258,7 +26845,12 @@
 "priceMax": null,
 "subGenre": "Comedy",
 "attractions": [
-"Comedy Cellar (Las Vegas)"
+"Comedy Cellar (Las Vegas)",
+"Danny Jolles",
+"Helen Hong",
+"Jesus Trejo",
+"Mark Cohen",
+"Mike E. Winfield"
 ],
 "ageRestricted": false
 },
@@ -26348,7 +26940,12 @@
 "priceMax": null,
 "subGenre": "Comedy",
 "attractions": [
-"Comedy Cellar (Las Vegas)"
+"Comedy Cellar (Las Vegas)",
+"Danny Jolles",
+"Helen Hong",
+"Jesus Trejo",
+"Mark Cohen",
+"Mike E. Winfield"
 ],
 "ageRestricted": false
 },
@@ -26370,7 +26967,35 @@
 "priceMax": null,
 "subGenre": "Comedy",
 "attractions": [
-"Comedy Cellar (Las Vegas)"
+"Comedy Cellar (Las Vegas)",
+"Danny Jolles",
+"Helen Hong",
+"Jesus Trejo",
+"Mark Cohen",
+"Mike E. Winfield"
+],
+"ageRestricted": false
+},
+{
+"city": "LAS",
+"id": "1Ad0Z_bGkn6mS30",
+"name": "Michael Yo at Jimmy Kimmel's Comedy Club",
+"date": "2027-01-06",
+"time": "19:30",
+"status": "onsale",
+"venue": "Jimmy Kimmel's Comedy Club",
+"venueCity": "Las Vegas",
+"state": "NV",
+"address": "3545 S Las Vegas Blvd",
+"lat": 36.11793,
+"lng": -115.171531,
+"url": "https://www.ticketmaster.com/michael-yo-at-jimmy-kimmels-comedy-las-vegas-nevada-01-06-2027/event/3900658A87BB34A4",
+"priceMin": null,
+"priceMax": null,
+"subGenre": "Comedy",
+"attractions": [
+"Michael Yo",
+"Jimmy Kimmel's Comedy Club - Las Vegas"
 ],
 "ageRestricted": false
 },
@@ -26506,7 +27131,12 @@
 "priceMax": null,
 "subGenre": "Comedy",
 "attractions": [
-"Comedy Cellar (Las Vegas)"
+"Comedy Cellar (Las Vegas)",
+"Danny Jolles",
+"Helen Hong",
+"Jesus Trejo",
+"Mark Cohen",
+"Mike E. Winfield"
 ],
 "ageRestricted": false
 },
@@ -26528,7 +27158,35 @@
 "priceMax": null,
 "subGenre": "Comedy",
 "attractions": [
-"Comedy Cellar (Las Vegas)"
+"Comedy Cellar (Las Vegas)",
+"Danny Jolles",
+"Helen Hong",
+"Jesus Trejo",
+"Mark Cohen",
+"Mike E. Winfield"
+],
+"ageRestricted": false
+},
+{
+"city": "LAS",
+"id": "1Ad0Z_bGktDNwtI",
+"name": "John Caparulo At Jimmy Kimmel's Comedy Club",
+"date": "2027-01-07",
+"time": "19:30",
+"status": "onsale",
+"venue": "Jimmy Kimmel's Comedy Club",
+"venueCity": "Las Vegas",
+"state": "NV",
+"address": "3545 S Las Vegas Blvd",
+"lat": 36.11793,
+"lng": -115.171531,
+"url": "https://www.ticketmaster.com/john-caparulo-at-jimmy-kimmels-comedy-las-vegas-nevada-01-07-2027/event/3900658A7B8F2A68",
+"priceMin": null,
+"priceMax": null,
+"subGenre": "Comedy",
+"attractions": [
+"John Caparulo",
+"Jimmy Kimmel's Comedy Club - Las Vegas"
 ],
 "ageRestricted": false
 },
@@ -26642,7 +27300,12 @@
 "priceMax": null,
 "subGenre": "Comedy",
 "attractions": [
-"Comedy Cellar (Las Vegas)"
+"Comedy Cellar (Las Vegas)",
+"Danny Jolles",
+"Helen Hong",
+"Jesus Trejo",
+"Mark Cohen",
+"Mike E. Winfield"
 ],
 "ageRestricted": false
 },
@@ -26709,7 +27372,12 @@
 "priceMax": null,
 "subGenre": "Comedy",
 "attractions": [
-"Comedy Cellar (Las Vegas)"
+"Comedy Cellar (Las Vegas)",
+"Danny Jolles",
+"Helen Hong",
+"Jesus Trejo",
+"Mark Cohen",
+"Mike E. Winfield"
 ],
 "ageRestricted": false
 },
@@ -26824,7 +27492,12 @@
 "priceMax": null,
 "subGenre": "Comedy",
 "attractions": [
-"Comedy Cellar (Las Vegas)"
+"Comedy Cellar (Las Vegas)",
+"Danny Jolles",
+"Helen Hong",
+"Jesus Trejo",
+"Mark Cohen",
+"Mike E. Winfield"
 ],
 "ageRestricted": false
 },
@@ -26891,7 +27564,12 @@
 "priceMax": null,
 "subGenre": "Comedy",
 "attractions": [
-"Comedy Cellar (Las Vegas)"
+"Comedy Cellar (Las Vegas)",
+"Danny Jolles",
+"Helen Hong",
+"Jesus Trejo",
+"Mark Cohen",
+"Mike E. Winfield"
 ],
 "ageRestricted": false
 },
@@ -27006,7 +27684,12 @@
 "priceMax": null,
 "subGenre": "Comedy",
 "attractions": [
-"Comedy Cellar (Las Vegas)"
+"Comedy Cellar (Las Vegas)",
+"Danny Jolles",
+"Helen Hong",
+"Jesus Trejo",
+"Mark Cohen",
+"Mike E. Winfield"
 ],
 "ageRestricted": false
 },
@@ -27073,7 +27756,12 @@
 "priceMax": null,
 "subGenre": "Comedy",
 "attractions": [
-"Comedy Cellar (Las Vegas)"
+"Comedy Cellar (Las Vegas)",
+"Danny Jolles",
+"Helen Hong",
+"Jesus Trejo",
+"Mark Cohen",
+"Mike E. Winfield"
 ],
 "ageRestricted": false
 },
@@ -27188,7 +27876,12 @@
 "priceMax": null,
 "subGenre": "Comedy",
 "attractions": [
-"Comedy Cellar (Las Vegas)"
+"Comedy Cellar (Las Vegas)",
+"Danny Jolles",
+"Helen Hong",
+"Jesus Trejo",
+"Mark Cohen",
+"Mike E. Winfield"
 ],
 "ageRestricted": false
 },
@@ -27240,7 +27933,7 @@
 {
 "city": "LAS",
 "id": "1Ad0Z_4GkBifngN",
-"name": "Comedy Cellar (Las Vegas)",
+"name": "Adam Hunter",
 "date": "2027-01-11",
 "time": "19:00",
 "status": "onsale",
@@ -27250,12 +27943,17 @@
 "address": "3700 W Flamingo Rd",
 "lat": 36.117575,
 "lng": -115.187717,
-"url": "https://www.ticketmaster.com/comedy-cellar-las-vegas-las-vegas-nevada-01-11-2027/event/3900655EAC52AD63",
+"url": "https://www.ticketmaster.com/adam-hunter-las-vegas-nevada-01-11-2027/event/3900655EAC52AD63",
 "priceMin": null,
 "priceMax": null,
 "subGenre": "Comedy",
 "attractions": [
-"Comedy Cellar (Las Vegas)"
+"Adam Hunter",
+"Comedy Cellar (Las Vegas)",
+"James Mattern",
+"Jaye Devan",
+"Kathleen Dunbar",
+"Mark Cohen"
 ],
 "ageRestricted": false
 },
@@ -27376,7 +28074,7 @@
 {
 "city": "LAS",
 "id": "1Ad0Z_4GkBi4BgI",
-"name": "Comedy Cellar (Las Vegas)",
+"name": "Adam Hunter",
 "date": "2027-01-11",
 "time": "21:30",
 "status": "onsale",
@@ -27386,19 +28084,24 @@
 "address": "3700 W Flamingo Rd",
 "lat": 36.117575,
 "lng": -115.187717,
-"url": "https://www.ticketmaster.com/comedy-cellar-las-vegas-las-vegas-nevada-01-11-2027/event/3900655EAC57AD68",
+"url": "https://www.ticketmaster.com/adam-hunter-las-vegas-nevada-01-11-2027/event/3900655EAC57AD68",
 "priceMin": null,
 "priceMax": null,
 "subGenre": "Comedy",
 "attractions": [
-"Comedy Cellar (Las Vegas)"
+"Adam Hunter",
+"Comedy Cellar (Las Vegas)",
+"James Mattern",
+"Jaye Devan",
+"Kathleen Dunbar",
+"Mark Cohen"
 ],
 "ageRestricted": false
 },
 {
 "city": "LAS",
 "id": "1Ad0Z_4GkBi91U6",
-"name": "Comedy Cellar (Las Vegas)",
+"name": "Adam Hunter",
 "date": "2027-01-12",
 "time": "19:00",
 "status": "onsale",
@@ -27408,12 +28111,17 @@
 "address": "3700 W Flamingo Rd",
 "lat": 36.117575,
 "lng": -115.187717,
-"url": "https://www.ticketmaster.com/comedy-cellar-las-vegas-las-vegas-nevada-01-12-2027/event/3900655EAC5CAD87",
+"url": "https://www.ticketmaster.com/adam-hunter-las-vegas-nevada-01-12-2027/event/3900655EAC5CAD87",
 "priceMin": null,
 "priceMax": null,
 "subGenre": "Comedy",
 "attractions": [
-"Comedy Cellar (Las Vegas)"
+"Adam Hunter",
+"Comedy Cellar (Las Vegas)",
+"James Mattern",
+"Jaye Devan",
+"Kathleen Dunbar",
+"Mark Cohen"
 ],
 "ageRestricted": false
 },
@@ -27488,7 +28196,7 @@
 {
 "city": "LAS",
 "id": "1Ad0Z_4GkBibQUa",
-"name": "Comedy Cellar (Las Vegas)",
+"name": "Adam Hunter",
 "date": "2027-01-12",
 "time": "21:30",
 "status": "onsale",
@@ -27498,19 +28206,24 @@
 "address": "3700 W Flamingo Rd",
 "lat": 36.117575,
 "lng": -115.187717,
-"url": "https://www.ticketmaster.com/comedy-cellar-las-vegas-las-vegas-nevada-01-12-2027/event/3900655EAC61AD89",
+"url": "https://www.ticketmaster.com/adam-hunter-las-vegas-nevada-01-12-2027/event/3900655EAC61AD89",
 "priceMin": null,
 "priceMax": null,
 "subGenre": "Comedy",
 "attractions": [
-"Comedy Cellar (Las Vegas)"
+"Adam Hunter",
+"Comedy Cellar (Las Vegas)",
+"James Mattern",
+"Jaye Devan",
+"Kathleen Dunbar",
+"Mark Cohen"
 ],
 "ageRestricted": false
 },
 {
 "city": "LAS",
 "id": "1Ad0Z_4GkBi_nUu",
-"name": "Comedy Cellar (Las Vegas)",
+"name": "Adam Hunter",
 "date": "2027-01-13",
 "time": "19:00",
 "status": "onsale",
@@ -27520,12 +28233,40 @@
 "address": "3700 W Flamingo Rd",
 "lat": 36.117575,
 "lng": -115.187717,
-"url": "https://www.ticketmaster.com/comedy-cellar-las-vegas-las-vegas-nevada-01-13-2027/event/3900655EAC66AD8D",
+"url": "https://www.ticketmaster.com/adam-hunter-las-vegas-nevada-01-13-2027/event/3900655EAC66AD8D",
 "priceMin": null,
 "priceMax": null,
 "subGenre": "Comedy",
 "attractions": [
-"Comedy Cellar (Las Vegas)"
+"Adam Hunter",
+"Comedy Cellar (Las Vegas)",
+"James Mattern",
+"Jaye Devan",
+"Kathleen Dunbar",
+"Mark Cohen"
+],
+"ageRestricted": false
+},
+{
+"city": "LAS",
+"id": "1Ad0Z_bGkn6Yd3I",
+"name": "Michael Yo at Jimmy Kimmel's Comedy Club",
+"date": "2027-01-13",
+"time": "19:30",
+"status": "onsale",
+"venue": "Jimmy Kimmel's Comedy Club",
+"venueCity": "Las Vegas",
+"state": "NV",
+"address": "3545 S Las Vegas Blvd",
+"lat": 36.11793,
+"lng": -115.171531,
+"url": "https://www.ticketmaster.com/michael-yo-at-jimmy-kimmels-comedy-las-vegas-nevada-01-13-2027/event/3900658A87C034A8",
+"priceMin": null,
+"priceMax": null,
+"subGenre": "Comedy",
+"attractions": [
+"Michael Yo",
+"Jimmy Kimmel's Comedy Club - Las Vegas"
 ],
 "ageRestricted": false
 },
@@ -27645,7 +28386,7 @@
 {
 "city": "LAS",
 "id": "1Ad0Z_4GkBiQBU8",
-"name": "Comedy Cellar (Las Vegas)",
+"name": "Adam Hunter",
 "date": "2027-01-13",
 "time": "21:30",
 "status": "onsale",
@@ -27655,19 +28396,24 @@
 "address": "3700 W Flamingo Rd",
 "lat": 36.117575,
 "lng": -115.187717,
-"url": "https://www.ticketmaster.com/comedy-cellar-las-vegas-las-vegas-nevada-01-13-2027/event/3900655EAC6BAD90",
+"url": "https://www.ticketmaster.com/adam-hunter-las-vegas-nevada-01-13-2027/event/3900655EAC6BAD90",
 "priceMin": null,
 "priceMax": null,
 "subGenre": "Comedy",
 "attractions": [
-"Comedy Cellar (Las Vegas)"
+"Adam Hunter",
+"Comedy Cellar (Las Vegas)",
+"James Mattern",
+"Jaye Devan",
+"Kathleen Dunbar",
+"Mark Cohen"
 ],
 "ageRestricted": false
 },
 {
 "city": "LAS",
 "id": "1Ad0Z_4GkBihBUp",
-"name": "Comedy Cellar (Las Vegas)",
+"name": "Adam Hunter",
 "date": "2027-01-14",
 "time": "19:00",
 "status": "onsale",
@@ -27677,12 +28423,40 @@
 "address": "3700 W Flamingo Rd",
 "lat": 36.117575,
 "lng": -115.187717,
-"url": "https://www.ticketmaster.com/comedy-cellar-las-vegas-las-vegas-nevada-01-14-2027/event/3900655EAC6FAD96",
+"url": "https://www.ticketmaster.com/adam-hunter-las-vegas-nevada-01-14-2027/event/3900655EAC6FAD96",
 "priceMin": null,
 "priceMax": null,
 "subGenre": "Comedy",
 "attractions": [
-"Comedy Cellar (Las Vegas)"
+"Adam Hunter",
+"Comedy Cellar (Las Vegas)",
+"James Mattern",
+"Jaye Devan",
+"Kathleen Dunbar",
+"Mark Cohen"
+],
+"ageRestricted": false
+},
+{
+"city": "LAS",
+"id": "1Ad0Z_bGktDPxtM",
+"name": "John Caparulo At Jimmy Kimmel's Comedy Club",
+"date": "2027-01-14",
+"time": "19:30",
+"status": "onsale",
+"venue": "Jimmy Kimmel's Comedy Club",
+"venueCity": "Las Vegas",
+"state": "NV",
+"address": "3545 S Las Vegas Blvd",
+"lat": 36.11793,
+"lng": -115.171531,
+"url": "https://www.ticketmaster.com/john-caparulo-at-jimmy-kimmels-comedy-las-vegas-nevada-01-14-2027/event/3900658A7B962A77",
+"priceMin": null,
+"priceMax": null,
+"subGenre": "Comedy",
+"attractions": [
+"John Caparulo",
+"Jimmy Kimmel's Comedy Club - Las Vegas"
 ],
 "ageRestricted": false
 },
@@ -27802,7 +28576,7 @@
 {
 "city": "LAS",
 "id": "1Ad0Z_4GkBiq1U_",
-"name": "Comedy Cellar (Las Vegas)",
+"name": "Adam Hunter",
 "date": "2027-01-14",
 "time": "21:30",
 "status": "onsale",
@@ -27812,12 +28586,17 @@
 "address": "3700 W Flamingo Rd",
 "lat": 36.117575,
 "lng": -115.187717,
-"url": "https://www.ticketmaster.com/comedy-cellar-las-vegas-las-vegas-nevada-01-14-2027/event/3900655EAC74AD99",
+"url": "https://www.ticketmaster.com/adam-hunter-las-vegas-nevada-01-14-2027/event/3900655EAC74AD99",
 "priceMin": null,
 "priceMax": null,
 "subGenre": "Comedy",
 "attractions": [
-"Comedy Cellar (Las Vegas)"
+"Adam Hunter",
+"Comedy Cellar (Las Vegas)",
+"James Mattern",
+"Jaye Devan",
+"Kathleen Dunbar",
+"Mark Cohen"
 ],
 "ageRestricted": false
 },
@@ -27868,7 +28647,7 @@
 {
 "city": "LAS",
 "id": "1Ad0Z_4GkBirQUh",
-"name": "Comedy Cellar (Las Vegas)",
+"name": "Adam Hunter",
 "date": "2027-01-15",
 "time": "19:00",
 "status": "onsale",
@@ -27878,12 +28657,17 @@
 "address": "3700 W Flamingo Rd",
 "lat": 36.117575,
 "lng": -115.187717,
-"url": "https://www.ticketmaster.com/comedy-cellar-las-vegas-las-vegas-nevada-01-15-2027/event/3900655EAC79AD9B",
+"url": "https://www.ticketmaster.com/adam-hunter-las-vegas-nevada-01-15-2027/event/3900655EAC79AD9B",
 "priceMin": null,
 "priceMax": null,
 "subGenre": "Comedy",
 "attractions": [
-"Comedy Cellar (Las Vegas)"
+"Adam Hunter",
+"Comedy Cellar (Las Vegas)",
+"James Mattern",
+"Jaye Devan",
+"Kathleen Dunbar",
+"Mark Cohen"
 ],
 "ageRestricted": false
 },
@@ -28048,7 +28832,7 @@
 {
 "city": "LAS",
 "id": "1Ad0Z_4GkBiLnUr",
-"name": "Comedy Cellar (Las Vegas)",
+"name": "Adam Hunter",
 "date": "2027-01-15",
 "time": "21:30",
 "status": "onsale",
@@ -28058,12 +28842,17 @@
 "address": "3700 W Flamingo Rd",
 "lat": 36.117575,
 "lng": -115.187717,
-"url": "https://www.ticketmaster.com/comedy-cellar-las-vegas-las-vegas-nevada-01-15-2027/event/3900655EAC7EAD9E",
+"url": "https://www.ticketmaster.com/adam-hunter-las-vegas-nevada-01-15-2027/event/3900655EAC7EAD9E",
 "priceMin": null,
 "priceMax": null,
 "subGenre": "Comedy",
 "attractions": [
-"Comedy Cellar (Las Vegas)"
+"Adam Hunter",
+"Comedy Cellar (Las Vegas)",
+"James Mattern",
+"Jaye Devan",
+"Kathleen Dunbar",
+"Mark Cohen"
 ],
 "ageRestricted": false
 },
@@ -28114,7 +28903,7 @@
 {
 "city": "LAS",
 "id": "1Ad0Z_4GkBiOBUO",
-"name": "Comedy Cellar (Las Vegas)",
+"name": "Adam Hunter",
 "date": "2027-01-16",
 "time": "19:00",
 "status": "onsale",
@@ -28124,12 +28913,17 @@
 "address": "3700 W Flamingo Rd",
 "lat": 36.117575,
 "lng": -115.187717,
-"url": "https://www.ticketmaster.com/comedy-cellar-las-vegas-las-vegas-nevada-01-16-2027/event/3900655EAC83ADA0",
+"url": "https://www.ticketmaster.com/adam-hunter-las-vegas-nevada-01-16-2027/event/3900655EAC83ADA0",
 "priceMin": null,
 "priceMax": null,
 "subGenre": "Comedy",
 "attractions": [
-"Comedy Cellar (Las Vegas)"
+"Adam Hunter",
+"Comedy Cellar (Las Vegas)",
+"James Mattern",
+"Jaye Devan",
+"Kathleen Dunbar",
+"Mark Cohen"
 ],
 "ageRestricted": false
 },
@@ -28316,7 +29110,7 @@
 {
 "city": "LAS",
 "id": "1Ad0Z_4GkBix1UN",
-"name": "Comedy Cellar (Las Vegas)",
+"name": "Adam Hunter",
 "date": "2027-01-16",
 "time": "21:30",
 "status": "onsale",
@@ -28326,12 +29120,17 @@
 "address": "3700 W Flamingo Rd",
 "lat": 36.117575,
 "lng": -115.187717,
-"url": "https://www.ticketmaster.com/comedy-cellar-las-vegas-las-vegas-nevada-01-16-2027/event/3900655EAC88ADA3",
+"url": "https://www.ticketmaster.com/adam-hunter-las-vegas-nevada-01-16-2027/event/3900655EAC88ADA3",
 "priceMin": null,
 "priceMax": null,
 "subGenre": "Comedy",
 "attractions": [
-"Comedy Cellar (Las Vegas)"
+"Adam Hunter",
+"Comedy Cellar (Las Vegas)",
+"James Mattern",
+"Jaye Devan",
+"Kathleen Dunbar",
+"Mark Cohen"
 ],
 "ageRestricted": false
 },
@@ -28382,7 +29181,7 @@
 {
 "city": "LAS",
 "id": "1Ad0Z_4GkBiNQUP",
-"name": "Comedy Cellar (Las Vegas)",
+"name": "Adam Hunter",
 "date": "2027-01-17",
 "time": "19:00",
 "status": "onsale",
@@ -28392,12 +29191,17 @@
 "address": "3700 W Flamingo Rd",
 "lat": 36.117575,
 "lng": -115.187717,
-"url": "https://www.ticketmaster.com/comedy-cellar-las-vegas-las-vegas-nevada-01-17-2027/event/3900655EAC8DADA5",
+"url": "https://www.ticketmaster.com/adam-hunter-las-vegas-nevada-01-17-2027/event/3900655EAC8DADA5",
 "priceMin": null,
 "priceMax": null,
 "subGenre": "Comedy",
 "attractions": [
-"Comedy Cellar (Las Vegas)"
+"Adam Hunter",
+"Comedy Cellar (Las Vegas)",
+"James Mattern",
+"Jaye Devan",
+"Kathleen Dunbar",
+"Mark Cohen"
 ],
 "ageRestricted": false
 },
@@ -28540,7 +29344,7 @@
 {
 "city": "LAS",
 "id": "1Ad0Z_4GkBi0nUE",
-"name": "Comedy Cellar (Las Vegas)",
+"name": "Adam Hunter",
 "date": "2027-01-17",
 "time": "21:30",
 "status": "onsale",
@@ -28550,12 +29354,17 @@
 "address": "3700 W Flamingo Rd",
 "lat": 36.117575,
 "lng": -115.187717,
-"url": "https://www.ticketmaster.com/comedy-cellar-las-vegas-las-vegas-nevada-01-17-2027/event/3900655EAC92ADA7",
+"url": "https://www.ticketmaster.com/adam-hunter-las-vegas-nevada-01-17-2027/event/3900655EAC92ADA7",
 "priceMin": null,
 "priceMax": null,
 "subGenre": "Comedy",
 "attractions": [
-"Comedy Cellar (Las Vegas)"
+"Adam Hunter",
+"Comedy Cellar (Las Vegas)",
+"James Mattern",
+"Jaye Devan",
+"Kathleen Dunbar",
+"Mark Cohen"
 ],
 "ageRestricted": false
 },
@@ -28621,7 +29430,12 @@
 "priceMax": null,
 "subGenre": "Comedy",
 "attractions": [
-"Comedy Cellar (Las Vegas)"
+"Comedy Cellar (Las Vegas)",
+"Greg Vaccariello",
+"Jackie Fabulous",
+"Jason Cheny",
+"Mark Cohen",
+"Ryan Goodcase"
 ],
 "ageRestricted": false
 },
@@ -28779,7 +29593,12 @@
 "priceMax": null,
 "subGenre": "Comedy",
 "attractions": [
-"Comedy Cellar (Las Vegas)"
+"Comedy Cellar (Las Vegas)",
+"Greg Vaccariello",
+"Jackie Fabulous",
+"Jason Cheny",
+"Mark Cohen",
+"Ryan Goodcase"
 ],
 "ageRestricted": false
 },
@@ -28823,7 +29642,12 @@
 "priceMax": null,
 "subGenre": "Comedy",
 "attractions": [
-"Comedy Cellar (Las Vegas)"
+"Comedy Cellar (Las Vegas)",
+"Greg Vaccariello",
+"Jackie Fabulous",
+"Jason Cheny",
+"Mark Cohen",
+"Ryan Goodcase"
 ],
 "ageRestricted": false
 },
@@ -28957,7 +29781,12 @@
 "priceMax": null,
 "subGenre": "Comedy",
 "attractions": [
-"Comedy Cellar (Las Vegas)"
+"Comedy Cellar (Las Vegas)",
+"Greg Vaccariello",
+"Jackie Fabulous",
+"Jason Cheny",
+"Mark Cohen",
+"Ryan Goodcase"
 ],
 "ageRestricted": false
 },
@@ -28979,7 +29808,12 @@
 "priceMax": null,
 "subGenre": "Comedy",
 "attractions": [
-"Comedy Cellar (Las Vegas)"
+"Comedy Cellar (Las Vegas)",
+"Greg Vaccariello",
+"Jackie Fabulous",
+"Jason Cheny",
+"Mark Cohen",
+"Ryan Goodcase"
 ],
 "ageRestricted": false
 },
@@ -29002,6 +29836,29 @@
 "subGenre": "Comedy",
 "attractions": [
 "Terry Fator"
+],
+"ageRestricted": false
+},
+{
+"city": "LAS",
+"id": "1Ad0Z_bGkn6sK3m",
+"name": "Michael Yo at Jimmy Kimmel's Comedy Club",
+"date": "2027-01-20",
+"time": "19:30",
+"status": "onsale",
+"venue": "Jimmy Kimmel's Comedy Club",
+"venueCity": "Las Vegas",
+"state": "NV",
+"address": "3545 S Las Vegas Blvd",
+"lat": 36.11793,
+"lng": -115.171531,
+"url": "https://www.ticketmaster.com/michael-yo-at-jimmy-kimmels-comedy-las-vegas-nevada-01-20-2027/event/3900658A87C534AE",
+"priceMin": null,
+"priceMax": null,
+"subGenre": "Comedy",
+"attractions": [
+"Michael Yo",
+"Jimmy Kimmel's Comedy Club - Las Vegas"
 ],
 "ageRestricted": false
 },
@@ -29136,7 +29993,12 @@
 "priceMax": null,
 "subGenre": "Comedy",
 "attractions": [
-"Comedy Cellar (Las Vegas)"
+"Comedy Cellar (Las Vegas)",
+"Greg Vaccariello",
+"Jackie Fabulous",
+"Jason Cheny",
+"Mark Cohen",
+"Ryan Goodcase"
 ],
 "ageRestricted": false
 },
@@ -29158,7 +30020,12 @@
 "priceMax": null,
 "subGenre": "Comedy",
 "attractions": [
-"Comedy Cellar (Las Vegas)"
+"Comedy Cellar (Las Vegas)",
+"Greg Vaccariello",
+"Jackie Fabulous",
+"Jason Cheny",
+"Mark Cohen",
+"Ryan Goodcase"
 ],
 "ageRestricted": false
 },
@@ -29181,6 +30048,29 @@
 "subGenre": "Comedy",
 "attractions": [
 "Terry Fator"
+],
+"ageRestricted": false
+},
+{
+"city": "LAS",
+"id": "1Ad0Z_bGktDJwnr",
+"name": "John Caparulo At Jimmy Kimmel's Comedy Club",
+"date": "2027-01-21",
+"time": "19:30",
+"status": "onsale",
+"venue": "Jimmy Kimmel's Comedy Club",
+"venueCity": "Las Vegas",
+"state": "NV",
+"address": "3545 S Las Vegas Blvd",
+"lat": 36.11793,
+"lng": -115.171531,
+"url": "https://www.ticketmaster.com/john-caparulo-at-jimmy-kimmels-comedy-las-vegas-nevada-01-21-2027/event/3900658A7B9B2A9E",
+"priceMin": null,
+"priceMax": null,
+"subGenre": "Comedy",
+"attractions": [
+"John Caparulo",
+"Jimmy Kimmel's Comedy Club - Las Vegas"
 ],
 "ageRestricted": false
 },
@@ -29337,7 +30227,12 @@
 "priceMax": null,
 "subGenre": "Comedy",
 "attractions": [
-"Comedy Cellar (Las Vegas)"
+"Comedy Cellar (Las Vegas)",
+"Greg Vaccariello",
+"Jackie Fabulous",
+"Jason Cheny",
+"Mark Cohen",
+"Ryan Goodcase"
 ],
 "ageRestricted": false
 },
@@ -29403,7 +30298,12 @@
 "priceMax": null,
 "subGenre": "Comedy",
 "attractions": [
-"Comedy Cellar (Las Vegas)"
+"Comedy Cellar (Las Vegas)",
+"Greg Vaccariello",
+"Jackie Fabulous",
+"Jason Cheny",
+"Mark Cohen",
+"Ryan Goodcase"
 ],
 "ageRestricted": false
 },
@@ -29674,7 +30574,12 @@
 "priceMax": null,
 "subGenre": "Comedy",
 "attractions": [
-"Comedy Cellar (Las Vegas)"
+"Comedy Cellar (Las Vegas)",
+"Greg Vaccariello",
+"Jackie Fabulous",
+"Jason Cheny",
+"Mark Cohen",
+"Ryan Goodcase"
 ],
 "ageRestricted": false
 },
@@ -29740,7 +30645,12 @@
 "priceMax": null,
 "subGenre": "Comedy",
 "attractions": [
-"Comedy Cellar (Las Vegas)"
+"Comedy Cellar (Las Vegas)",
+"Greg Vaccariello",
+"Jackie Fabulous",
+"Jason Cheny",
+"Mark Cohen",
+"Ryan Goodcase"
 ],
 "ageRestricted": false
 },
@@ -30055,7 +30965,12 @@
 "priceMax": null,
 "subGenre": "Comedy",
 "attractions": [
-"Comedy Cellar (Las Vegas)"
+"Comedy Cellar (Las Vegas)",
+"Greg Vaccariello",
+"Jackie Fabulous",
+"Jason Cheny",
+"Mark Cohen",
+"Ryan Goodcase"
 ],
 "ageRestricted": false
 },
@@ -30121,7 +31036,12 @@
 "priceMax": null,
 "subGenre": "Comedy",
 "attractions": [
-"Comedy Cellar (Las Vegas)"
+"Comedy Cellar (Las Vegas)",
+"Greg Vaccariello",
+"Jackie Fabulous",
+"Jason Cheny",
+"Mark Cohen",
+"Ryan Goodcase"
 ],
 "ageRestricted": false
 },
@@ -30279,7 +31199,12 @@
 "priceMax": null,
 "subGenre": "Comedy",
 "attractions": [
-"Comedy Cellar (Las Vegas)"
+"Comedy Cellar (Las Vegas)",
+"Greg Vaccariello",
+"Jackie Fabulous",
+"Jason Cheny",
+"Mark Cohen",
+"Ryan Goodcase"
 ],
 "ageRestricted": false
 },
@@ -30308,7 +31233,7 @@
 {
 "city": "LAS",
 "id": "1Ad0Z_4GkBiz5vG",
-"name": "Comedy Cellar (Las Vegas)",
+"name": "Chloe Hilliard",
 "date": "2027-01-25",
 "time": "19:00",
 "status": "onsale",
@@ -30318,12 +31243,17 @@
 "address": "3700 W Flamingo Rd",
 "lat": 36.117575,
 "lng": -115.187717,
-"url": "https://www.ticketmaster.com/comedy-cellar-las-vegas-las-vegas-nevada-01-25-2027/event/3900655EACE0B04C",
+"url": "https://www.ticketmaster.com/chloe-hilliard-las-vegas-nevada-01-25-2027/event/3900655EACE0B04C",
 "priceMin": null,
 "priceMax": null,
 "subGenre": "Comedy",
 "attractions": [
-"Comedy Cellar (Las Vegas)"
+"Chloe Hilliard",
+"Comedy Cellar (Las Vegas)",
+"Kermet Apio",
+"Mark Cohen",
+"Nick Griffin",
+"Peter Revello"
 ],
 "ageRestricted": false
 },
@@ -30468,7 +31398,7 @@
 {
 "city": "LAS",
 "id": "1Ad0Z_4GkBiyhv8",
-"name": "Comedy Cellar (Las Vegas)",
+"name": "Chloe Hilliard",
 "date": "2027-01-25",
 "time": "21:30",
 "status": "onsale",
@@ -30478,19 +31408,24 @@
 "address": "3700 W Flamingo Rd",
 "lat": 36.117575,
 "lng": -115.187717,
-"url": "https://www.ticketmaster.com/comedy-cellar-las-vegas-las-vegas-nevada-01-25-2027/event/3900655EACE5B050",
+"url": "https://www.ticketmaster.com/chloe-hilliard-las-vegas-nevada-01-25-2027/event/3900655EACE5B050",
 "priceMin": null,
 "priceMax": null,
 "subGenre": "Comedy",
 "attractions": [
-"Comedy Cellar (Las Vegas)"
+"Chloe Hilliard",
+"Comedy Cellar (Las Vegas)",
+"Kermet Apio",
+"Mark Cohen",
+"Nick Griffin",
+"Peter Revello"
 ],
 "ageRestricted": false
 },
 {
 "city": "LAS",
 "id": "1Ad0Z_4GkBiBlvp",
-"name": "Comedy Cellar (Las Vegas)",
+"name": "Chloe Hilliard",
 "date": "2027-01-26",
 "time": "19:00",
 "status": "onsale",
@@ -30500,12 +31435,17 @@
 "address": "3700 W Flamingo Rd",
 "lat": 36.117575,
 "lng": -115.187717,
-"url": "https://www.ticketmaster.com/comedy-cellar-las-vegas-las-vegas-nevada-01-26-2027/event/3900655EACEAB056",
+"url": "https://www.ticketmaster.com/chloe-hilliard-las-vegas-nevada-01-26-2027/event/3900655EACEAB056",
 "priceMin": null,
 "priceMax": null,
 "subGenre": "Comedy",
 "attractions": [
-"Comedy Cellar (Las Vegas)"
+"Chloe Hilliard",
+"Comedy Cellar (Las Vegas)",
+"Kermet Apio",
+"Mark Cohen",
+"Nick Griffin",
+"Peter Revello"
 ],
 "ageRestricted": false
 },
@@ -30604,7 +31544,7 @@
 {
 "city": "LAS",
 "id": "1Ad0Z_4GkBiDDvj",
-"name": "Comedy Cellar (Las Vegas)",
+"name": "Chloe Hilliard",
 "date": "2027-01-26",
 "time": "21:30",
 "status": "onsale",
@@ -30614,19 +31554,24 @@
 "address": "3700 W Flamingo Rd",
 "lat": 36.117575,
 "lng": -115.187717,
-"url": "https://www.ticketmaster.com/comedy-cellar-las-vegas-las-vegas-nevada-01-26-2027/event/3900655EACEFB05C",
+"url": "https://www.ticketmaster.com/chloe-hilliard-las-vegas-nevada-01-26-2027/event/3900655EACEFB05C",
 "priceMin": null,
 "priceMax": null,
 "subGenre": "Comedy",
 "attractions": [
-"Comedy Cellar (Las Vegas)"
+"Chloe Hilliard",
+"Comedy Cellar (Las Vegas)",
+"Kermet Apio",
+"Mark Cohen",
+"Nick Griffin",
+"Peter Revello"
 ],
 "ageRestricted": false
 },
 {
 "city": "LAS",
 "id": "1Ad0Z_4GkBiW5vO",
-"name": "Comedy Cellar (Las Vegas)",
+"name": "Chloe Hilliard",
 "date": "2027-01-27",
 "time": "19:00",
 "status": "onsale",
@@ -30636,12 +31581,40 @@
 "address": "3700 W Flamingo Rd",
 "lat": 36.117575,
 "lng": -115.187717,
-"url": "https://www.ticketmaster.com/comedy-cellar-las-vegas-las-vegas-nevada-01-27-2027/event/3900655EACF4B060",
+"url": "https://www.ticketmaster.com/chloe-hilliard-las-vegas-nevada-01-27-2027/event/3900655EACF4B060",
 "priceMin": null,
 "priceMax": null,
 "subGenre": "Comedy",
 "attractions": [
-"Comedy Cellar (Las Vegas)"
+"Chloe Hilliard",
+"Comedy Cellar (Las Vegas)",
+"Kermet Apio",
+"Mark Cohen",
+"Nick Griffin",
+"Peter Revello"
+],
+"ageRestricted": false
+},
+{
+"city": "LAS",
+"id": "1Ad0Z_bGkn6wS3w",
+"name": "Michael Yo at Jimmy Kimmel's Comedy Club",
+"date": "2027-01-27",
+"time": "19:30",
+"status": "onsale",
+"venue": "Jimmy Kimmel's Comedy Club",
+"venueCity": "Las Vegas",
+"state": "NV",
+"address": "3545 S Las Vegas Blvd",
+"lat": 36.11793,
+"lng": -115.171531,
+"url": "https://www.ticketmaster.com/michael-yo-at-jimmy-kimmels-comedy-las-vegas-nevada-01-27-2027/event/3900658A87CB34B2",
+"priceMin": null,
+"priceMax": null,
+"subGenre": "Comedy",
+"attractions": [
+"Michael Yo",
+"Jimmy Kimmel's Comedy Club - Las Vegas"
 ],
 "ageRestricted": false
 },
@@ -30763,7 +31736,7 @@
 {
 "city": "LAS",
 "id": "1Ad0Z_4GkBiX5vJ",
-"name": "Comedy Cellar (Las Vegas)",
+"name": "Chloe Hilliard",
 "date": "2027-01-27",
 "time": "21:30",
 "status": "onsale",
@@ -30773,19 +31746,24 @@
 "address": "3700 W Flamingo Rd",
 "lat": 36.117575,
 "lng": -115.187717,
-"url": "https://www.ticketmaster.com/comedy-cellar-las-vegas-las-vegas-nevada-01-27-2027/event/3900655EACF8B066",
+"url": "https://www.ticketmaster.com/chloe-hilliard-las-vegas-nevada-01-27-2027/event/3900655EACF8B066",
 "priceMin": null,
 "priceMax": null,
 "subGenre": "Comedy",
 "attractions": [
-"Comedy Cellar (Las Vegas)"
+"Chloe Hilliard",
+"Comedy Cellar (Las Vegas)",
+"Kermet Apio",
+"Mark Cohen",
+"Nick Griffin",
+"Peter Revello"
 ],
 "ageRestricted": false
 },
 {
 "city": "LAS",
 "id": "1Ad0Z_4GkBiThvY",
-"name": "Comedy Cellar (Las Vegas)",
+"name": "Chloe Hilliard",
 "date": "2027-01-28",
 "time": "19:00",
 "status": "onsale",
@@ -30795,12 +31773,40 @@
 "address": "3700 W Flamingo Rd",
 "lat": 36.117575,
 "lng": -115.187717,
-"url": "https://www.ticketmaster.com/comedy-cellar-las-vegas-las-vegas-nevada-01-28-2027/event/3900655EACFDB070",
+"url": "https://www.ticketmaster.com/chloe-hilliard-las-vegas-nevada-01-28-2027/event/3900655EACFDB070",
 "priceMin": null,
 "priceMax": null,
 "subGenre": "Comedy",
 "attractions": [
-"Comedy Cellar (Las Vegas)"
+"Chloe Hilliard",
+"Comedy Cellar (Las Vegas)",
+"Kermet Apio",
+"Mark Cohen",
+"Nick Griffin",
+"Peter Revello"
+],
+"ageRestricted": false
+},
+{
+"city": "LAS",
+"id": "1Ad0Z_bGktDIenY",
+"name": "John Caparulo At Jimmy Kimmel's Comedy Club",
+"date": "2027-01-28",
+"time": "19:30",
+"status": "onsale",
+"venue": "Jimmy Kimmel's Comedy Club",
+"venueCity": "Las Vegas",
+"state": "NV",
+"address": "3545 S Las Vegas Blvd",
+"lat": 36.11793,
+"lng": -115.171531,
+"url": "https://www.ticketmaster.com/john-caparulo-at-jimmy-kimmels-comedy-las-vegas-nevada-01-28-2027/event/3900658A7BA02AB0",
+"priceMin": null,
+"priceMax": null,
+"subGenre": "Comedy",
+"attractions": [
+"John Caparulo",
+"Jimmy Kimmel's Comedy Club - Las Vegas"
 ],
 "ageRestricted": false
 },
@@ -30921,7 +31927,7 @@
 {
 "city": "LAS",
 "id": "1Ad0Z_4GkBcZlvU",
-"name": "Comedy Cellar (Las Vegas)",
+"name": "Chloe Hilliard",
 "date": "2027-01-28",
 "time": "21:30",
 "status": "onsale",
@@ -30931,12 +31937,17 @@
 "address": "3700 W Flamingo Rd",
 "lat": 36.117575,
 "lng": -115.187717,
-"url": "https://www.ticketmaster.com/comedy-cellar-las-vegas-las-vegas-nevada-01-28-2027/event/3900655EAD02B076",
+"url": "https://www.ticketmaster.com/chloe-hilliard-las-vegas-nevada-01-28-2027/event/3900655EAD02B076",
 "priceMin": null,
 "priceMax": null,
 "subGenre": "Comedy",
 "attractions": [
-"Comedy Cellar (Las Vegas)"
+"Chloe Hilliard",
+"Comedy Cellar (Las Vegas)",
+"Kermet Apio",
+"Mark Cohen",
+"Nick Griffin",
+"Peter Revello"
 ],
 "ageRestricted": false
 },
@@ -30988,7 +31999,7 @@
 {
 "city": "LAS",
 "id": "1Ad0Z_4GkBce5vW",
-"name": "Comedy Cellar (Las Vegas)",
+"name": "Chloe Hilliard",
 "date": "2027-01-29",
 "time": "19:00",
 "status": "onsale",
@@ -30998,12 +32009,17 @@
 "address": "3700 W Flamingo Rd",
 "lat": 36.117575,
 "lng": -115.187717,
-"url": "https://www.ticketmaster.com/comedy-cellar-las-vegas-las-vegas-nevada-01-29-2027/event/3900655EAD08B07D",
+"url": "https://www.ticketmaster.com/chloe-hilliard-las-vegas-nevada-01-29-2027/event/3900655EAD08B07D",
 "priceMin": null,
 "priceMax": null,
 "subGenre": "Comedy",
 "attractions": [
-"Comedy Cellar (Las Vegas)"
+"Chloe Hilliard",
+"Comedy Cellar (Las Vegas)",
+"Kermet Apio",
+"Mark Cohen",
+"Nick Griffin",
+"Peter Revello"
 ],
 "ageRestricted": false
 },
@@ -31123,6 +32139,28 @@
 },
 {
 "city": "LAS",
+"id": "1A9ZkpaGkdvTP1e",
+"name": "Aziz Ansari | Official Fontainebleau Ticket + Hotel Packages",
+"date": "2027-01-29",
+"time": "20:00",
+"status": "onsale",
+"venue": "Fontainebleau Las Vegas",
+"venueCity": "Las Vegas",
+"state": "NV",
+"address": "2777 S Las Vegas Blvd",
+"lat": 36.13674,
+"lng": -115.16126,
+"url": "https://ad.doubleclick.net/ddm/clk/658843331;464225348;o;dc_transparent=1;?https://travel.ticketmaster.com/en-US/event/228734186/pf?_uid=53477f82-54f0-4429-b7af-746146806a86&utm_source=FB&utm_medium=TM_ADP_Aziz-Ansari-Hypothetical-Tour-0129",
+"priceMin": null,
+"priceMax": null,
+"subGenre": "Comedy",
+"attractions": [
+"Aziz Ansari"
+],
+"ageRestricted": false
+},
+{
+"city": "LAS",
 "id": "1AyZk4FGkdrtatz",
 "name": "TRIXX At Laugh Factory Las Vegas",
 "date": "2027-01-29",
@@ -31170,7 +32208,7 @@
 {
 "city": "LAS",
 "id": "1Ad0Z_4GkBcd5ee",
-"name": "Comedy Cellar (Las Vegas)",
+"name": "Chloe Hilliard",
 "date": "2027-01-29",
 "time": "21:30",
 "status": "onsale",
@@ -31180,12 +32218,17 @@
 "address": "3700 W Flamingo Rd",
 "lat": 36.117575,
 "lng": -115.187717,
-"url": "https://www.ticketmaster.com/comedy-cellar-las-vegas-las-vegas-nevada-01-29-2027/event/3900655EAD0CB082",
+"url": "https://www.ticketmaster.com/chloe-hilliard-las-vegas-nevada-01-29-2027/event/3900655EAD0CB082",
 "priceMin": null,
 "priceMax": null,
 "subGenre": "Comedy",
 "attractions": [
-"Comedy Cellar (Las Vegas)"
+"Chloe Hilliard",
+"Comedy Cellar (Las Vegas)",
+"Kermet Apio",
+"Mark Cohen",
+"Nick Griffin",
+"Peter Revello"
 ],
 "ageRestricted": false
 },
@@ -31237,7 +32280,7 @@
 {
 "city": "LAS",
 "id": "1Ad0Z_4GkBc7he7",
-"name": "Comedy Cellar (Las Vegas)",
+"name": "Chloe Hilliard",
 "date": "2027-01-30",
 "time": "19:00",
 "status": "onsale",
@@ -31247,12 +32290,17 @@
 "address": "3700 W Flamingo Rd",
 "lat": 36.117575,
 "lng": -115.187717,
-"url": "https://www.ticketmaster.com/comedy-cellar-las-vegas-las-vegas-nevada-01-30-2027/event/3900655EAD11B084",
+"url": "https://www.ticketmaster.com/chloe-hilliard-las-vegas-nevada-01-30-2027/event/3900655EAD11B084",
 "priceMin": null,
 "priceMax": null,
 "subGenre": "Comedy",
 "attractions": [
-"Comedy Cellar (Las Vegas)"
+"Chloe Hilliard",
+"Comedy Cellar (Las Vegas)",
+"Kermet Apio",
+"Mark Cohen",
+"Nick Griffin",
+"Peter Revello"
 ],
 "ageRestricted": false
 },
@@ -31463,7 +32511,7 @@
 {
 "city": "LAS",
 "id": "1Ad0Z_4GkBcAle6",
-"name": "Comedy Cellar (Las Vegas)",
+"name": "Chloe Hilliard",
 "date": "2027-01-30",
 "time": "21:30",
 "status": "onsale",
@@ -31473,12 +32521,17 @@
 "address": "3700 W Flamingo Rd",
 "lat": 36.117575,
 "lng": -115.187717,
-"url": "https://www.ticketmaster.com/comedy-cellar-las-vegas-las-vegas-nevada-01-30-2027/event/3900655EAD16B087",
+"url": "https://www.ticketmaster.com/chloe-hilliard-las-vegas-nevada-01-30-2027/event/3900655EAD16B087",
 "priceMin": null,
 "priceMax": null,
 "subGenre": "Comedy",
 "attractions": [
-"Comedy Cellar (Las Vegas)"
+"Chloe Hilliard",
+"Comedy Cellar (Las Vegas)",
+"Kermet Apio",
+"Mark Cohen",
+"Nick Griffin",
+"Peter Revello"
 ],
 "ageRestricted": false
 },
@@ -31530,7 +32583,7 @@
 {
 "city": "LAS",
 "id": "1Ad0Z_4GkBckDea",
-"name": "Comedy Cellar (Las Vegas)",
+"name": "Chloe Hilliard",
 "date": "2027-01-31",
 "time": "19:00",
 "status": "onsale",
@@ -31540,12 +32593,17 @@
 "address": "3700 W Flamingo Rd",
 "lat": 36.117575,
 "lng": -115.187717,
-"url": "https://www.ticketmaster.com/comedy-cellar-las-vegas-las-vegas-nevada-01-31-2027/event/3900655EAD1BB089",
+"url": "https://www.ticketmaster.com/chloe-hilliard-las-vegas-nevada-01-31-2027/event/3900655EAD1BB089",
 "priceMin": null,
 "priceMax": null,
 "subGenre": "Comedy",
 "attractions": [
-"Comedy Cellar (Las Vegas)"
+"Chloe Hilliard",
+"Comedy Cellar (Las Vegas)",
+"Kermet Apio",
+"Mark Cohen",
+"Nick Griffin",
+"Peter Revello"
 ],
 "ageRestricted": false
 },
@@ -31668,7 +32726,7 @@
 {
 "city": "LAS",
 "id": "1Ad0Z_4GkBcF5eu",
-"name": "Comedy Cellar (Las Vegas)",
+"name": "Chloe Hilliard",
 "date": "2027-01-31",
 "time": "21:30",
 "status": "onsale",
@@ -31678,12 +32736,17 @@
 "address": "3700 W Flamingo Rd",
 "lat": 36.117575,
 "lng": -115.187717,
-"url": "https://www.ticketmaster.com/comedy-cellar-las-vegas-las-vegas-nevada-01-31-2027/event/3900655EAD20B08D",
+"url": "https://www.ticketmaster.com/chloe-hilliard-las-vegas-nevada-01-31-2027/event/3900655EAD20B08D",
 "priceMin": null,
 "priceMax": null,
 "subGenre": "Comedy",
 "attractions": [
-"Comedy Cellar (Las Vegas)"
+"Chloe Hilliard",
+"Comedy Cellar (Las Vegas)",
+"Kermet Apio",
+"Mark Cohen",
+"Nick Griffin",
+"Peter Revello"
 ],
 "ageRestricted": false
 },
@@ -31735,7 +32798,7 @@
 {
 "city": "LAS",
 "id": "1Ad0Z_4GkBcaheK",
-"name": "Comedy Cellar (Las Vegas)",
+"name": "Butch Bradley",
 "date": "2027-02-01",
 "time": "19:00",
 "status": "onsale",
@@ -31745,12 +32808,17 @@
 "address": "3700 W Flamingo Rd",
 "lat": 36.117575,
 "lng": -115.187717,
-"url": "https://www.ticketmaster.com/comedy-cellar-las-vegas-las-vegas-nevada-02-01-2027/event/3900655EAD25B093",
+"url": "https://www.ticketmaster.com/butch-bradley-las-vegas-nevada-02-01-2027/event/3900655EAD25B093",
 "priceMin": null,
 "priceMax": null,
 "subGenre": "Comedy",
 "attractions": [
-"Comedy Cellar (Las Vegas)"
+"Butch Bradley",
+"Comedy Cellar (Las Vegas)",
+"Kathleen Dunbar",
+"Lewis Dix Jr.",
+"Mark Cohen",
+"Matt Kirshen"
 ],
 "ageRestricted": false
 },
@@ -31893,7 +32961,7 @@
 {
 "city": "LAS",
 "id": "1Ad0Z_4GkBc1leh",
-"name": "Comedy Cellar (Las Vegas)",
+"name": "Butch Bradley",
 "date": "2027-02-01",
 "time": "21:30",
 "status": "onsale",
@@ -31903,19 +32971,24 @@
 "address": "3700 W Flamingo Rd",
 "lat": 36.117575,
 "lng": -115.187717,
-"url": "https://www.ticketmaster.com/comedy-cellar-las-vegas-las-vegas-nevada-02-01-2027/event/3900655EAD2AB09B",
+"url": "https://www.ticketmaster.com/butch-bradley-las-vegas-nevada-02-01-2027/event/3900655EAD2AB09B",
 "priceMin": null,
 "priceMax": null,
 "subGenre": "Comedy",
 "attractions": [
-"Comedy Cellar (Las Vegas)"
+"Butch Bradley",
+"Comedy Cellar (Las Vegas)",
+"Kathleen Dunbar",
+"Lewis Dix Jr.",
+"Mark Cohen",
+"Matt Kirshen"
 ],
 "ageRestricted": false
 },
 {
 "city": "LAS",
 "id": "1Ad0Z_4GkBc5DeL",
-"name": "Comedy Cellar (Las Vegas)",
+"name": "Butch Bradley",
 "date": "2027-02-02",
 "time": "19:00",
 "status": "onsale",
@@ -31925,12 +32998,17 @@
 "address": "3700 W Flamingo Rd",
 "lat": 36.117575,
 "lng": -115.187717,
-"url": "https://www.ticketmaster.com/comedy-cellar-las-vegas-las-vegas-nevada-02-02-2027/event/3900655EAD2FB09F",
+"url": "https://www.ticketmaster.com/butch-bradley-las-vegas-nevada-02-02-2027/event/3900655EAD2FB09F",
 "priceMin": null,
 "priceMax": null,
 "subGenre": "Comedy",
 "attractions": [
-"Comedy Cellar (Las Vegas)"
+"Butch Bradley",
+"Comedy Cellar (Las Vegas)",
+"Kathleen Dunbar",
+"Lewis Dix Jr.",
+"Mark Cohen",
+"Matt Kirshen"
 ],
 "ageRestricted": false
 },
@@ -32027,7 +33105,7 @@
 {
 "city": "LAS",
 "id": "1Ad0Z_4GkBcu5e-",
-"name": "Comedy Cellar (Las Vegas)",
+"name": "Butch Bradley",
 "date": "2027-02-02",
 "time": "21:30",
 "status": "onsale",
@@ -32037,19 +33115,24 @@
 "address": "3700 W Flamingo Rd",
 "lat": 36.117575,
 "lng": -115.187717,
-"url": "https://www.ticketmaster.com/comedy-cellar-las-vegas-las-vegas-nevada-02-02-2027/event/3900655EAD34B0A1",
+"url": "https://www.ticketmaster.com/butch-bradley-las-vegas-nevada-02-02-2027/event/3900655EAD34B0A1",
 "priceMin": null,
 "priceMax": null,
 "subGenre": "Comedy",
 "attractions": [
-"Comedy Cellar (Las Vegas)"
+"Butch Bradley",
+"Comedy Cellar (Las Vegas)",
+"Kathleen Dunbar",
+"Lewis Dix Jr.",
+"Mark Cohen",
+"Matt Kirshen"
 ],
 "ageRestricted": false
 },
 {
 "city": "LAS",
 "id": "1Ad0Z_4GkBcChe0",
-"name": "Comedy Cellar (Las Vegas)",
+"name": "Butch Bradley",
 "date": "2027-02-03",
 "time": "19:00",
 "status": "onsale",
@@ -32059,12 +33142,40 @@
 "address": "3700 W Flamingo Rd",
 "lat": 36.117575,
 "lng": -115.187717,
-"url": "https://www.ticketmaster.com/comedy-cellar-las-vegas-las-vegas-nevada-02-03-2027/event/3900655EAD39B0A4",
+"url": "https://www.ticketmaster.com/butch-bradley-las-vegas-nevada-02-03-2027/event/3900655EAD39B0A4",
 "priceMin": null,
 "priceMax": null,
 "subGenre": "Comedy",
 "attractions": [
-"Comedy Cellar (Las Vegas)"
+"Butch Bradley",
+"Comedy Cellar (Las Vegas)",
+"Kathleen Dunbar",
+"Lewis Dix Jr.",
+"Mark Cohen",
+"Matt Kirshen"
+],
+"ageRestricted": false
+},
+{
+"city": "LAS",
+"id": "1Ad0Z_bGkn6VdK9",
+"name": "Michael Yo at Jimmy Kimmel's Comedy Club",
+"date": "2027-02-03",
+"time": "19:30",
+"status": "onsale",
+"venue": "Jimmy Kimmel's Comedy Club",
+"venueCity": "Las Vegas",
+"state": "NV",
+"address": "3545 S Las Vegas Blvd",
+"lat": 36.11793,
+"lng": -115.171531,
+"url": "https://www.ticketmaster.com/michael-yo-at-jimmy-kimmels-comedy-las-vegas-nevada-02-03-2027/event/3900658A87D034D7",
+"priceMin": null,
+"priceMax": null,
+"subGenre": "Comedy",
+"attractions": [
+"Michael Yo",
+"Jimmy Kimmel's Comedy Club - Las Vegas"
 ],
 "ageRestricted": false
 },
@@ -32184,7 +33295,7 @@
 {
 "city": "LAS",
 "id": "1Ad0Z_4GkBc2leE",
-"name": "Comedy Cellar (Las Vegas)",
+"name": "Butch Bradley",
 "date": "2027-02-03",
 "time": "21:30",
 "status": "onsale",
@@ -32194,19 +33305,24 @@
 "address": "3700 W Flamingo Rd",
 "lat": 36.117575,
 "lng": -115.187717,
-"url": "https://www.ticketmaster.com/comedy-cellar-las-vegas-las-vegas-nevada-02-03-2027/event/3900655EAD3EB0A7",
+"url": "https://www.ticketmaster.com/butch-bradley-las-vegas-nevada-02-03-2027/event/3900655EAD3EB0A7",
 "priceMin": null,
 "priceMax": null,
 "subGenre": "Comedy",
 "attractions": [
-"Comedy Cellar (Las Vegas)"
+"Butch Bradley",
+"Comedy Cellar (Las Vegas)",
+"Kathleen Dunbar",
+"Lewis Dix Jr.",
+"Mark Cohen",
+"Matt Kirshen"
 ],
 "ageRestricted": false
 },
 {
 "city": "LAS",
 "id": "1Ad0Z_4GkBc8Den",
-"name": "Comedy Cellar (Las Vegas)",
+"name": "Butch Bradley",
 "date": "2027-02-04",
 "time": "19:00",
 "status": "onsale",
@@ -32216,12 +33332,40 @@
 "address": "3700 W Flamingo Rd",
 "lat": 36.117575,
 "lng": -115.187717,
-"url": "https://www.ticketmaster.com/comedy-cellar-las-vegas-las-vegas-nevada-02-04-2027/event/3900655EAD43B0AA",
+"url": "https://www.ticketmaster.com/butch-bradley-las-vegas-nevada-02-04-2027/event/3900655EAD43B0AA",
 "priceMin": null,
 "priceMax": null,
 "subGenre": "Comedy",
 "attractions": [
-"Comedy Cellar (Las Vegas)"
+"Butch Bradley",
+"Comedy Cellar (Las Vegas)",
+"Kathleen Dunbar",
+"Lewis Dix Jr.",
+"Mark Cohen",
+"Matt Kirshen"
+],
+"ageRestricted": false
+},
+{
+"city": "LAS",
+"id": "1Ad0Z_bGktDtwl7",
+"name": "John Caparulo At Jimmy Kimmel's Comedy Club",
+"date": "2027-02-04",
+"time": "19:30",
+"status": "onsale",
+"venue": "Jimmy Kimmel's Comedy Club",
+"venueCity": "Las Vegas",
+"state": "NV",
+"address": "3545 S Las Vegas Blvd",
+"lat": 36.11793,
+"lng": -115.171531,
+"url": "https://www.ticketmaster.com/john-caparulo-at-jimmy-kimmels-comedy-las-vegas-nevada-02-04-2027/event/3900658A7BA72AC4",
+"priceMin": null,
+"priceMax": null,
+"subGenre": "Comedy",
+"attractions": [
+"John Caparulo",
+"Jimmy Kimmel's Comedy Club - Las Vegas"
 ],
 "ageRestricted": false
 },
@@ -32342,7 +33486,7 @@
 {
 "city": "LAS",
 "id": "1Ad0Z_4GkBc35eD",
-"name": "Comedy Cellar (Las Vegas)",
+"name": "Butch Bradley",
 "date": "2027-02-04",
 "time": "21:30",
 "status": "onsale",
@@ -32352,12 +33496,17 @@
 "address": "3700 W Flamingo Rd",
 "lat": 36.117575,
 "lng": -115.187717,
-"url": "https://www.ticketmaster.com/comedy-cellar-las-vegas-las-vegas-nevada-02-04-2027/event/3900655EAD48B0BB",
+"url": "https://www.ticketmaster.com/butch-bradley-las-vegas-nevada-02-04-2027/event/3900655EAD48B0BB",
 "priceMin": null,
 "priceMax": null,
 "subGenre": "Comedy",
 "attractions": [
-"Comedy Cellar (Las Vegas)"
+"Butch Bradley",
+"Comedy Cellar (Las Vegas)",
+"Kathleen Dunbar",
+"Lewis Dix Jr.",
+"Mark Cohen",
+"Matt Kirshen"
 ],
 "ageRestricted": false
 },
@@ -32409,7 +33558,7 @@
 {
 "city": "LAS",
 "id": "1Ad0Z_4GkBcKldA",
-"name": "Comedy Cellar (Las Vegas)",
+"name": "Butch Bradley",
 "date": "2027-02-05",
 "time": "19:00",
 "status": "onsale",
@@ -32419,12 +33568,17 @@
 "address": "3700 W Flamingo Rd",
 "lat": 36.117575,
 "lng": -115.187717,
-"url": "https://www.ticketmaster.com/comedy-cellar-las-vegas-las-vegas-nevada-02-05-2027/event/3900655EAD4EB0C5",
+"url": "https://www.ticketmaster.com/butch-bradley-las-vegas-nevada-02-05-2027/event/3900655EAD4EB0C5",
 "priceMin": null,
 "priceMax": null,
 "subGenre": "Comedy",
 "attractions": [
-"Comedy Cellar (Las Vegas)"
+"Butch Bradley",
+"Comedy Cellar (Las Vegas)",
+"Kathleen Dunbar",
+"Lewis Dix Jr.",
+"Mark Cohen",
+"Matt Kirshen"
 ],
 "ageRestricted": false
 },
@@ -32634,7 +33788,7 @@
 {
 "city": "LAS",
 "id": "1Ad0Z_4GkBcfDdF",
-"name": "Comedy Cellar (Las Vegas)",
+"name": "Butch Bradley",
 "date": "2027-02-05",
 "time": "21:30",
 "status": "onsale",
@@ -32644,12 +33798,17 @@
 "address": "3700 W Flamingo Rd",
 "lat": 36.117575,
 "lng": -115.187717,
-"url": "https://www.ticketmaster.com/comedy-cellar-las-vegas-las-vegas-nevada-02-05-2027/event/3900655EAD53B0C8",
+"url": "https://www.ticketmaster.com/butch-bradley-las-vegas-nevada-02-05-2027/event/3900655EAD53B0C8",
 "priceMin": null,
 "priceMax": null,
 "subGenre": "Comedy",
 "attractions": [
-"Comedy Cellar (Las Vegas)"
+"Butch Bradley",
+"Comedy Cellar (Las Vegas)",
+"Kathleen Dunbar",
+"Lewis Dix Jr.",
+"Mark Cohen",
+"Matt Kirshen"
 ],
 "ageRestricted": false
 },
@@ -32701,7 +33860,7 @@
 {
 "city": "LAS",
 "id": "1Ad0Z_4GkBcp5dC",
-"name": "Comedy Cellar (Las Vegas)",
+"name": "Butch Bradley",
 "date": "2027-02-06",
 "time": "19:00",
 "status": "onsale",
@@ -32711,12 +33870,17 @@
 "address": "3700 W Flamingo Rd",
 "lat": 36.117575,
 "lng": -115.187717,
-"url": "https://www.ticketmaster.com/comedy-cellar-las-vegas-las-vegas-nevada-02-06-2027/event/3900655EAD58B0CE",
+"url": "https://www.ticketmaster.com/butch-bradley-las-vegas-nevada-02-06-2027/event/3900655EAD58B0CE",
 "priceMin": null,
 "priceMax": null,
 "subGenre": "Comedy",
 "attractions": [
-"Comedy Cellar (Las Vegas)"
+"Butch Bradley",
+"Comedy Cellar (Las Vegas)",
+"Kathleen Dunbar",
+"Lewis Dix Jr.",
+"Mark Cohen",
+"Matt Kirshen"
 ],
 "ageRestricted": false
 },
@@ -32904,7 +34068,7 @@
 {
 "city": "LAS",
 "id": "1Ad0Z_4GkBc9hdQ",
-"name": "Comedy Cellar (Las Vegas)",
+"name": "Butch Bradley",
 "date": "2027-02-06",
 "time": "21:30",
 "status": "onsale",
@@ -32914,12 +34078,17 @@
 "address": "3700 W Flamingo Rd",
 "lat": 36.117575,
 "lng": -115.187717,
-"url": "https://www.ticketmaster.com/comedy-cellar-las-vegas-las-vegas-nevada-02-06-2027/event/3900655EAD5DB0DA",
+"url": "https://www.ticketmaster.com/butch-bradley-las-vegas-nevada-02-06-2027/event/3900655EAD5DB0DA",
 "priceMin": null,
 "priceMax": null,
 "subGenre": "Comedy",
 "attractions": [
-"Comedy Cellar (Las Vegas)"
+"Butch Bradley",
+"Comedy Cellar (Las Vegas)",
+"Kathleen Dunbar",
+"Lewis Dix Jr.",
+"Mark Cohen",
+"Matt Kirshen"
 ],
 "ageRestricted": false
 },
@@ -32971,7 +34140,7 @@
 {
 "city": "LAS",
 "id": "1Ad0Z_4GkBcbDdj",
-"name": "Comedy Cellar (Las Vegas)",
+"name": "Butch Bradley",
 "date": "2027-02-07",
 "time": "19:00",
 "status": "onsale",
@@ -32981,12 +34150,17 @@
 "address": "3700 W Flamingo Rd",
 "lat": 36.117575,
 "lng": -115.187717,
-"url": "https://www.ticketmaster.com/comedy-cellar-las-vegas-las-vegas-nevada-02-07-2027/event/3900655EAD63B0DC",
+"url": "https://www.ticketmaster.com/butch-bradley-las-vegas-nevada-02-07-2027/event/3900655EAD63B0DC",
 "priceMin": null,
 "priceMax": null,
 "subGenre": "Comedy",
 "attractions": [
-"Comedy Cellar (Las Vegas)"
+"Butch Bradley",
+"Comedy Cellar (Las Vegas)",
+"Kathleen Dunbar",
+"Lewis Dix Jr.",
+"Mark Cohen",
+"Matt Kirshen"
 ],
 "ageRestricted": false
 },
@@ -33130,7 +34304,7 @@
 {
 "city": "LAS",
 "id": "1Ad0Z_4GkBcQ5dO",
-"name": "Comedy Cellar (Las Vegas)",
+"name": "Butch Bradley",
 "date": "2027-02-07",
 "time": "21:30",
 "status": "onsale",
@@ -33140,12 +34314,17 @@
 "address": "3700 W Flamingo Rd",
 "lat": 36.117575,
 "lng": -115.187717,
-"url": "https://www.ticketmaster.com/comedy-cellar-las-vegas-las-vegas-nevada-02-07-2027/event/3900655EAD68B0E0",
+"url": "https://www.ticketmaster.com/butch-bradley-las-vegas-nevada-02-07-2027/event/3900655EAD68B0E0",
 "priceMin": null,
 "priceMax": null,
 "subGenre": "Comedy",
 "attractions": [
-"Comedy Cellar (Las Vegas)"
+"Butch Bradley",
+"Comedy Cellar (Las Vegas)",
+"Kathleen Dunbar",
+"Lewis Dix Jr.",
+"Mark Cohen",
+"Matt Kirshen"
 ],
 "ageRestricted": false
 },
@@ -33197,7 +34376,7 @@
 {
 "city": "LAS",
 "id": "1Ad0Z_4GkBchhdt",
-"name": "Comedy Cellar (Las Vegas)",
+"name": "Brandi Denise",
 "date": "2027-02-08",
 "time": "19:00",
 "status": "onsale",
@@ -33207,12 +34386,16 @@
 "address": "3700 W Flamingo Rd",
 "lat": 36.117575,
 "lng": -115.187717,
-"url": "https://www.ticketmaster.com/comedy-cellar-las-vegas-las-vegas-nevada-02-08-2027/event/3900655EAD6DB0E9",
+"url": "https://www.ticketmaster.com/brandi-denise-las-vegas-nevada-02-08-2027/event/3900655EAD6DB0E9",
 "priceMin": null,
 "priceMax": null,
 "subGenre": "Comedy",
 "attractions": [
-"Comedy Cellar (Las Vegas)"
+"Brandi Denise",
+"Comedy Cellar (Las Vegas)",
+"Learnmore Jonasi",
+"Mark Cohen",
+"Gray West"
 ],
 "ageRestricted": false
 },
@@ -33334,7 +34517,7 @@
 {
 "city": "LAS",
 "id": "1Ad0Z_4GkBcjldS",
-"name": "Comedy Cellar (Las Vegas)",
+"name": "Brandi Denise",
 "date": "2027-02-08",
 "time": "21:30",
 "status": "onsale",
@@ -33344,19 +34527,23 @@
 "address": "3700 W Flamingo Rd",
 "lat": 36.117575,
 "lng": -115.187717,
-"url": "https://www.ticketmaster.com/comedy-cellar-las-vegas-las-vegas-nevada-02-08-2027/event/3900655EAD72B0F3",
+"url": "https://www.ticketmaster.com/brandi-denise-las-vegas-nevada-02-08-2027/event/3900655EAD72B0F3",
 "priceMin": null,
 "priceMax": null,
 "subGenre": "Comedy",
 "attractions": [
-"Comedy Cellar (Las Vegas)"
+"Brandi Denise",
+"Comedy Cellar (Las Vegas)",
+"Learnmore Jonasi",
+"Mark Cohen",
+"Gray West"
 ],
 "ageRestricted": false
 },
 {
 "city": "LAS",
 "id": "1Ad0Z_4GkBcqDdg",
-"name": "Comedy Cellar (Las Vegas)",
+"name": "Brandi Denise",
 "date": "2027-02-09",
 "time": "19:00",
 "status": "onsale",
@@ -33366,12 +34553,16 @@
 "address": "3700 W Flamingo Rd",
 "lat": 36.117575,
 "lng": -115.187717,
-"url": "https://www.ticketmaster.com/comedy-cellar-las-vegas-las-vegas-nevada-02-09-2027/event/3900655EAD77B0F5",
+"url": "https://www.ticketmaster.com/brandi-denise-las-vegas-nevada-02-09-2027/event/3900655EAD77B0F5",
 "priceMin": null,
 "priceMax": null,
 "subGenre": "Comedy",
 "attractions": [
-"Comedy Cellar (Las Vegas)"
+"Brandi Denise",
+"Comedy Cellar (Las Vegas)",
+"Learnmore Jonasi",
+"Mark Cohen",
+"Gray West"
 ],
 "ageRestricted": false
 },
@@ -33446,7 +34637,7 @@
 {
 "city": "LAS",
 "id": "1Ad0Z_4GkBcL5dH",
-"name": "Comedy Cellar (Las Vegas)",
+"name": "Brandi Denise",
 "date": "2027-02-09",
 "time": "21:30",
 "status": "onsale",
@@ -33456,19 +34647,23 @@
 "address": "3700 W Flamingo Rd",
 "lat": 36.117575,
 "lng": -115.187717,
-"url": "https://www.ticketmaster.com/comedy-cellar-las-vegas-las-vegas-nevada-02-09-2027/event/3900655EAD7CB0FC",
+"url": "https://www.ticketmaster.com/brandi-denise-las-vegas-nevada-02-09-2027/event/3900655EAD7CB0FC",
 "priceMin": null,
 "priceMax": null,
 "subGenre": "Comedy",
 "attractions": [
-"Comedy Cellar (Las Vegas)"
+"Brandi Denise",
+"Comedy Cellar (Las Vegas)",
+"Learnmore Jonasi",
+"Mark Cohen",
+"Gray West"
 ],
 "ageRestricted": false
 },
 {
 "city": "LAS",
 "id": "1Ad0Z_4GkBcOh7e",
-"name": "Comedy Cellar (Las Vegas)",
+"name": "Brandi Denise",
 "date": "2027-02-10",
 "time": "19:00",
 "status": "onsale",
@@ -33478,12 +34673,39 @@
 "address": "3700 W Flamingo Rd",
 "lat": 36.117575,
 "lng": -115.187717,
-"url": "https://www.ticketmaster.com/comedy-cellar-las-vegas-las-vegas-nevada-02-10-2027/event/3900655EAD81B102",
+"url": "https://www.ticketmaster.com/brandi-denise-las-vegas-nevada-02-10-2027/event/3900655EAD81B102",
 "priceMin": null,
 "priceMax": null,
 "subGenre": "Comedy",
 "attractions": [
-"Comedy Cellar (Las Vegas)"
+"Brandi Denise",
+"Comedy Cellar (Las Vegas)",
+"Learnmore Jonasi",
+"Mark Cohen",
+"Gray West"
+],
+"ageRestricted": false
+},
+{
+"city": "LAS",
+"id": "1Ad0Z_bGkn6gNKh",
+"name": "Michael Yo at Jimmy Kimmel's Comedy Club",
+"date": "2027-02-10",
+"time": "19:30",
+"status": "onsale",
+"venue": "Jimmy Kimmel's Comedy Club",
+"venueCity": "Las Vegas",
+"state": "NV",
+"address": "3545 S Las Vegas Blvd",
+"lat": 36.11793,
+"lng": -115.171531,
+"url": "https://www.ticketmaster.com/michael-yo-at-jimmy-kimmels-comedy-las-vegas-nevada-02-10-2027/event/3900658A87D634DB",
+"priceMin": null,
+"priceMax": null,
+"subGenre": "Comedy",
+"attractions": [
+"Michael Yo",
+"Jimmy Kimmel's Comedy Club - Las Vegas"
 ],
 "ageRestricted": false
 },
@@ -33582,7 +34804,7 @@
 {
 "city": "LAS",
 "id": "1Ad0Z_4GkBc-l77",
-"name": "Comedy Cellar (Las Vegas)",
+"name": "Brandi Denise",
 "date": "2027-02-10",
 "time": "21:30",
 "status": "onsale",
@@ -33592,19 +34814,23 @@
 "address": "3700 W Flamingo Rd",
 "lat": 36.117575,
 "lng": -115.187717,
-"url": "https://www.ticketmaster.com/comedy-cellar-las-vegas-las-vegas-nevada-02-10-2027/event/3900655EAD86B104",
+"url": "https://www.ticketmaster.com/brandi-denise-las-vegas-nevada-02-10-2027/event/3900655EAD86B104",
 "priceMin": null,
 "priceMax": null,
 "subGenre": "Comedy",
 "attractions": [
-"Comedy Cellar (Las Vegas)"
+"Brandi Denise",
+"Comedy Cellar (Las Vegas)",
+"Learnmore Jonasi",
+"Mark Cohen",
+"Gray West"
 ],
 "ageRestricted": false
 },
 {
 "city": "LAS",
 "id": "1Ad0Z_4GkBcxD71",
-"name": "Comedy Cellar (Las Vegas)",
+"name": "Brandi Denise",
 "date": "2027-02-11",
 "time": "19:00",
 "status": "onsale",
@@ -33614,12 +34840,39 @@
 "address": "3700 W Flamingo Rd",
 "lat": 36.117575,
 "lng": -115.187717,
-"url": "https://www.ticketmaster.com/comedy-cellar-las-vegas-las-vegas-nevada-02-11-2027/event/3900655EAD8BB10A",
+"url": "https://www.ticketmaster.com/brandi-denise-las-vegas-nevada-02-11-2027/event/3900655EAD8BB10A",
 "priceMin": null,
 "priceMax": null,
 "subGenre": "Comedy",
 "attractions": [
-"Comedy Cellar (Las Vegas)"
+"Brandi Denise",
+"Comedy Cellar (Las Vegas)",
+"Learnmore Jonasi",
+"Mark Cohen",
+"Gray West"
+],
+"ageRestricted": false
+},
+{
+"city": "LAS",
+"id": "1Ad0Z_bGktDlel6",
+"name": "John Caparulo At Jimmy Kimmel's Comedy Club",
+"date": "2027-02-11",
+"time": "19:30",
+"status": "onsale",
+"venue": "Jimmy Kimmel's Comedy Club",
+"venueCity": "Las Vegas",
+"state": "NV",
+"address": "3545 S Las Vegas Blvd",
+"lat": 36.11793,
+"lng": -115.171531,
+"url": "https://www.ticketmaster.com/john-caparulo-at-jimmy-kimmels-comedy-las-vegas-nevada-02-11-2027/event/3900658A7BAC2AC7",
+"priceMin": null,
+"priceMax": null,
+"subGenre": "Comedy",
+"attractions": [
+"John Caparulo",
+"Jimmy Kimmel's Comedy Club - Las Vegas"
 ],
 "ageRestricted": false
 },
@@ -33740,7 +34993,7 @@
 {
 "city": "LAS",
 "id": "1Ad0Z_4GkBc057p",
-"name": "Comedy Cellar (Las Vegas)",
+"name": "Brandi Denise",
 "date": "2027-02-11",
 "time": "21:30",
 "status": "onsale",
@@ -33750,12 +35003,16 @@
 "address": "3700 W Flamingo Rd",
 "lat": 36.117575,
 "lng": -115.187717,
-"url": "https://www.ticketmaster.com/comedy-cellar-las-vegas-las-vegas-nevada-02-11-2027/event/3900655EAD90B116",
+"url": "https://www.ticketmaster.com/brandi-denise-las-vegas-nevada-02-11-2027/event/3900655EAD90B116",
 "priceMin": null,
 "priceMax": null,
 "subGenre": "Comedy",
 "attractions": [
-"Comedy Cellar (Las Vegas)"
+"Brandi Denise",
+"Comedy Cellar (Las Vegas)",
+"Learnmore Jonasi",
+"Mark Cohen",
+"Gray West"
 ],
 "ageRestricted": false
 },
@@ -33807,7 +35064,7 @@
 {
 "city": "LAS",
 "id": "1Ad0Z_4GkBcPh7-",
-"name": "Comedy Cellar (Las Vegas)",
+"name": "Brandi Denise",
 "date": "2027-02-12",
 "time": "19:00",
 "status": "onsale",
@@ -33817,12 +35074,16 @@
 "address": "3700 W Flamingo Rd",
 "lat": 36.117575,
 "lng": -115.187717,
-"url": "https://www.ticketmaster.com/comedy-cellar-las-vegas-las-vegas-nevada-02-12-2027/event/3900655EAD95B121",
+"url": "https://www.ticketmaster.com/brandi-denise-las-vegas-nevada-02-12-2027/event/3900655EAD95B121",
 "priceMin": null,
 "priceMax": null,
 "subGenre": "Comedy",
 "attractions": [
-"Comedy Cellar (Las Vegas)"
+"Brandi Denise",
+"Comedy Cellar (Las Vegas)",
+"Learnmore Jonasi",
+"Mark Cohen",
+"Gray West"
 ],
 "ageRestricted": false
 },
@@ -34032,7 +35293,7 @@
 {
 "city": "LAS",
 "id": "1Ad0Z_4GkBcJl7E",
-"name": "Comedy Cellar (Las Vegas)",
+"name": "Brandi Denise",
 "date": "2027-02-12",
 "time": "21:30",
 "status": "onsale",
@@ -34042,12 +35303,16 @@
 "address": "3700 W Flamingo Rd",
 "lat": 36.117575,
 "lng": -115.187717,
-"url": "https://www.ticketmaster.com/comedy-cellar-las-vegas-las-vegas-nevada-02-12-2027/event/3900655EAD9AB127",
+"url": "https://www.ticketmaster.com/brandi-denise-las-vegas-nevada-02-12-2027/event/3900655EAD9AB127",
 "priceMin": null,
 "priceMax": null,
 "subGenre": "Comedy",
 "attractions": [
-"Comedy Cellar (Las Vegas)"
+"Brandi Denise",
+"Comedy Cellar (Las Vegas)",
+"Learnmore Jonasi",
+"Mark Cohen",
+"Gray West"
 ],
 "ageRestricted": false
 },
@@ -34121,7 +35386,7 @@
 {
 "city": "LAS",
 "id": "1Ad0Z_4GkBcED7w",
-"name": "Comedy Cellar (Las Vegas)",
+"name": "Brandi Denise",
 "date": "2027-02-13",
 "time": "19:00",
 "status": "onsale",
@@ -34131,12 +35396,16 @@
 "address": "3700 W Flamingo Rd",
 "lat": 36.117575,
 "lng": -115.187717,
-"url": "https://www.ticketmaster.com/comedy-cellar-las-vegas-las-vegas-nevada-02-13-2027/event/3900655EAD9FB132",
+"url": "https://www.ticketmaster.com/brandi-denise-las-vegas-nevada-02-13-2027/event/3900655EAD9FB132",
 "priceMin": null,
 "priceMax": null,
 "subGenre": "Comedy",
 "attractions": [
-"Comedy Cellar (Las Vegas)"
+"Brandi Denise",
+"Comedy Cellar (Las Vegas)",
+"Learnmore Jonasi",
+"Mark Cohen",
+"Gray West"
 ],
 "ageRestricted": false
 },
@@ -34324,7 +35593,7 @@
 {
 "city": "LAS",
 "id": "1Ad0Z_4GkBct57g",
-"name": "Comedy Cellar (Las Vegas)",
+"name": "Brandi Denise",
 "date": "2027-02-13",
 "time": "21:30",
 "status": "onsale",
@@ -34334,12 +35603,16 @@
 "address": "3700 W Flamingo Rd",
 "lat": 36.117575,
 "lng": -115.187717,
-"url": "https://www.ticketmaster.com/comedy-cellar-las-vegas-las-vegas-nevada-02-13-2027/event/3900655EADA4B135",
+"url": "https://www.ticketmaster.com/brandi-denise-las-vegas-nevada-02-13-2027/event/3900655EADA4B135",
 "priceMin": null,
 "priceMax": null,
 "subGenre": "Comedy",
 "attractions": [
-"Comedy Cellar (Las Vegas)"
+"Brandi Denise",
+"Comedy Cellar (Las Vegas)",
+"Learnmore Jonasi",
+"Mark Cohen",
+"Gray West"
 ],
 "ageRestricted": false
 },
@@ -34435,7 +35708,7 @@
 {
 "city": "LAS",
 "id": "1Ad0Z_4GkBcnh7B",
-"name": "Comedy Cellar (Las Vegas)",
+"name": "Brandi Denise",
 "date": "2027-02-14",
 "time": "19:00",
 "status": "onsale",
@@ -34445,12 +35718,16 @@
 "address": "3700 W Flamingo Rd",
 "lat": 36.117575,
 "lng": -115.187717,
-"url": "https://www.ticketmaster.com/comedy-cellar-las-vegas-las-vegas-nevada-02-14-2027/event/3900655EADA9B13A",
+"url": "https://www.ticketmaster.com/brandi-denise-las-vegas-nevada-02-14-2027/event/3900655EADA9B13A",
 "priceMin": null,
 "priceMax": null,
 "subGenre": "Comedy",
 "attractions": [
-"Comedy Cellar (Las Vegas)"
+"Brandi Denise",
+"Comedy Cellar (Las Vegas)",
+"Learnmore Jonasi",
+"Mark Cohen",
+"Gray West"
 ],
 "ageRestricted": false
 },
@@ -34526,7 +35803,7 @@
 {
 "city": "LAS",
 "id": "1Ad0Z_4GkBclh7X",
-"name": "Comedy Cellar (Las Vegas)",
+"name": "Brandi Denise",
 "date": "2027-02-14",
 "time": "21:30",
 "status": "onsale",
@@ -34536,12 +35813,16 @@
 "address": "3700 W Flamingo Rd",
 "lat": 36.117575,
 "lng": -115.187717,
-"url": "https://www.ticketmaster.com/comedy-cellar-las-vegas-las-vegas-nevada-02-14-2027/event/3900655EADADB13E",
+"url": "https://www.ticketmaster.com/brandi-denise-las-vegas-nevada-02-14-2027/event/3900655EADADB13E",
 "priceMin": null,
 "priceMax": null,
 "subGenre": "Comedy",
 "attractions": [
-"Comedy Cellar (Las Vegas)"
+"Brandi Denise",
+"Comedy Cellar (Las Vegas)",
+"Learnmore Jonasi",
+"Mark Cohen",
+"Gray West"
 ],
 "ageRestricted": false
 },
@@ -34898,6 +36179,187 @@
 "lat": 36.117575,
 "lng": -115.187717,
 "url": "https://www.ticketmaster.com/comedy-cellar-las-vegas-las-vegas-nevada-02-16-2027/event/3900655EADC1B14D",
+"priceMin": null,
+"priceMax": null,
+"subGenre": "Comedy",
+"attractions": [
+"Comedy Cellar (Las Vegas)"
+],
+"ageRestricted": false
+},
+{
+"city": "LAS",
+"id": "1Ad0Z_4GkBcslAp",
+"name": "Comedy Cellar (Las Vegas)",
+"date": "2027-02-17",
+"time": "19:00",
+"status": "onsale",
+"venue": "Comedy Cellar at Rio Las Vegas",
+"venueCity": "Las Vegas",
+"state": "NV",
+"address": "3700 W Flamingo Rd",
+"lat": 36.117575,
+"lng": -115.187717,
+"url": "https://www.ticketmaster.com/comedy-cellar-las-vegas-las-vegas-nevada-02-17-2027/event/3900655EADC6B156",
+"priceMin": null,
+"priceMax": null,
+"subGenre": "Comedy",
+"attractions": [
+"Comedy Cellar (Las Vegas)"
+],
+"ageRestricted": false
+},
+{
+"city": "LAS",
+"id": "1Ad0Z_bGkn6USKP",
+"name": "Michael Yo at Jimmy Kimmel's Comedy Club",
+"date": "2027-02-17",
+"time": "19:30",
+"status": "onsale",
+"venue": "Jimmy Kimmel's Comedy Club",
+"venueCity": "Las Vegas",
+"state": "NV",
+"address": "3545 S Las Vegas Blvd",
+"lat": 36.11793,
+"lng": -115.171531,
+"url": "https://www.ticketmaster.com/michael-yo-at-jimmy-kimmels-comedy-las-vegas-nevada-02-17-2027/event/3900658A87DB34E5",
+"priceMin": null,
+"priceMax": null,
+"subGenre": "Comedy",
+"attractions": [
+"Michael Yo",
+"Jimmy Kimmel's Comedy Club - Las Vegas"
+],
+"ageRestricted": false
+},
+{
+"city": "LAS",
+"id": "G5ezZ_pp45Yc9",
+"name": "BGCC: John Caparulo with Andy Hendrickson",
+"date": "2027-02-17",
+"time": "20:00",
+"status": "onsale",
+"venue": "Brad Garrett's Comedy Club",
+"venueCity": "Las Vegas",
+"state": "NV",
+"address": "3799 Las Vegas Blvd South Las Vegas",
+"lat": 36.102906,
+"lng": -115.168696,
+"url": "https://www.ticketmaster.com/bgcc-john-caparulo-with-andy-hendrickson-las-vegas-nevada-02-17-2027/event/2E006565952F0B57",
+"priceMin": null,
+"priceMax": null,
+"subGenre": "Comedy",
+"attractions": [
+"Brad Garrett's Comedy Club",
+"John Caparulo",
+"Andy Hendrickson"
+],
+"ageRestricted": false
+},
+{
+"city": "LAS",
+"id": "G5ezZ_9ClmOYJ",
+"name": "Steve Falcon",
+"date": "2027-02-17",
+"time": "20:00",
+"status": "onsale",
+"venue": "Underground Theater at MGM Grand",
+"venueCity": "Las Vegas",
+"state": "NV",
+"address": "3799 Las Vegas Blvd South",
+"lat": 36.10226,
+"lng": -115.167991,
+"url": "https://www.ticketmaster.com/steve-falcon-las-vegas-nevada-02-17-2027/event/2E006573ABBA0C26",
+"priceMin": null,
+"priceMax": null,
+"subGenre": "Comedy",
+"attractions": [
+"Steve Falcon"
+],
+"ageRestricted": false
+},
+{
+"city": "LAS",
+"id": "G5ezZ_8BINxW6",
+"name": "Carrot Top",
+"date": "2027-02-17",
+"time": "20:00",
+"status": "onsale",
+"venue": "Atrium Showroom at Luxor Hotel and Casino",
+"venueCity": "Las Vegas",
+"state": "NV",
+"address": "3900 Las Vegas Blvd South",
+"lat": 36.095325,
+"lng": -115.175975,
+"url": "https://www.ticketmaster.com/carrot-top-las-vegas-nevada-02-17-2027/event/2E00650EA88E2F47",
+"priceMin": null,
+"priceMax": null,
+"subGenre": "Comedy",
+"attractions": [
+"Carrot Top"
+],
+"ageRestricted": false
+},
+{
+"city": "LAS",
+"id": "1AyZk4FGkdLfysU",
+"name": "Jerry Garcia at Laugh Factory Las Vegas",
+"date": "2027-02-17",
+"time": "20:30",
+"status": "onsale",
+"venue": "Laugh Factory at Horseshoe Las Vegas",
+"venueCity": "Las Vegas",
+"state": "NV",
+"address": "3645 Las Vegas Blvd. South",
+"lat": 36.11376452,
+"lng": -115.16889906,
+"url": "https://www.ticketmaster.com/jerry-garcia-at-laugh-factory-las-las-vegas-nevada-02-17-2027/event/39006548DF539C76",
+"priceMin": null,
+"priceMax": null,
+"subGenre": "Comedy",
+"attractions": [
+"Laugh Factory Las Vegas",
+"Jerry Garcia"
+],
+"ageRestricted": false
+},
+{
+"city": "LAS",
+"id": "1Ad0Z_4GkyyEAKD",
+"name": "Carlos Mencia Vegas Residency At Jimmy Kimmel's Comedy Club",
+"date": "2027-02-17",
+"time": "21:30",
+"status": "onsale",
+"venue": "Jimmy Kimmel's Comedy Club",
+"venueCity": "Las Vegas",
+"state": "NV",
+"address": "3545 S Las Vegas Blvd",
+"lat": 36.11793,
+"lng": -115.171531,
+"url": "https://www.ticketmaster.com/carlos-mencia-vegas-residency-at-jimmy-las-vegas-nevada-02-17-2027/event/3900655E799C54FB",
+"priceMin": null,
+"priceMax": null,
+"subGenre": "Comedy",
+"attractions": [
+"Carlos Mencia",
+"Jimmy Kimmel's Comedy Club - Las Vegas"
+],
+"ageRestricted": false
+},
+{
+"city": "LAS",
+"id": "1Ad0Z_4GkBcwDAN",
+"name": "Comedy Cellar (Las Vegas)",
+"date": "2027-02-17",
+"time": "21:30",
+"status": "onsale",
+"venue": "Comedy Cellar at Rio Las Vegas",
+"venueCity": "Las Vegas",
+"state": "NV",
+"address": "3700 W Flamingo Rd",
+"lat": 36.117575,
+"lng": -115.187717,
+"url": "https://www.ticketmaster.com/comedy-cellar-las-vegas-las-vegas-nevada-02-17-2027/event/3900655EADCBB163",
 "priceMin": null,
 "priceMax": null,
 "subGenre": "Comedy",
@@ -35961,7 +37423,7 @@
 "lat": 43.03523,
 "lng": -88.16302,
 "url": "https://www.ticketweb.com/event/jackie-kashian-milwaukee-improv-main-room-tickets/14997943",
-"priceMin": 26.22,
+"priceMin": 5.0,
 "priceMax": 80.58,
 "subGenre": "Comedy",
 "attractions": [
@@ -35983,7 +37445,7 @@
 "lat": 43.03523,
 "lng": -88.16302,
 "url": "https://www.ticketweb.com/event/jackie-kashian-milwaukee-improv-main-room-tickets/14997953",
-"priceMin": 26.22,
+"priceMin": 5.0,
 "priceMax": 80.58,
 "subGenre": "Comedy",
 "attractions": [
@@ -37277,121 +38739,6 @@
 "subGenre": "Comedy",
 "attractions": [
 "Katt Williams"
-],
-"ageRestricted": false
-},
-{
-"city": "NYC",
-"id": "k7vGF_8MLbYJR",
-"name": "Modi: Live In Huntington!",
-"date": "2026-12-09",
-"time": "19:00",
-"status": "onsale",
-"venue": "The Paramount in concert with Northwell",
-"venueCity": "Huntington",
-"state": "NY",
-"address": "370 New York Ave",
-"lat": 40.86969685,
-"lng": -73.42591099,
-"url": "https://www.ticketmaster.com/modi-live-in-huntington-huntington-new-york-12-09-2026/event/0000650DDF6309AF",
-"priceMin": null,
-"priceMax": null,
-"subGenre": "Comedy",
-"attractions": [
-"Modi"
-],
-"ageRestricted": false
-},
-{
-"city": "NYC",
-"id": "G5diZ_493ZIOm",
-"name": "Elon Gold's Hanukkah Tour 2026",
-"date": "2026-12-09",
-"time": "19:30",
-"status": "onsale",
-"venue": "Beacon Theatre",
-"venueCity": "New York",
-"state": "NY",
-"address": "2124 Broadway @ 74th St",
-"lat": 40.779925,
-"lng": -73.980673,
-"url": "https://www.ticketmaster.com/elon-golds-hanukkah-tour-2026-new-york-new-york-12-09-2026/event/3B006555D202882E",
-"priceMin": null,
-"priceMax": null,
-"subGenre": "Comedy",
-"attractions": [
-"Elon Gold"
-],
-"ageRestricted": false
-},
-{
-"city": "NYC",
-"id": "rZ7HnEZ1A4eeAN",
-"name": "Usual Suspects ft. Maddy Smith, Sienna Hubert-Ross, Eagle Witt, Jordan Rock, Shivani Dave, and Cameron Keys!",
-"date": "2026-12-09",
-"time": "19:30",
-"status": "onsale",
-"venue": "Brooklyn Improv (The Main Room)",
-"venueCity": "Brooklyn",
-"state": "NY",
-"address": "64 N 9th St",
-"lat": 40.7207511,
-"lng": -73.959998,
-"url": "https://www.ticketweb.com/event/usual-suspects-ft-maddy-smith-brooklyn-improv-the-main-room-tickets/15082163",
-"priceMin": 14.78,
-"priceMax": 14.78,
-"subGenre": "Comedy",
-"attractions": [
-"Jordan Rock"
-],
-"ageRestricted": false
-},
-{
-"city": "NYC",
-"id": "1kGZvPb8GAuFBty",
-"name": "LARRY CHRISTMAS! A COMEDY & MUSIC HOLIDAY SHOW (LARRY OWENS + FRIENDS)",
-"date": "2026-12-09",
-"time": "19:30",
-"status": "onsale",
-"venue": "The Bell House",
-"venueCity": "Brooklyn",
-"state": "NY",
-"address": "149 7th Street",
-"lat": 40.67373,
-"lng": -73.99156,
-"url": "https://www.ticketmaster.com/larry-christmas-a-comedy-music-holiday-brooklyn-new-york-12-09-2026/event/300065610D23AA79",
-"priceMin": null,
-"priceMax": null,
-"subGenre": "Comedy",
-"attractions": [
-"Larry Owens",
-"Charlie Flynn",
-"George Civeris",
-"Liza Treyger",
-"Grace Johnson",
-"Padma Lakshmi"
-],
-"ageRestricted": false
-},
-{
-"city": "NYC",
-"id": "rZ7HnEZ1Af88Jf",
-"name": "Afters with Zahid Dewji ft. Daniela Mora, Jacob Williams, Jared Waters, Liz Zagone, and Jake Lemonade",
-"date": "2026-12-09",
-"time": "21:15",
-"status": "onsale",
-"venue": "Brooklyn Improv (The Lab)",
-"venueCity": "Brooklyn",
-"state": "NY",
-"address": "64 N 9th Street",
-"lat": 40.7207511,
-"lng": -73.959998,
-"url": "https://www.ticketweb.com/event/afters-with-zahid-dewji-ft-brooklyn-improv-the-lab-tickets/14410994",
-"priceMin": 19.34,
-"priceMax": 19.34,
-"subGenre": "Comedy",
-"attractions": [
-"Jacob Williams"
 ],
 "ageRestricted": false
 },
@@ -39652,6 +40999,29 @@
 },
 {
 "city": "NYC",
+"id": "16dZZ_bPkG7SGNy",
+"name": "Stamptown Proudly Presents Jack Tucker: Comedy Standup Hour",
+"date": "2027-01-17",
+"time": "19:00",
+"status": "onsale",
+"venue": "The Bell House",
+"venueCity": "Brooklyn",
+"state": "NY",
+"address": "149 7th Street",
+"lat": 40.67373,
+"lng": -73.99156,
+"url": "https://www.ticketmaster.com/stamptown-proudly-presents-jack-tucker-comedy-brooklyn-new-york-01-17-2027/event/3000658946CCC8F9",
+"priceMin": null,
+"priceMax": null,
+"subGenre": "Comedy",
+"attractions": [
+"Jack Tucker",
+"Stamptown"
+],
+"ageRestricted": false
+},
+{
+"city": "NYC",
 "id": "G5vVZ_8RmhrEx",
 "name": "Atsuko Okatsuka: The Big Bowl Tour",
 "date": "2027-01-17",
@@ -39674,23 +41044,51 @@
 },
 {
 "city": "NYC",
-"id": "17GZv0G6GV9s1vk",
-"name": "Two Dykes and a Mic: Soaking Wet Tour",
-"date": "2027-01-21",
-"time": "19:30",
-"status": "rescheduled",
+"id": "1FGZvPxfu3Z7uFuC",
+"name": "Josh & Aaron Do Improv (Feat. Jeff Hiller)",
+"date": "2027-01-20",
+"time": "19:00",
+"status": "onsale",
 "venue": "The Bell House",
 "venueCity": "Brooklyn",
 "state": "NY",
 "address": "149 7th Street",
 "lat": 40.67373,
 "lng": -73.99156,
-"url": "https://www.ticketmaster.com/two-dykes-and-a-mic-soaking-brooklyn-new-york-01-21-2027/event/300064CD17C4A046",
+"url": "https://www.ticketmaster.com/josh-aaron-do-improv-feat-jeff-brooklyn-new-york-01-20-2027/event/300065894352C7CD",
 "priceMin": null,
 "priceMax": null,
 "subGenre": "Comedy",
 "attractions": [
-"Two Dykes and a Mic"
+"Josh & Aaron Do Improv",
+"Aaron Jackson",
+"Josh Sharp",
+"Jeff Hiller"
+],
+"ageRestricted": false
+},
+{
+"city": "NYC",
+"id": "16dZZ_bP7G7ij-3",
+"name": "Josh & Aaron Do Improv (Feat. Mary Beth Barone)",
+"date": "2027-01-20",
+"time": "21:00",
+"status": "onsale",
+"venue": "The Bell House",
+"venueCity": "Brooklyn",
+"state": "NY",
+"address": "149 7th Street",
+"lat": 40.67373,
+"lng": -73.99156,
+"url": "https://www.ticketmaster.com/josh-aaron-do-improv-feat-mary-brooklyn-new-york-01-20-2027/event/3000658944B1C852",
+"priceMin": null,
+"priceMax": null,
+"subGenre": "Comedy",
+"attractions": [
+"Josh & Aaron Do Improv",
+"Aaron Jackson",
+"Josh Sharp",
+"Mary Beth Barone"
 ],
 "ageRestricted": false
 },
@@ -39713,6 +41111,28 @@
 "subGenre": "Comedy",
 "attractions": [
 "Anthony Rodia"
+],
+"ageRestricted": false
+},
+{
+"city": "NYC",
+"id": "17GZv0G6GV9s1vk",
+"name": "Two Dykes and a Mic: Soaking Wet Tour",
+"date": "2027-01-21",
+"time": "19:30",
+"status": "rescheduled",
+"venue": "The Bell House",
+"venueCity": "Brooklyn",
+"state": "NY",
+"address": "149 7th Street",
+"lat": 40.67373,
+"lng": -73.99156,
+"url": "https://www.ticketmaster.com/two-dykes-and-a-mic-soaking-brooklyn-new-york-01-21-2027/event/300064CD17C4A046",
+"priceMin": null,
+"priceMax": null,
+"subGenre": "Comedy",
+"attractions": [
+"Two Dykes and a Mic"
 ],
 "ageRestricted": false
 },
@@ -41016,6 +42436,72 @@
 "ageRestricted": false
 },
 {
+"city": "NYC",
+"id": "rZ7HnEZ1Afu8Gf",
+"name": "Martin Amini",
+"date": "2027-02-18",
+"time": "19:00",
+"status": "onsale",
+"venue": "Brooklyn Improv (The Main Room)",
+"venueCity": "Brooklyn",
+"state": "NY",
+"address": "64 N 9th St",
+"lat": 40.7207511,
+"lng": -73.959998,
+"url": "https://www.ticketweb.com/event/martin-amini-brooklyn-improv-the-main-room-tickets/14350314",
+"priceMin": 38.54,
+"priceMax": 51.47,
+"subGenre": "Comedy",
+"attractions": [
+"Martin Amini"
+],
+"ageRestricted": false
+},
+{
+"city": "NYC",
+"id": "vv17FZ_KGkzjtaZI",
+"name": "Modi: The Outstanding Tour",
+"date": "2027-02-18",
+"time": "19:00",
+"status": "onsale",
+"venue": "The Wellmont Theater",
+"venueCity": "Montclair",
+"state": "NJ",
+"address": "5 Seymour Street",
+"lat": 40.8124988,
+"lng": -74.2165153,
+"url": "https://www.ticketmaster.com/modi-the-outstanding-tour-montclair-new-jersey-02-18-2027/event/0200653E1CA49028",
+"priceMin": null,
+"priceMax": null,
+"subGenre": "Comedy",
+"attractions": [
+"Modi"
+],
+"ageRestricted": false
+},
+{
+"city": "NYC",
+"id": "G5diZ_fJXTgA_",
+"name": "Giggly Squad: The Gehls Gehl Tour",
+"date": "2027-02-18",
+"time": "20:00",
+"status": "onsale",
+"venue": "Madison Square Garden",
+"venueCity": "New York",
+"state": "NY",
+"address": "7th Ave & 32nd Street",
+"lat": 40.7497062,
+"lng": -73.9916006,
+"url": "https://www.ticketmaster.com/giggly-squad-the-gehls-gehl-tour-new-york-new-york-02-18-2027/event/3B006549BEFF5159",
+"priceMin": null,
+"priceMax": null,
+"subGenre": "Comedy",
+"attractions": [
+"Giggly Squad Podcast Live"
+],
+"ageRestricted": false
+},
+{
 "city": "ORF",
 "id": "Z7r9jZ1AAZf0w",
 "name": "Nate Jackson",
@@ -41446,46 +42932,24 @@
 "ageRestricted": false
 },
 {
-"city": "PHL",
-"id": "vv17FZ_4GkIkURRj",
-"name": "Jim Gaffigan: Everything is Wonderful!",
-"date": "2026-12-09",
-"time": "19:30",
+"city": "ORL",
+"id": "16xZk4KZ8ZACFA1C",
+"name": "Lewis Black Live",
+"date": "2027-02-18",
+"time": "20:00",
 "status": "onsale",
-"venue": "Kimmel Cultural Campus",
-"venueCity": "Philadelphia",
-"state": "PA",
-"address": "300 S. Broad St",
-"lat": 39.946656,
-"lng": -75.165776,
-"url": "http://www.ensembleartsphilly.org/tickets-and-events/ensemble-arts-philly-presents/jim-gaffigan",
+"venue": "Steinmetz Hall",
+"venueCity": "Orlando",
+"state": "FL",
+"address": "445 S Magnolia Ave",
+"lat": 28.53821,
+"lng": -81.37732,
+"url": "https://www.drphillipscenter.org/show/lewis-black-rc67",
 "priceMin": null,
 "priceMax": null,
 "subGenre": "Comedy",
 "attractions": [
-"Jim Gaffigan"
-],
-"ageRestricted": false
-},
-{
-"city": "PHL",
-"id": "vv1AOvPevGA26w6C",
-"name": "Jeff Dean",
-"date": "2026-12-09",
-"time": "19:30",
-"status": "onsale",
-"venue": "Punch Line Philly",
-"venueCity": "Philadelphia",
-"state": "PA",
-"address": "33 E. Laurel Street",
-"lat": 39.965819,
-"lng": -75.134752,
-"url": "https://www.ticketmaster.com/jeff-dean-philadelphia-pennsylvania-12-09-2026/event/020065081F1F21CE",
-"priceMin": null,
-"priceMax": null,
-"subGenre": "Comedy",
-"attractions": [
-"Jeff Dean"
+"Lewis Black"
 ],
 "ageRestricted": false
 },
@@ -43473,6 +44937,94 @@
 "ageRestricted": false
 },
 {
+"city": "PHL",
+"id": "vv16eZk4bv-ZA8ea16",
+"name": "Comedy Allstars",
+"date": "2027-02-17",
+"time": "19:30",
+"status": "onsale",
+"venue": "Punch Line Philly",
+"venueCity": "Philadelphia",
+"state": "PA",
+"address": "33 E. Laurel Street",
+"lat": 39.965819,
+"lng": -75.134752,
+"url": "https://www.ticketmaster.com/comedy-allstars-philadelphia-pennsylvania-02-17-2027/event/02006558061F1896",
+"priceMin": null,
+"priceMax": null,
+"subGenre": "Comedy",
+"attractions": [
+"Comedy Allstars"
+],
+"ageRestricted": false
+},
+{
+"city": "PHL",
+"id": "vv1AeZk4FGkegVlKm",
+"name": "Yohay Sponder: Genesis",
+"date": "2027-02-18",
+"time": "19:00",
+"status": "onsale",
+"venue": "Kimmel Cultural Campus",
+"venueCity": "Philadelphia",
+"state": "PA",
+"address": "300 S. Broad St",
+"lat": 39.946656,
+"lng": -75.165776,
+"url": "http://www.ensembleartsphilly.org/tickets-and-events/ensemble-arts-philly-presents/yohay-sponder",
+"priceMin": null,
+"priceMax": null,
+"subGenre": "Comedy",
+"attractions": [
+"Yohay Sponder"
+],
+"ageRestricted": false
+},
+{
+"city": "PHL",
+"id": "vv17FZ_3GkihSaps",
+"name": "Isiah Kelly",
+"date": "2027-02-18",
+"time": "19:30",
+"status": "onsale",
+"venue": "Punch Line Philly",
+"venueCity": "Philadelphia",
+"state": "PA",
+"address": "33 E. Laurel Street",
+"lat": 39.965819,
+"lng": -75.134752,
+"url": "https://www.ticketmaster.com/isiah-kelly-philadelphia-pennsylvania-02-18-2027/event/0200652B1BCC95B1",
+"priceMin": null,
+"priceMax": null,
+"subGenre": "Comedy",
+"attractions": [
+"Isiah Kelly"
+],
+"ageRestricted": false
+},
+{
+"city": "PHL",
+"id": "vv1AeZkfIGkeyNBOT",
+"name": "Jo Koy: Koy Meets World Tour",
+"date": "2027-02-18",
+"time": "20:00",
+"status": "rescheduled",
+"venue": "The Santander Performing Arts Center ",
+"venueCity": "Reading",
+"state": "PA",
+"address": "136 North 6th Street",
+"lat": 40.337856,
+"lng": -75.926357,
+"url": "https://www.ticketmaster.com/jo-koy-koy-meets-world-tour-reading-pennsylvania-02-18-2027/event/02006528B98FA83F",
+"priceMin": null,
+"priceMax": null,
+"subGenre": "Comedy",
+"attractions": [
+"Jo Koy"
+],
+"ageRestricted": true
+},
+{
 "city": "PHX",
 "id": "17k8v0G62k0Og8a",
 "name": "Nikki Glaser: The Stunning Tour",
@@ -44259,6 +45811,28 @@
 "Tammy Pescatelli"
 ],
 "ageRestricted": false
+},
+{
+"city": "PIT",
+"id": "1AvbZ_bGknqX1pu",
+"name": "Dinner and Laughs Comedy Club with QUINN PATTERSON & CHAD TATE",
+"date": "2027-01-08",
+"time": "20:00",
+"status": "offsale",
+"venue": "The Showroom at Wheeling Island",
+"venueCity": "Wheeling",
+"state": "WV",
+"address": "1 S. Stone Street",
+"lat": 40.0634936,
+"lng": -80.7292648,
+"url": "https://www.ticketmaster.com/dinner-and-laughs-comedy-club-with-wheeling-west-virginia-01-08-2027/event/1600658A9DF8A58D",
+"priceMin": null,
+"priceMax": null,
+"subGenre": "Comedy",
+"attractions": [
+"Quinn Patterson"
+],
+"ageRestricted": true
 },
 {
 "city": "PIT",
@@ -46418,72 +47992,6 @@
 },
 {
 "city": "SFO",
-"id": "G5vYZ_o6MACBL",
-"name": "Nate Meeker",
-"date": "2026-12-09",
-"time": "19:30",
-"status": "cancelled",
-"venue": "Punch Line Comedy Club - San Francisco",
-"venueCity": "San Francisco",
-"state": "CA",
-"address": "444 Battery Street",
-"lat": 37.79550849,
-"lng": -122.40013361,
-"url": "https://www.ticketmaster.com/nate-meeker-san-francisco-california-12-09-2026/event/1C006511F714EE9F",
-"priceMin": null,
-"priceMax": null,
-"subGenre": "Comedy",
-"attractions": [
-"Nate Meeker"
-],
-"ageRestricted": false
-},
-{
-"city": "SFO",
-"id": "G5vYZ_pfvDSie",
-"name": "Blaine Capatch",
-"date": "2026-12-09",
-"time": "19:30",
-"status": "onsale",
-"venue": "Punch Line Comedy Club - San Francisco",
-"venueCity": "San Francisco",
-"state": "CA",
-"address": "444 Battery Street",
-"lat": 37.79550849,
-"lng": -122.40013361,
-"url": "https://www.ticketmaster.com/blaine-capatch-san-francisco-california-12-09-2026/event/1C00656501EF3B02",
-"priceMin": null,
-"priceMax": null,
-"subGenre": "Comedy",
-"attractions": [
-"Blaine Capatch"
-],
-"ageRestricted": false
-},
-{
-"city": "SFO",
-"id": "G5vYZ_KjWzsIO",
-"name": "Chloe Radcliffe",
-"date": "2026-12-09",
-"time": "19:30",
-"status": "onsale",
-"venue": "Cobb's Comedy Club",
-"venueCity": "San Francisco",
-"state": "CA",
-"address": "915 Columbus Avenue ",
-"lat": 37.802909,
-"lng": -122.414217,
-"url": "https://www.ticketmaster.com/chloe-radcliffe-san-francisco-california-12-09-2026/event/1C0065373DE31A20",
-"priceMin": null,
-"priceMax": null,
-"subGenre": "Comedy",
-"attractions": [
-"Chloe Radcliffe"
-],
-"ageRestricted": false
-},
-{
-"city": "SFO",
 "id": "G5vYZ_6aUGfVK",
 "name": "Jeffrey Keller",
 "date": "2026-12-10",
@@ -47398,8 +48906,8 @@
 "lat": 37.335634,
 "lng": -121.887954,
 "url": "https://www.ticketweb.com/event/jason-cheny-san-jose-improv-tickets/14861623",
-"priceMin": 42.5,
-"priceMax": 42.5,
+"priceMin": 0.0,
+"priceMax": 0.0,
 "subGenre": "Comedy",
 "attractions": [
 "Jason Cheny"
@@ -51923,24 +53431,24 @@
 "ageRestricted": false
 },
 {
-"city": "STL",
-"id": "Z7r9jZ1A70xOZ",
-"name": "Caitlin Peluffo",
-"date": "2026-12-09",
+"city": "SFO",
+"id": "G5vYZ_4jdY_vZ",
+"name": "Chris Higgins",
+"date": "2027-02-17",
 "time": "19:30",
 "status": "onsale",
-"venue": "Helium Comedy Club - St. Louis",
-"venueCity": "Saint Louis",
-"state": "MO",
-"address": "1151 St Louis Galleria Street",
-"lat": 38.630699,
-"lng": -90.331001,
-"url": "https://www.ticketmaster.com/event/Z7r9jZ1A70xOZ",
+"venue": "Punch Line Comedy Club - San Francisco",
+"venueCity": "San Francisco",
+"state": "CA",
+"address": "444 Battery Street",
+"lat": 37.79550849,
+"lng": -122.40013361,
+"url": "https://www.ticketmaster.com/chris-higgins-san-francisco-california-02-17-2027/event/1C00655703C19040",
 "priceMin": null,
 "priceMax": null,
 "subGenre": "Comedy",
 "attractions": [
-"Caitlin Peluffo"
+"Chris Higgins"
 ],
 "ageRestricted": false
 },
