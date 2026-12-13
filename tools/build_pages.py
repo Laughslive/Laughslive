@@ -44,6 +44,8 @@ def city_shows():
     start = src.rindex("<script>") + len("<script>")
     js = src[start: src.rindex("</script>")]
     js = js[: js.index("function render")]
+    days = sorted({d for st in STORIES for d in re.findall(r"\{\{DAY:(\d{4}-\d\d-\d\d)\}\}",
+                   open(os.path.join(ROOT, "tools", "pages", "stories", st[0] + ".html"), encoding="utf-8").read())})
     js += r"""
 const out={};
 for(const c in CENTER){
@@ -57,8 +59,12 @@ for(const c in CENTER){
   });
   out["_clubs_"+c]=Object.values(vs).sort((a,b)=>b.count-a.count).slice(0,15);
 }
+const cityOf=s=>{let best=null,bd=1e9;for(const c in CENTER){const m=miles(CENTER[c],[s.v.lat,s.v.lng]);if(m<=RADIUS&&m<bd){bd=m;best=c}}return best};
+const row=s=>{const L=ticketLink(s);return {d:s.d,t:s.t,title:s.title,who:s.who,venue:s.v.n,area:s.v.area,b:s.v.b,city:cityOf(s),href:L.href,label:L.label}};
+// Every show on the dates that stories ask for ({{DAY:YYYY-MM-DD}}).
+out._days_={};for(const day of __DAYS__)out._days_[day]=SHOWS.filter(s=>s.d===day&&s.d>=todayStr).sort((x,y)=>(x.t).localeCompare(y.t)).map(row);
 console.log(JSON.stringify(out));
-"""
+""".replace("__DAYS__", json.dumps(days))
     with tempfile.NamedTemporaryFile("w", suffix=".js", delete=False, encoding="utf-8") as f:
         f.write(js)
         path = f.name
@@ -108,7 +114,8 @@ def nav_html(current=None):
     home = "" if current is None else ' · <a href="/">All cities</a>'
     sub = ("mailto:shows@laughslive.com?subject=Show%20submission&body=Comedian(s)%3A%0AVenue%3A%0ACity%3A%0A"
            "Date%20and%20time%3A%0ATicket%20link%3A%0A")
-    groups.append(f'<p class="sitelinks"><a href="/about/">About &amp; contact</a> · <a href="{sub}">Submit a show</a>'
+    groups.append(f'<p class="sitelinks"><a href="/stories/">Stories</a> · <a href="/guides/">Guides</a> · '
+                  '<a href="/guides/comedy-festivals-2027/">2027 comedy festivals</a> · <a href="/about/">About &amp; contact</a> · <a href="{sub}">Submit a show</a>'
                   ' · <a href="/privacy/">Privacy</a></p>')
     return ('<nav class="citylinks" aria-label="Comedy shows by city"><style>'
             ".citylinks{margin-top:36px;font-size:14px;color:var(--muted)}"
@@ -142,11 +149,150 @@ def head_html(title, desc, url):
             '<script defer src="/install.js"></script>'
             f"{extra}")
 
+# Pages with too few listings are kept out of Google's index (and the sitemap) until they fill up.
+MIN_CITY_SHOWS = 3
+NOINDEX = '<meta name="robots" content="noindex,follow">'
+
+# Guides: hand-written articles in tools/pages/guides/<slug>.html, published at /guides/<slug>/.
+# (slug, title, description, city code or None). A city guide is linked from that city's page.
+# {{UPCOMING:NYC}} in a guide or story becomes that city's next 10 shows.
+GUIDES = [
+    ("comedy-festivals-2027", "Comedy Festivals 2027: U.S. Dates, Lineups & Tickets | LaughsLive",
+     "The big U.S. comedy festivals of 2027: confirmed dates for SF Sketchfest, SXSW Comedy and the New York Comedy Festival, "
+     "which festivals are taking 2027 off, and when the others usually happen.", None),
+    ("comedy-clubs-new-york-city", "New York City Comedy Clubs: A Guide to Live Stand-Up in NYC | LaughsLive",
+     "A guide to stand-up in New York City: the famous Manhattan clubs, Brooklyn's alt-comedy rooms, the big theaters, "
+     "New Jersey and Long Island clubs, plus tips on drink minimums, phones and getting in.", "NYC"),
+    ("comedy-clubs-los-angeles", "Los Angeles Comedy Clubs: A Guide to Live Comedy in L.A. | LaughsLive",
+     "A guide to live comedy in Los Angeles: the Sunset Strip clubs, the Hollywood Improv, Largo and the Groundlings, "
+     "the Improv clubs around Southern California, and tips for getting the most out of a night.", "LA"),
+    ("comedy-clubs-chicago", "Chicago Comedy Clubs: Stand-Up, Improv & Sketch Guide | LaughsLive",
+     "A guide to comedy in Chicago: the improv and sketch theaters that made the city famous, the stand-up clubs, "
+     "the big theaters and the suburban clubs, with tips for planning a night out.", "CHI"),
+]
+
+# Stories: dated articles in tools/pages/stories/<slug>.html, published at /stories/<slug>/. Newest first.
+# (slug, title, description, published date, feature-until date or None). Until feature-until, a story shows in the
+# "Latest stories" box on the home and city pages; it stays on /stories/ for good.
+# {{DAY:2026-12-31}} in a story becomes every show on that date, grouped by city, with ticket links.
+STORIES = [
+    ("new-years-eve-comedy-shows-2026", "New Year's Eve 2026 Comedy Shows: Where to Laugh Into 2027",
+     "Where to see stand-up on New Year's Eve 2026: club shows with a midnight toast, big-name theater sets and "
+     "early shows that get you out before midnight, city by city.", "2026-12-13", "2026-12-31"),
+]
+
+GUIDE_CSS = """.upcoming{list-style:none;padding:0!important}.upcoming li{border-left:3px solid var(--accent);padding:2px 0 2px 12px;margin:10px 0!important}
+.upcoming .when{color:var(--accent);font-weight:700;font-size:14px}.upcoming .where{color:var(--muted);font-size:14px}
+.fest{border:1px solid var(--line);background:var(--surface);border-radius:12px;padding:14px 16px;margin:14px 0}
+.fest h3{margin:0 0 4px;font-size:18px}.fest .meta{color:var(--bulb);font-weight:700;font-size:15px;margin:0 0 6px}
+.fest p{margin:6px 0}.guides{padding-left:18px!important}.guides li{margin:10px 0!important}.guides span{display:block;color:var(--muted);font-size:14px}
+.toplinks{margin:0;font-size:14px;font-weight:600}.toplinks a{color:var(--bulb)}"""
+
+def toplinks_html():
+    return ('<p class="toplinks" style="margin:0;font-size:14px;font-weight:600"><a href="/stories/" style="color:var(--bulb)">Stories</a>'
+            ' · <a href="/guides/" style="color:var(--bulb)">Guides</a> · <a href="/guides/comedy-festivals-2027/" '
+            'style="color:var(--bulb)">2027 festivals</a></p>')
+
+def nice_date(d):
+    dt = datetime.date.fromisoformat(d)
+    return dt.strftime("%B ") + str(dt.day) + dt.strftime(", %Y")
+
+def upcoming_html(code, shows, n=10):
+    rows = shows.get(code, [])[:n]
+    if not rows:
+        return '<p class="small">No shows listed right now. Check back soon.</p>'
+    e = html.escape
+    items = "".join(f'<li><div class="when">{fmt_when(r["d"], r["t"].split("|")[0])}</div><div><b>{e(r["title"])}</b></div>'
+                    f'<div class="where">{e(r["venue"])}{" · " + e(r["area"]) if r["area"] else ""}</div></li>' for r in rows)
+    return f'<ul class="upcoming">{items}</ul><p><a href="/{BY[code][1]}/">See every upcoming comedy show in {e(BY[code][2])} →</a></p>'
+
+def day_html(day, shows, per_city=4):
+    rows = shows.get("_days_", {}).get(day, [])
+    if not rows:
+        return '<p class="small">These shows have passed. <a href="/">See what\'s coming up</a>.</p>'
+    e = html.escape
+    # The same show sometimes appears twice (club calendar + Ticketmaster, or "NYE" vs "New Year's Eve"): keep one per
+    # venue, time and room.
+    seen, uniq = set(), []
+    for r in rows:
+        room = r["title"].split(" · ", 1)[1] if " · " in r["title"] else ""
+        key = (r["venue"], r["t"], room)
+        if key not in seen:
+            seen.add(key)
+            uniq.append(r)
+    groups = {}
+    for r in uniq:
+        groups.setdefault(r.get("city"), []).append(r)
+    order = sorted(groups, key=lambda c: (c is None, BY[c][2] if c in BY else ""))
+    out = []
+    for c in order:
+        if c is None:
+            continue
+        rs = groups[c]
+        out.append(f'<h3 style="margin:22px 0 4px">{e(BY[c][2])} <a href="/{BY[c][1]}/" style="font-size:14px;font-weight:400">'
+                   f'all shows →</a></h3><ul class="upcoming">')
+        for r in rs[:per_city]:
+            out.append(f'<li><div class="when">{fmt_when(r["d"], r["t"].split("|")[0])}</div><div><b>{e(r["title"])}</b></div>'
+                       f'<div class="where">{e(r["venue"])}{" · " + e(r["area"]) if r["area"] else ""} · '
+                       f'<a href="{e(r["href"])}" rel="noopener">{e(r["label"])} ↗</a></div></li>')
+        out.append("</ul>")
+        if len(rs) > per_city:
+            out.append(f'<p class="small"><a href="/{BY[c][1]}/">+ {len(rs) - per_city} more in {e(BY[c][2])} →</a></p>')
+    return "".join(out)
+
+def article_body(kind, slug, shows):
+    body = open(os.path.join(ROOT, "tools", "pages", kind, slug + ".html"), encoding="utf-8").read()
+    body = re.sub(r"\{\{UPCOMING:([A-Z]{2,3})\}\}", lambda m: upcoming_html(m.group(1), shows), body)
+    body = re.sub(r"\{\{DAY:(\d{4}-\d\d-\d\d)\}\}", lambda m: day_html(m.group(1), shows), body)
+    return body
+
+def story_body(st, shows):
+    slug, title, desc, pub, until = st
+    ld = {"@context": "https://schema.org", "@type": "Article", "headline": title, "description": desc,
+          "datePublished": pub, "author": {"@type": "Organization", "name": "LaughsLive"},
+          "publisher": {"@type": "Organization", "name": "LaughsLive"}}
+    return (f'<p class="small" style="margin:18px 0 0"><a href="/stories/">Stories</a> · {nice_date(pub)}</p>'
+            + article_body("stories", slug, shows)
+            + f'<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False).replace("</", "<\\/")}</script>')
+
+def guides_index_body():
+    e = html.escape
+    li = "".join(f'<li><a href="/guides/{g[0]}/">{e(g[1].split(" | ")[0])}</a><span>{e(g[2])}</span></li>' for g in GUIDES)
+    return ('<h1>Comedy guides</h1><p class="lead">The 2027 comedy festival calendar and city guides to live stand-up, improv '
+            f'and sketch in the U.S., written by LaughsLive.</p><ul class="guides">{li}</ul>')
+
+def stories_index_body():
+    e = html.escape
+    li = "".join(f'<li><a href="/stories/{st[0]}/">{e(st[1])}</a><span>{nice_date(st[3])} · {e(st[2])}</span></li>' for st in STORIES)
+    return ('<h1>Stories</h1><p class="lead">Roundups, seasonal picks and news from the live comedy calendar, built from the '
+            f'shows LaughsLive lists.</p><ul class="guides">{li}</ul>'
+            '<p class="small">Looking for festival dates or city guides? See <a href="/guides/">Guides</a>.</p>')
+
+def latest_stories_html():
+    today = datetime.date.today().isoformat()
+    live = [st for st in STORIES if st[3] <= today and (not st[4] or st[4] >= today)][:3]
+    if not live:
+        return ""
+    e = html.escape
+    li = "".join(f'<li><a href="/stories/{st[0]}/">{e(st[1])}</a></li>' for st in live)
+    return ('<section class="latest" style="max-width:70ch;margin:28px auto 0;padding:14px 16px;border:1px solid var(--line);'
+            'border-radius:12px;background:var(--surface)"><style>.latest ul{margin:6px 0 0;padding-left:18px}.latest li{margin:4px 0}'
+            '.latest a{color:var(--ink);font-weight:600}</style>'
+            '<h2 style="font-size:1.05rem;color:var(--ink);margin:0">Latest stories <a href="/stories/" '
+            f'style="font-size:14px;font-weight:400;color:var(--accent)">all stories →</a></h2><ul>{li}</ul></section>')
+
+def guide_link_html(code):
+    g = next((g for g in GUIDES if g[3] == code), None)
+    if not g:
+        return ""
+    return (f'<p style="max-width:70ch;margin:14px auto 0;padding:0 16px"><a href="/guides/{g[0]}/" style="color:var(--accent);font-weight:600">'
+            f'Read our guide: {html.escape(g[1].split(" | ")[0])} →</a></p>')
+
 STATIC_PAGES = [
     ("about", "About LaughsLive: Where Our Comedy Listings Come From",
      "LaughsLive lists stand-up, improv and live podcast shows in 29 cities, from venues' own calendars, comedians' tour pages and Ticketmaster. Submit a missing show or get in touch."),
     ("privacy", "Privacy | LaughsLive",
-     "LaughsLive has no accounts and sets no cookies. What the site stores on your device, the cookie-free analytics it uses, and how to contact us."),
+     "What LaughsLive stores on your device, the analytics and advertising services it uses (Google Analytics, Google AdSense, Cloudflare), your choices, and how to contact us."),
 ]
 STATIC_CSS = """:root{--bg:#0A0E22;--surface:#121834;--ink:#EEF0FF;--muted:#9AA3C9;--line:#252D57;--accent:#FF3EA5;--bulb:#3CC8FF;
 --display:"Bungee","Arial Black",Impact,sans-serif;--body:"Figtree",system-ui,-apple-system,"Segoe UI",sans-serif;color-scheme:dark}
@@ -166,16 +312,16 @@ main .small{color:var(--muted);font-size:14px}main ul{padding-left:22px}main li{
 a{color:var(--accent)}a:focus-visible{outline:3px solid var(--bulb);outline-offset:2px}
 footer{margin-top:28px;color:var(--muted);font-size:13px}"""
 
-def static_page(title, desc, url, body):
+def static_page(title, desc, url, body, noindex=False):
     e = html.escape
     return ('<!doctype html>\n<html lang="en">\n<head>\n<meta charset="utf-8">\n'
             '<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">\n'
             f'<title>{e(title)}</title>\n<meta name="description" content="{e(desc)}">\n'
             '<link rel="preconnect" href="https://fonts.googleapis.com">\n'
             '<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bungee&family=Figtree:wght@400;500;600;700&display=swap">\n'
-            f"<style>{STATIC_CSS}</style>\n" + block("head", head_html(title, desc, url)) + "\n</head>\n<body>\n<div class=\"wrap\">\n"
+            f"<style>{STATIC_CSS}{GUIDE_CSS}</style>\n" + block("head", (NOINDEX if noindex else "") + head_html(title, desc, url)) + "\n</head>\n<body>\n<div class=\"wrap\">\n"
             '<header><div class="bulbs" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>'
-            '<a class="logo" href="/">Laughs<span class="onair">Live</span></a></header>\n'
+            '<a class="logo" href="/">Laughs<span class="onair">Live</span></a>' + toplinks_html() + '</header>\n'
             f"<main>\n{body}\n</main>\n" + block("nav", nav_html("_static")) +
             "\n<footer>LaughsLive · comedy shows near you</footer>\n</div>\n</body>\n</html>\n")
 
@@ -219,10 +365,13 @@ def main():
             "Chicago, Las Vegas, Austin, Dallas, Boston, Philadelphia, Washington D.C., Atlanta, Denver and Miami.")
     home = set_title_desc(base, title, desc)
     home = put_block(home, "head", head_html(title, desc, SITE + "/"), "</head>")
+    home = put_block(home, "stories", latest_stories_html(), "<footer>")
     home = put_block(home, "nav", nav_html(), "<footer>")
+    home = put_block(home, "toplinks", toplinks_html(), '<div class="citypick">')
     open(index_path, "w", encoding="utf-8").write(home)
 
     # City pages
+    thin_cities = []
     for code, slug, name, short, nearby in CITIES:
         url = f"{SITE}/{slug}/"
         n = len(shows.get(code, []))
@@ -230,7 +379,10 @@ def main():
         desc = (f"Every upcoming comedy show in {name} and within 50 miles, including {nearby}: "
                 "comedy clubs, stand-up, improv and touring headliners, with links to each venue's own tickets.")
         pg = set_title_desc(base, title, desc)
-        pg = put_block(pg, "head", head_html(title, desc, url) + f"<script>window.LL_CITY={json.dumps(code)}</script>", "</head>")
+        thin = n < MIN_CITY_SHOWS
+        if thin:
+            thin_cities.append(slug)
+        pg = put_block(pg, "head", (NOINDEX if thin else "") + head_html(title, desc, url) + f"<script>window.LL_CITY={json.dumps(code)}</script>", "</head>")
         pg = pg.replace('<option value="NYC" selected>', '<option value="NYC">', 1)
         pg = pg.replace(f'<option value="{code}">', f'<option value="{code}" selected>', 1)
         pg = re.sub(r'(<input id="loc"[^>]*?) value="[^"]*"', r'\1 value=""', pg, count=1)
@@ -246,7 +398,10 @@ def main():
         pg = pg.replace("<footer>", clubs_html(code, shows.get("_clubs_" + code, [])) + "\n<footer>", 1)
         pg = pg.replace('<main id="results"></main>',
                         f'<main id="results">{static_list(code, shows.get(code, []))}</main>', 1)
+        pg = put_block(pg, "stories", latest_stories_html(), "<footer>")
+        pg = put_block(pg, "guide", guide_link_html(code), "<footer>")
         pg = put_block(pg, "nav", nav_html(code), "<footer>")
+        pg = put_block(pg, "toplinks", toplinks_html(), '<div class="citypick">')
         os.makedirs(os.path.join(ROOT, slug), exist_ok=True)
         open(os.path.join(ROOT, slug, "index.html"), "w", encoding="utf-8").write(pg)
         print(f"{slug}: {n} shows in static list")
@@ -258,7 +413,28 @@ def main():
         open(os.path.join(ROOT, slug, "index.html"), "w", encoding="utf-8").write(static_page(title, desc, f"{SITE}/{slug}/", body))
         print(f"{slug}: static page")
 
-    urls = [SITE + "/"] + [f"{SITE}/{c[1]}/" for c in CITIES] + [f"{SITE}/{p[0]}/" for p in STATIC_PAGES]
+    if thin_cities:
+        print(f"noindex (under {MIN_CITY_SHOWS} shows): {', '.join(thin_cities)}")
+
+    # Guides and stories
+    extra_urls = []
+    def write(path, title, desc, body):
+        url = f"{SITE}/{path}/"
+        os.makedirs(os.path.join(ROOT, path), exist_ok=True)
+        open(os.path.join(ROOT, path, "index.html"), "w", encoding="utf-8").write(static_page(title, desc, url, body))
+        extra_urls.append(url)
+    write("guides", "Comedy Guides: Festivals & City Comedy Club Guides | LaughsLive",
+          "The 2027 U.S. comedy festival calendar and guides to the comedy clubs of New York, Los Angeles and Chicago.", guides_index_body())
+    for slug, title, desc, code in GUIDES:
+        write(f"guides/{slug}", title, desc, article_body("guides", slug, shows))
+    write("stories", "Stories: Comedy Roundups and Seasonal Picks | LaughsLive",
+          "Roundups, seasonal picks and news from the U.S. live comedy calendar.", stories_index_body())
+    for st in STORIES:
+        write(f"stories/{st[0]}", f"{st[1]} | LaughsLive", st[2], story_body(st, shows))
+    print(f"guides: {len(GUIDES)}, stories: {len(STORIES)}")
+
+    urls = ([SITE + "/"] + [f"{SITE}/{c[1]}/" for c in CITIES if c[1] not in thin_cities]
+            + [f"{SITE}/{p[0]}/" for p in STATIC_PAGES] + extra_urls)
     sm = ('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
           + "".join(f"  <url><loc>{u}</loc><lastmod>{today}</lastmod><changefreq>daily</changefreq></url>\n" for u in urls)
           + "</urlset>\n")

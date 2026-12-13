@@ -53,6 +53,17 @@ Background for a new Claude chat picking up this project, or starting a sister s
   - Headliners-only filter.
   - City pages at `/<slug>/`.
   - About and Privacy pages, built from `tools/pages/`.
+  - Guides at `/guides/<slug>/`, hand-written in `tools/pages/guides/` and listed in GUIDES in build_pages.py: the
+    2027 comedy festival calendar plus NYC, Los Angeles and Chicago club guides. A city guide is linked from its
+    city page. Refresh the festival guide ("Updated December 2026") as 2027 dates are announced.
+  - Stories at `/stories/<slug>/`, in `tools/pages/stories/`, listed newest first in STORIES with a published date
+    and a "feature until" date. Until that date a story shows in the "Latest stories" box on the home and city pages.
+    A weekly scheduled task drafts a story for the owner to approve before it goes live.
+  - Placeholders in guides and stories: `{{UPCOMING:NYC}}` becomes a city's next 10 shows, and `{{DAY:2026-12-31}}`
+    becomes every show that day grouped by city, deduplicated, up to 4 per city. Both refresh with every build.
+  - Every page's header links to Stories, Guides and 2027 festivals.
+  - Thin pages: a city page with fewer than 3 upcoming shows gets `noindex` and leaves the sitemap until it fills
+    up (MIN_CITY_SHOWS). Added December 2026 to help the AdSense review.
   - Install as an app: PWA with `manifest.webmanifest`, `sw.js` and `install.js`.
 
 ## Tools and automation
