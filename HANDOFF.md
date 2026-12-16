@@ -74,7 +74,12 @@ Background for a new Claude chat picking up this project, or starting a sister s
 - `tools/fetch_ticketmaster.py` and `tools/merge_ticketmaster.py`:
   - Ticketmaster Discovery API, comedy genre, about 70 days ahead.
   - Matches venues by name within 5 miles, with a state check.
+- `tools/fetch_seatengine.py` and `tools/merge_seatengine.py` (added Dec 15, 2026):
+  - Read the calendars of the 16 clubs that sell through SeatEngine (list in `data/seatengine_venues.json`) from the schema.org show data on their events pages. No API key, no Claude.
+  - Shows go between `// <se>` and `// </se>` in RAW; hand rows for those venue keys are removed. A club that can't be read keeps its last good shows.
+  - Claude's update runs skip these clubs (see the note at the top of `tools/update/east.md` and `west.md`).
 - **GitHub Actions:**
+  - `seatengine.yml`: daily at 08:47 UTC, plus a manual run (with a "test only" option that saves results to the `seatengine-test` branch instead of publishing).
   - `ticketmaster.yml`: daily at 09:17 UTC, plus a manual run. Fetches, merges, checks, builds, pushes, then pings IndexNow.
   - `indexnow.yml`: runs on each push.
   - Secret: `TM_API_KEY`.

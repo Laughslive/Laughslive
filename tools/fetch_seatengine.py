@@ -62,12 +62,37 @@ def page_items(doc):
     return out
 
 
-def performer(title):
-    t = title.split(":")[-1].strip() if ":" in title else title
+def looks_like_name(t):
     words = t.split()
-    if 2 <= len(words) <= 4 and not NOT_A_NAME.search(t) and all(w[:1].isupper() for w in words if w[:1].isalpha()):
+    return 2 <= len(words) <= 4 and not NOT_A_NAME.search(t) and all(w[:1].isupper() for w in words if w[:1].isalpha())
+
+
+def performer(title):
+    """The headliner's name when the show is named after one ("Kyle Kinane", "Ania Magliano: Peach Fuzz")."""
+    if ":" in title:
+        before, after = (p.strip() for p in title.split(":", 1))
+        return before if looks_like_name(before) else after if looks_like_name(after) else ""
+    return title if looks_like_name(title) else ""
+
+
+SMALL = {"and", "of", "the", "at", "in", "on", "with", "a", "an", "for", "to", "vs"}
+
+
+def fix_caps(t):
+    """Some clubs write every name in capitals ("DAMON DARLING"); the site uses normal case."""
+    letters = [c for c in t if c.isalpha()]
+    if not letters or sum(c.isupper() for c in letters) < 0.8 * len(letters):
         return t
-    return ""
+    out = []
+    for i, w in enumerate(t.split(" ")):
+        lw = w.lower()
+        if i and lw in SMALL:
+            out.append(lw)
+        elif len(w) <= 3 and w.isalpha() and w not in ("THE", "AND", "MAN", "BIG", "JAY", "LIL", "KID", "DAD", "MOM", "ONE", "TWO"):
+            out.append(w)  # NYE, DJ, SNL, XL ...
+        else:
+            out.append("-".join(p[:1].upper() + p[1:].lower() for p in w.split("-")))
+    return " ".join(out)
 
 
 def read_venue(key, conf, city):
@@ -106,7 +131,7 @@ def read_venue(key, conf, city):
                 vkey = conf["venue_labels"][lab]
             if lab in conf.get("rooms", {}):
                 suffix = conf["rooms"][lab]
-        title = re.sub(r"^\s*special event\s*[:\-–]\s*", "", name, flags=re.I)
+        title = fix_caps(re.sub(r"^\s*special event\s*[:\-–]\s*", "", name, flags=re.I))
         for pre, suf in conf.get("prefixes", {}).items():
             mm = re.match(r"\s*" + re.escape(pre) + r"\s*[:\-–]\s*", title, re.I)
             if mm:
