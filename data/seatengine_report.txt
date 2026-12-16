@@ -1,0 +1,17 @@
+dcimprov: 186 showtimes
+loft: 270 showtimes
+capcity: 240 showtimes
+heliumatl: 201 showtimes
+helium: 160 showtimes
+heliumind: 211 showtimes
+heliumstl: 111 showtimes
+seaEmerald: 134 showtimes
+hilarities: 159 showtimes
+standuplive: 69 showtimes
+micdrop: 141 showtimes
+sdMicDrop: 262 showtimes
+phxTempeImprov: 92 showtimes
+miaimprov: 107 showtimes
+acme: 78 showtimes
+SeatEngine: 1928 rows from 16 clubs; replaced 948 hand-written rows for those clubs
+check_script: OK
