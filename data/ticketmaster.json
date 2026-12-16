@@ -1,5 +1,5 @@
 {
-"fetched": "2026-12-15T06:37:20+00:00",
+"fetched": "2026-12-16T04:18:53+00:00",
 "source": "Ticketmaster Discovery API",
 "events": [
 {
@@ -26,6 +26,28 @@
 },
 {
 "city": "ATL",
+"id": "Z7r9jZ1A708k9",
+"name": "Geoffrey Asmus",
+"date": "2026-12-18",
+"time": "21:15",
+"status": "onsale",
+"venue": "Helium Comedy Club - GA",
+"venueCity": "Alpharetta",
+"state": "GA",
+"address": "3070 Windward Plaza",
+"lat": 34.084301,
+"lng": -84.224899,
+"url": "https://www.ticketmaster.com/event/Z7r9jZ1A708k9",
+"priceMin": null,
+"priceMax": null,
+"subGenre": "Comedy",
+"attractions": [
+"Geoffrey Asmus"
+],
+"ageRestricted": false
+},
+{
+"city": "ATL",
 "id": "vvG1zZ_o5L5T7s",
 "name": "ZARNA GARG: MILLION DOLLAR EXCUSES",
 "date": "2026-12-18",
@@ -43,6 +65,28 @@
 "subGenre": "Comedy",
 "attractions": [
 "Zarna Garg"
+],
+"ageRestricted": false
+},
+{
+"city": "ATL",
+"id": "Z7r9jZ1A708kb",
+"name": "Geoffrey Asmus",
+"date": "2026-12-19",
+"time": "21:30",
+"status": "onsale",
+"venue": "Helium Comedy Club - GA",
+"venueCity": "Alpharetta",
+"state": "GA",
+"address": "3070 Windward Plaza",
+"lat": 34.084301,
+"lng": -84.224899,
+"url": "https://www.ticketmaster.com/event/Z7r9jZ1A708kb",
+"priceMin": null,
+"priceMax": null,
+"subGenre": "Comedy",
+"attractions": [
+"Geoffrey Asmus"
 ],
 "ageRestricted": false
 },
@@ -2185,6 +2229,28 @@
 },
 {
 "city": "BOS",
+"id": "rZ7HnEZ1A47b7N",
+"name": "Kevin Farley",
+"date": "2027-01-29",
+"time": "20:00",
+"status": "onsale",
+"venue": "Bally's Twin River Casino",
+"venueCity": "Lincoln",
+"state": "RI",
+"address": "100 Twin River Rd",
+"lat": 41.888243,
+"lng": -71.448906,
+"url": "https://www.ticketweb.com/event/kevin-farley-ballys-twin-river-casino-tickets/15118123",
+"priceMin": 33.78,
+"priceMax": 44.04,
+"subGenre": "Comedy",
+"attractions": [
+"Kevin Farley"
+],
+"ageRestricted": false
+},
+{
+"city": "BOS",
 "id": "vv1AvZkpeGkdZ3hZ3",
 "name": "Late Nite Catechism: Til Death Do Us Part",
 "date": "2027-01-30",
@@ -3234,7 +3300,7 @@
 "lng": -88.035151,
 "url": "https://www.ticketweb.com/event/chris-distefano-chicago-improv-tickets/14366204",
 "priceMin": 39.57,
-"priceMax": 59.1,
+"priceMax": 39.57,
 "subGenre": "Comedy",
 "attractions": [
 "Chris Distefano"
@@ -3322,7 +3388,7 @@
 "lng": -88.035151,
 "url": "https://www.ticketweb.com/event/chris-distefano-chicago-improv-tickets/14366234",
 "priceMin": 39.57,
-"priceMax": 59.1,
+"priceMax": 39.57,
 "subGenre": "Comedy",
 "attractions": [
 "Chris Distefano"
@@ -4013,6 +4079,28 @@
 },
 {
 "city": "CHI",
+"id": "Z7r9jZ1AAAffv",
+"name": "Geoffrey Asmus",
+"date": "2027-02-03",
+"time": "19:00",
+"status": "onsale",
+"venue": "The Den Theatre",
+"venueCity": "Chicago",
+"state": "IL",
+"address": "1331 N Milwaukee Ave",
+"lat": 41.902199,
+"lng": -87.6726,
+"url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAffv",
+"priceMin": null,
+"priceMax": null,
+"subGenre": "Comedy",
+"attractions": [
+"Geoffrey Asmus"
+],
+"ageRestricted": false
+},
+{
+"city": "CHI",
 "id": "rZ7HnEZ1AfGdP0",
 "name": "Love & Laughter – Jeff Allen",
 "date": "2027-02-03",
@@ -4295,7 +4383,6 @@
 "attractions": [
 "Nephew Tommy",
 "Luenell",
-"Mark Curry",
 "Damon Williams",
 "Leon Rogers"
 ],
@@ -4749,6 +4836,28 @@
 "subGenre": "Comedy",
 "attractions": [
 "Bill Engvall"
+],
+"ageRestricted": false
+},
+{
+"city": "CLE",
+"id": "Z7r9jZ1A7PI8O",
+"name": "Jeff Arcuri",
+"date": "2027-02-23",
+"time": "19:30",
+"status": "onsale",
+"venue": "Connor Palace - Cleveland",
+"venueCity": "Cleveland",
+"state": "OH",
+"address": "1615 Euclid Ave.",
+"lat": 41.492401,
+"lng": -81.671204,
+"url": "https://www.ticketmaster.com/event/Z7r9jZ1A7PI8O",
+"priceMin": null,
+"priceMax": null,
+"subGenre": "Comedy",
+"attractions": [
+"Jeff Arcuri"
 ],
 "ageRestricted": false
 },
@@ -12925,7 +13034,7 @@
 {
 "city": "LA",
 "id": "rZ7HnEZ1A47KvN",
-"name": "Tonight at the Improv ft. Nikki Glaser, Kevin Nealon, Amir K, Dustin Nickerson, Denny Love, Matt Marx and more TBA",
+"name": "Tonight at the Improv ft. Nikki Glaser, Kevin Nealon, Amir K, Dustin Nickerson, Denny Love, Saul Trujillo, Matt Marx and more TBA",
 "date": "2026-12-17",
 "time": "21:45",
 "status": "onsale",
@@ -12972,7 +13081,7 @@
 {
 "city": "LA",
 "id": "rZ7HnEZ1A4vfjN",
-"name": "Tonight at the Improv ft. Nikki Glaser, Donnell Rawlings, Esther Povitsky, Brian Monarch, Greg Wilson and Very Special Guests",
+"name": "Tonight at the Improv ft. Nikki Glaser, Iliza Shlesinger, Donnell Rawlings, Esther Povitsky, Brian Monarch, Greg Wilson and Very Special Guests",
 "date": "2026-12-18",
 "time": "19:30",
 "status": "onsale",
@@ -12988,6 +13097,7 @@
 "subGenre": "Comedy",
 "attractions": [
 "Nikki Glaser",
+"Iliza Shlesinger",
 "Donnell Rawlings",
 "Esther Povitsky",
 "Greg Wilson"
@@ -13221,7 +13331,7 @@
 {
 "city": "LA",
 "id": "rZ7HnEZ1Afof_7",
-"name": "Tonight at the Improv ft. Rick Glassman, Amir K, Orny Adams, and More TBA",
+"name": "Tonight at the Improv ft. Rick Glassman, Amir K, Orny Adams, Nika King, Doug Benson, Suli McCullough, Julia Hladkowicz and More TBA",
 "date": "2026-12-19",
 "time": "19:00",
 "status": "onsale",
@@ -13237,7 +13347,8 @@
 "subGenre": "Comedy",
 "attractions": [
 "Amir K",
-"Orny Adams"
+"Orny Adams",
+"Doug Benson"
 ],
 "ageRestricted": false
 },
@@ -13326,6 +13437,30 @@
 "subGenre": "Comedy",
 "attractions": [
 "Eddie Ifft"
+],
+"ageRestricted": false
+},
+{
+"city": "LA",
+"id": "rZ7HnEZ1Afof_f",
+"name": "Tonight at the Improv ft. Harland Williams, Jessie \"Jetski\" Johnson, Jay Larson, Lara Beitz, Mark Ellis, Justine Marino and more TBA",
+"date": "2026-12-19",
+"time": "21:30",
+"status": "onsale",
+"venue": "Hollywood Improv (The Main Room) ",
+"venueCity": "Hollywood",
+"state": "CA",
+"address": "8162 Melrose Avenue",
+"lat": 34.083418,
+"lng": -118.366556,
+"url": "https://www.ticketweb.com/event/tonight-at-the-improv-ft-hollywood-improv-the-main-room-tickets/14454654",
+"priceMin": 29.34,
+"priceMax": 29.34,
+"subGenre": "Comedy",
+"attractions": [
+"Harland Williams",
+"Jay Larson",
+"Lara Beitz"
 ],
 "ageRestricted": false
 },
@@ -13508,7 +13643,7 @@
 {
 "city": "LA",
 "id": "rZ7HnEZ1A4eZqd",
-"name": "Tonight at the Improv ft. Nikki Glaser, Kevin Nealon, Ian Fidance, Loni Love and more TBA",
+"name": "Tonight at the Improv ft. Nikki Glaser, Kevin Nealon, Ian Fidance, Loni Love, Kelly Ryan and more TBA",
 "date": "2026-12-20",
 "time": "19:00",
 "status": "onsale",
@@ -13689,7 +13824,7 @@
 {
 "city": "LA",
 "id": "rZ7HnEZ1AfC8of",
-"name": "Tonight at the Improv ft. Nikki Glaser, Brian Monarch and Very Special Guests",
+"name": "Tonight at the Improv ft. Jay Leno, Craig Robinson, Ron Funches, Brian Monarch and Very Special Guests",
 "date": "2026-12-22",
 "time": "19:30",
 "status": "onsale",
@@ -13700,11 +13835,13 @@
 "lat": 34.083418,
 "lng": -118.366556,
 "url": "https://www.ticketweb.com/event/tonight-at-the-improv-ft-hollywood-improv-the-main-room-tickets/14390454",
-"priceMin": 44.79,
-"priceMax": 44.79,
+"priceMin": 34.49,
+"priceMax": 34.49,
 "subGenre": "Comedy",
 "attractions": [
-"Nikki Glaser"
+"Jay Leno",
+"Craig Robinson",
+"Ron Funches"
 ],
 "ageRestricted": false
 },
@@ -14482,6 +14619,28 @@
 "subGenre": "Comedy",
 "attractions": [
 "John Mulaney"
+],
+"ageRestricted": false
+},
+{
+"city": "LA",
+"id": "rZ7HnEZ1A4eZqN",
+"name": "The Comedy Spotlight ft. Chris Millhouse and more TBA",
+"date": "2026-12-30",
+"time": "19:30",
+"status": "onsale",
+"venue": "Hollywood Improv (The Main Room) ",
+"venueCity": "Hollywood",
+"state": "CA",
+"address": "8162 Melrose Avenue",
+"lat": 34.083418,
+"lng": -118.366556,
+"url": "https://www.ticketweb.com/event/the-comedy-spotlight-ft-chris-hollywood-improv-the-main-room-tickets/15080763",
+"priceMin": 34.49,
+"priceMax": 34.49,
+"subGenre": "Comedy",
+"attractions": [
+"Chris Millhouse"
 ],
 "ageRestricted": false
 },
@@ -16330,6 +16489,28 @@
 "subGenre": "Comedy",
 "attractions": [
 "Deon Cole"
+],
+"ageRestricted": false
+},
+{
+"city": "LA",
+"id": "rZ7HnEZ1A479-S",
+"name": "Matt Fulchiron",
+"date": "2027-01-13",
+"time": "20:00",
+"status": "onsale",
+"venue": "Brea Improv",
+"venueCity": "Brea",
+"state": "CA",
+"address": "180 S Brea Blvd",
+"lat": 33.919902,
+"lng": -117.897147,
+"url": "https://www.ticketweb.com/event/matt-fulchiron-brea-improv-tickets/15117873",
+"priceMin": 31.14,
+"priceMax": 83.16,
+"subGenre": "Comedy",
+"attractions": [
+"Matt Fulchiron"
 ],
 "ageRestricted": false
 },
@@ -19814,7 +19995,7 @@
 "name": "Eddie Griffin (Las Vegas)",
 "date": "2026-12-15",
 "time": "20:30",
-"status": "onsale",
+"status": "offsale",
 "venue": "Saxe Theater at Planet Hollywood Inside the Miracle Mile Mall",
 "venueCity": "Las Vegas",
 "state": "NV",
@@ -36131,6 +36312,96 @@
 "ageRestricted": false
 },
 {
+"city": "LAS",
+"id": "1Ad0Z_4GkBmvhkq",
+"name": "Comedy Cellar (Las Vegas)",
+"date": "2027-02-23",
+"time": "19:00",
+"status": "onsale",
+"venue": "Comedy Cellar at Rio Las Vegas",
+"venueCity": "Las Vegas",
+"state": "NV",
+"address": "3700 W Flamingo Rd",
+"lat": 36.117575,
+"lng": -115.187717,
+"url": "https://www.ticketmaster.com/comedy-cellar-las-vegas-las-vegas-nevada-02-23-2027/event/3900655EAE05B19D",
+"priceMin": null,
+"priceMax": null,
+"subGenre": "Comedy",
+"attractions": [
+"Comedy Cellar (Las Vegas)"
+],
+"ageRestricted": false
+},
+{
+"city": "LAS",
+"id": "G5ezZ_KUBHVl3",
+"name": "Tape Face",
+"date": "2027-02-23",
+"time": "19:30",
+"status": "onsale",
+"venue": "Underground Theater at MGM Grand",
+"venueCity": "Las Vegas",
+"state": "NV",
+"address": "3799 Las Vegas Blvd South",
+"lat": 36.10226,
+"lng": -115.167991,
+"url": "https://www.ticketmaster.com/tape-face-las-vegas-nevada-02-23-2027/event/2E00653DBAF34AD2",
+"priceMin": null,
+"priceMax": null,
+"subGenre": "Comedy",
+"attractions": [
+"Tape Face"
+],
+"ageRestricted": false
+},
+{
+"city": "LAS",
+"id": "G5ezZ_fQQ7fO2",
+"name": "BGCC: Mike E. Winfield with Michael Malone",
+"date": "2027-02-23",
+"time": "20:00",
+"status": "onsale",
+"venue": "Brad Garrett's Comedy Club",
+"venueCity": "Las Vegas",
+"state": "NV",
+"address": "3799 Las Vegas Blvd South Las Vegas",
+"lat": 36.102906,
+"lng": -115.168696,
+"url": "https://www.ticketmaster.com/bgcc-mike-e-winfield-with-michael-las-vegas-nevada-02-23-2027/event/2E0065469A11480F",
+"priceMin": null,
+"priceMax": null,
+"subGenre": "Comedy",
+"attractions": [
+"Brad Garrett's Comedy Club",
+"Mike E. Winfield",
+"Michael Malone"
+],
+"ageRestricted": false
+},
+{
+"city": "LAS",
+"id": "G5ezZ_8BItxW4",
+"name": "Carrot Top",
+"date": "2027-02-23",
+"time": "20:00",
+"status": "onsale",
+"venue": "Atrium Showroom at Luxor Hotel and Casino",
+"venueCity": "Las Vegas",
+"state": "NV",
+"address": "3900 Las Vegas Blvd South",
+"lat": 36.095325,
+"lng": -115.175975,
+"url": "https://www.ticketmaster.com/carrot-top-las-vegas-nevada-02-23-2027/event/2E00650EA8A62F55",
+"priceMin": null,
+"priceMax": null,
+"subGenre": "Comedy",
+"attractions": [
+"Carrot Top"
+],
+"ageRestricted": false
+},
+{
 "city": "MIA",
 "id": "vvG1VZ_8wU3MaH",
 "name": "CHELSEA HANDLER: THE HIGH AND MIGHTY TOUR",
@@ -36948,6 +37219,29 @@
 "subGenre": "Comedy",
 "attractions": [
 "Jim Gaffigan"
+],
+"ageRestricted": false
+},
+{
+"city": "MKE",
+"id": "Z7r9jZ1AAvw4f",
+"name": "Rene Vaca & That Mexican OT - Ages 18+",
+"date": "2026-12-18",
+"time": "19:00",
+"status": "onsale",
+"venue": "Riverside Theater - WI",
+"venueCity": "Milwaukee",
+"state": "WI",
+"address": "116 W. Wisconsin Ave.",
+"lat": 43.036999,
+"lng": -87.916901,
+"url": "https://www.ticketmaster.com/event/Z7r9jZ1AAvw4f",
+"priceMin": null,
+"priceMax": null,
+"subGenre": "Comedy",
+"attractions": [
+"Rene Vaca",
+"That Mexican OT"
 ],
 "ageRestricted": false
 },
@@ -38604,7 +38898,7 @@
 {
 "city": "NYC",
 "id": "rZ7HnEZ1A4eead",
-"name": "Who's Next? Comedy Showcase ft. Morgan Jay, Jay Jurden, Max Manticof, Shivani Dave, and more!",
+"name": "Who's Next? Comedy Showcase ft. Morgan Jay, Chloe Radcliffe, Jay Jurden, Max Manticof, Shivani Dave, and more!",
 "date": "2026-12-18",
 "time": "18:45",
 "status": "onsale",
@@ -38736,6 +39030,28 @@
 },
 {
 "city": "NYC",
+"id": "rZ7HnEZ1A4eeaK",
+"name": "Live! from Brooklyn Comedy Showcase ft. Ali Sultan, Grace O’Malley, Jordan Rock, Isa Medina, Dan Davies, and more!",
+"date": "2026-12-19",
+"time": "18:45",
+"status": "onsale",
+"venue": "Brooklyn Improv (The Lab)",
+"venueCity": "Brooklyn",
+"state": "NY",
+"address": "64 N 9th Street",
+"lat": 40.7207511,
+"lng": -73.959998,
+"url": "https://www.ticketweb.com/event/live-from-brooklyn-comedy-showcase-brooklyn-improv-the-lab-tickets/15082253",
+"priceMin": 13.75,
+"priceMax": 13.75,
+"subGenre": "Comedy",
+"attractions": [
+"Jordan Rock"
+],
+"ageRestricted": false
+},
+{
+"city": "NYC",
 "id": "k7vGF_32TfGvz",
 "name": "Matt Rogers: THIS TIME IT'S *REALLY* CHRISTMAS Tour",
 "date": "2026-12-19",
@@ -38797,6 +39113,28 @@
 "subGenre": "Comedy",
 "attractions": [
 "Janine Harouni"
+],
+"ageRestricted": false
+},
+{
+"city": "NYC",
+"id": "rZ7HnEZ1A477AS",
+"name": "Usual Suspects ft. Maddy Smith, Yvette Segan, Simeon Goodson, Shaunak Godkhindi, and Damien Lemon",
+"date": "2026-12-20",
+"time": "19:00",
+"status": "onsale",
+"venue": "Brooklyn Improv (The Main Room)",
+"venueCity": "Brooklyn",
+"state": "NY",
+"address": "64 N 9th St",
+"lat": 40.7207511,
+"lng": -73.959998,
+"url": "https://www.ticketweb.com/event/usual-suspects-ft-maddy-smith-brooklyn-improv-the-main-room-tickets/15104173",
+"priceMin": 14.78,
+"priceMax": 14.78,
+"subGenre": "Comedy",
+"attractions": [
+"Damien Lemon"
 ],
 "ageRestricted": false
 },
@@ -39048,7 +39386,8 @@
 "Brandon Scott Jones",
 "Neil Casey",
 "Zach Cherry",
-"Paul Welsh"
+"Paul Welsh",
+"Ego Nwodim"
 ],
 "ageRestricted": false
 },
@@ -39842,7 +40181,12 @@
 "subGenre": "Comedy",
 "attractions": [
 "Wait Wait...Don't Tell Me Presents: Comedy Grab Bag",
-"Alzo Slade"
+"Alzo Slade",
+"Brian Babylon",
+"Adam Burke",
+"Rachel Coster",
+"Mohanad Elshieky",
+"Erica Spera"
 ],
 "ageRestricted": false
 },
@@ -44808,6 +45152,50 @@
 "HYPROV: Improv Under Hypnosis."
 ],
 "ageRestricted": false
+},
+{
+"city": "PHX",
+"id": "1Av0Z_bGktZvYyO",
+"name": "Bert Kreischer Permission to Party",
+"date": "2027-02-06",
+"time": "19:00",
+"status": "offsale",
+"venue": "The Showroom at Wild Horse Pass",
+"venueCity": "Chandler",
+"state": "AZ",
+"address": "5040 Wild Horse Pass Blvd",
+"lat": 33.281669,
+"lng": -111.973712,
+"url": "https://www.ticketmaster.com/bert-kreischer-permission-to-party-chandler-arizona-02-06-2027/event/1900658A40070E60",
+"priceMin": null,
+"priceMax": null,
+"subGenre": "Comedy",
+"attractions": [
+"Bert Kreischer"
+],
+"ageRestricted": true
+},
+{
+"city": "PHX",
+"id": "1Av0Z_bGktZeYyx",
+"name": "Bert Kreischer Permission to Party",
+"date": "2027-02-06",
+"time": "22:00",
+"status": "offsale",
+"venue": "The Showroom at Wild Horse Pass",
+"venueCity": "Chandler",
+"state": "AZ",
+"address": "5040 Wild Horse Pass Blvd",
+"lat": 33.281669,
+"lng": -111.973712,
+"url": "https://www.ticketmaster.com/bert-kreischer-permission-to-party-chandler-arizona-02-06-2027/event/1900658A400B0E62",
+"priceMin": null,
+"priceMax": null,
+"subGenre": "Comedy",
+"attractions": [
+"Bert Kreischer"
+],
+"ageRestricted": true
 },
 {
 "city": "PHX",
@@ -53070,12 +53458,56 @@
 "ageRestricted": false
 },
 {
+"city": "SFO",
+"id": "rZ7HnEZ1Af0yPN",
+"name": "Brad Williams",
+"date": "2027-02-23",
+"time": "19:00",
+"status": "onsale",
+"venue": "San Jose Improv",
+"venueCity": "San Jose",
+"state": "CA",
+"address": "62 S Second St",
+"lat": 37.335634,
+"lng": -121.887954,
+"url": "https://www.ticketweb.com/event/brad-williams-san-jose-improv-tickets/14939963",
+"priceMin": 0.0,
+"priceMax": 0.0,
+"subGenre": "Comedy",
+"attractions": [
+"Brad Williams"
+],
+"ageRestricted": false
+},
+{
+"city": "SFO",
+"id": "G5vYZ_4kx1agd",
+"name": "Natasha Muse",
+"date": "2027-02-23",
+"time": "19:30",
+"status": "onsale",
+"venue": "Punch Line Comedy Club - San Francisco",
+"venueCity": "San Francisco",
+"state": "CA",
+"address": "444 Battery Street",
+"lat": 37.79550849,
+"lng": -122.40013361,
+"url": "https://www.ticketmaster.com/natasha-muse-san-francisco-california-02-23-2027/event/1C006551A2289D43",
+"priceMin": null,
+"priceMax": null,
+"subGenre": "Comedy",
+"attractions": [
+"Natasha Muse"
+],
+"ageRestricted": false
+},
+{
 "city": "STL",
 "id": "1Ae7Z_3GkVbn6PP",
 "name": "Rene Vaca & That Mexican OT",
 "date": "2026-12-16",
 "time": "19:00",
-"status": "onsale",
+"status": "cancelled",
 "venue": "The Factory",
 "venueCity": "Saint Louis",
 "state": "MO",
