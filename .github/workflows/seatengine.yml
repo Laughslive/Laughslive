@@ -1,0 +1,68 @@
+name: SeatEngine club calendars
+# Every morning: read the calendars of the comedy clubs that sell through SeatEngine
+# (list in data/seatengine_venues.json), merge their shows into the site, rebuild the
+# city pages and publish. Runs without Claude. A club that can't be read keeps its last shows.
+on:
+  schedule:
+    - cron: "47 8 * * *"   # daily, ~3:45-4:45am Eastern (before the Ticketmaster feed)
+  workflow_dispatch:
+    inputs:
+      test_only:
+        description: "Test only: read the clubs and save the results to the seatengine-test branch, don't publish"
+        type: boolean
+        default: false
+permissions:
+  contents: write
+concurrency:
+  group: listings-publish
+  cancel-in-progress: false
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Read the club calendars
+        run: |
+          python3 tools/fetch_seatengine.py | tee "$RUNNER_TEMP/report.txt"
+          cp data/seatengine.json "$RUNNER_TEMP/se.json"
+      - name: Test only - save results to the seatengine-test branch
+        if: inputs.test_only
+        run: |
+          git config user.name "LaughsLive"
+          git config user.email "laughslive@users.noreply.github.com"
+          python3 tools/merge_seatengine.py index.html data/seatengine.json | tee -a "$RUNNER_TEMP/report.txt"
+          python3 tools/check_script.py && echo "check_script: OK" >> "$RUNNER_TEMP/report.txt"
+          git checkout -B seatengine-test
+          cp "$RUNNER_TEMP/report.txt" data/seatengine_report.txt
+          git add data/seatengine.json data/seatengine_report.txt index.html
+          git commit -q -m "SeatEngine test run $(date -u +%F)"
+          git push -f -q origin seatengine-test
+      - name: Merge into the site, rebuild city pages, publish
+        if: ${{ !inputs.test_only }}
+        id: publish
+        run: |
+          git config user.name "LaughsLive"
+          git config user.email "laughslive@users.noreply.github.com"
+          # Other commits (Claude updates, the Ticketmaster feed) may land while this runs: start from the latest main each try.
+          for i in 1 2 3; do
+            git fetch -q origin main && git reset -q --hard origin/main
+            cp "$RUNNER_TEMP/se.json" data/seatengine.json
+            python3 tools/merge_seatengine.py index.html data/seatengine.json
+            python3 tools/merge_ticketmaster.py index.html data/ticketmaster.json
+            python3 tools/check_script.py
+            python3 tools/build_pages.py
+            git add -A
+            if git diff --cached --quiet; then echo "No changes"; echo "pushed=no" >> "$GITHUB_OUTPUT"; exit 0; fi
+            git commit -q -m "SeatEngine clubs $(date -u +%F)"
+            if git push -q origin HEAD:main; then echo "pushed=yes" >> "$GITHUB_OUTPUT"; exit 0; fi
+            sleep 5
+          done
+          exit 1
+      - name: Notify search engines (IndexNow)
+        if: steps.publish.outputs.pushed == 'yes'
+        run: |
+          sleep 90
+          python3 tools/indexnow.py

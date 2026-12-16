@@ -1,0 +1,20 @@
+{
+  "_help": "Comedy clubs whose calendars run on SeatEngine. tools/fetch_seatengine.py reads each page's built-in show list every day (no Claude needed) and tools/merge_seatengine.py puts the shows in index.html between // <se> and // </se>. Claude's update runs skip these venues. 'rooms' turns a room label on the club's page into the title suffix the site uses; 'prefixes' does the same for a room named at the start of the show name; 'venue_labels' sends shows with that label to another venue key.",
+  "venues": {
+    "dcimprov":       {"url": "https://dcimprov-com.seatengine.com/events", "rooms": {"Lounge Showroom": " · Lounge"}},
+    "loft":           {"url": "https://www.dccomedyloft.com/events", "rooms": {"The Cellar": " · The Cellar"}},
+    "capcity":        {"url": "https://www.capcitycomedy.com/events", "prefixes": {"The Red Room at Cap City": " · The Red Room"}},
+    "heliumatl":      {"url": "https://atlanta-heliumcomedy-com.seatengine.com/events", "prefixes": {"In The Other Room": " · The Other Room"}},
+    "helium":         {"url": "https://philadelphia-heliumcomedy-com.seatengine.com/events"},
+    "heliumind":      {"url": "https://indianapolis.heliumcomedy.com/events", "prefixes": {"Upstairs at Helium": " · Upstairs"}},
+    "heliumstl":      {"url": "https://st-louis.heliumcomedy.com/events", "prefixes": {"The Garage at Helium": " · The Garage", "In The Garage": " · The Garage", "The Garage": " · The Garage"}},
+    "seaEmerald":     {"url": "https://www.emeraldcitycomedy.com/events"},
+    "hilarities":     {"url": "https://hilarities.com/events", "venue_labels": {"FROLIC CABARET": "frolic"}},
+    "standuplive":    {"url": "https://phoenix.standuplive.com/events"},
+    "micdrop":        {"url": "https://www.micdropcomedydetroit.com/events"},
+    "sdMicDrop":      {"url": "https://www.micdropcomedysandiego.com/events", "rooms": {"GOLD ROOM": " · Gold Room"}},
+    "phxTempeImprov": {"url": "https://www.tempeimprov.com/events"},
+    "miaimprov":      {"url": "https://www.miamiimprov.com/events"},
+    "acme":           {"url": "https://acmecomedy.seatengine.com/events"}
+  }
+}
