@@ -85,7 +85,7 @@ Background for a new Claude chat picking up this project, or starting a sister s
   - Secret: `TM_API_KEY`.
 - **Weekly Claude scheduled tasks** (Wednesdays; twice a week, Sun & Wed, until Dec 18, 2026, cut to weekly to save Claude usage):
   - **East A (Northeast + Mid-Atlantic):** 7:33 AM ET. **East B (South):** 12:23 PM ET.
-  - **West (Midwest and West):** 2:41 PM ET. **Comedian tours:** 5:47 PM ET.
+  - **West (Midwest and West):** 2:41 PM ET. **Comedian tours:** 5:47 PM ET on the 8th and 22nd of each month (about every two weeks, since Dec 18, 2026).
   - They follow `tools/update/east.md` and `tools/update/west.md`.
   - The web reader can only open URLs that appear in a search result or in the task's own prompt.
     So the task prompts list every approved venue and comedian URL. When adding venues or
