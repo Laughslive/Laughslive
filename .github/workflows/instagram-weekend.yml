@@ -1,0 +1,48 @@
+name: Instagram weekend posts
+# Late Wednesday night: pick this weekend's big shows, draw the carousel slides and the Reel, and
+# publish them to /ig/weekend/ on the site. The Cloudflare timer (allf1news-hourly-timer) then posts
+# them through Meta on Thursday: carousel in the morning, Reel in the evening. No Claude needed.
+on:
+  schedule:
+    - cron: "7 3 * * 4"   # Wednesday ~10pm Eastern (GitHub can run it a few hours late; posting is Thursday)
+  workflow_dispatch: {}
+permissions:
+  contents: write
+concurrency:
+  group: listings-publish
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Install tools
+        run: |
+          pip install -q pillow
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq fonts-inter fonts-dejavu-core
+          command -v ffmpeg || sudo apt-get install -y -qq ffmpeg
+      - name: Build the carousel and the Reel
+        id: build
+        run: |
+          python3 tools/social/ig_weekend.py | tee "$RUNNER_TEMP/out.txt"
+          if grep -q '^SKIP' "$RUNNER_TEMP/out.txt"; then echo "skip=yes" >> "$GITHUB_OUTPUT"; fi
+      - name: Publish to the site
+        if: steps.build.outputs.skip != 'yes'
+        run: |
+          git config user.name "Instagram bot"
+          git config user.email "actions@users.noreply.github.com"
+          cp -r ig "$RUNNER_TEMP/ig"
+          for i in 1 2 3; do
+            git fetch -q origin main && git reset -q --hard origin/main
+            rm -rf ig/weekend && mkdir -p ig && cp -r "$RUNNER_TEMP/ig/weekend" ig/weekend
+            git add -A ig/weekend
+            git diff --cached --quiet && exit 0
+            git commit -q -m "Instagram weekend posts $(date -u +%F)"
+            git push -q origin HEAD:main && exit 0
+            sleep 5
+          done
+          exit 1

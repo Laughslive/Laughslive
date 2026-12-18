@@ -1,0 +1,28 @@
+{
+ "_note": "Instagram accounts the Thursday carousel may tag (Meta's API can't search Instagram, so only accounts listed here get tagged). Key = the name as it appears in the listings, value = the Instagram handle without @. Only add an account after checking on Instagram that it's the right one (verified, or clearly the act's or venue's own).",
+ "people": {
+  "Stephen Lynch": "thestephenlynch",
+  "Leanne Morgan": "leannemorgancomedy",
+  "Jerry Seinfeld": "jerryseinfeld",
+  "Joe List": "joelistcomedy",
+  "Kathy Griffin": "kathygriffin",
+  "Jim Gaffigan": "jimgaffigan",
+  "Sebastian Maniscalco": "sebastiancomedy",
+  "Nate Bargatze": "natebargatze",
+  "Nikki Glaser": "nikkiglaser",
+  "David Cross": "davidcrossofficial",
+  "Ali Wong": "aliwong",
+  "Mike Feeney": "iammikefeeney"
+ },
+ "venues": {
+  "The Observatory North Park": "observatorynorthpark",
+  "Observatory North Park": "observatorynorthpark",
+  "Bridgestone Arena": "bridgestonearenaofficial",
+  "Beacon Theatre": "beacontheatre",
+  "Stress Factory Bridgeport": "stressfactorybpt",
+  "Riviera Theatre": "therivierachicago",
+  "Kimmel Center": "ensembleartsphilly",
+  "Miller Theater": "ensembleartsphilly",
+  "Foxwoods": "foxwoods"
+ }
+}
