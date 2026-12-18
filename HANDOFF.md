@@ -83,9 +83,9 @@ Background for a new Claude chat picking up this project, or starting a sister s
   - `ticketmaster.yml`: daily at 09:17 UTC, plus a manual run. Fetches, merges, checks, builds, pushes, then pings IndexNow.
   - `indexnow.yml`: runs on each push.
   - Secret: `TM_API_KEY`.
-- **Twice-weekly Claude scheduled tasks** (Sundays and Wednesdays):
-  - **East:** 7:33 AM ET. Northeast, Mid-Atlantic and South, plus the comedian tour check.
-  - **West:** 2:41 PM ET. Midwest and West.
+- **Weekly Claude scheduled tasks** (Wednesdays; twice a week, Sun & Wed, until Dec 18, 2026, cut to weekly to save Claude usage):
+  - **East A (Northeast + Mid-Atlantic):** 7:33 AM ET. **East B (South):** 12:23 PM ET.
+  - **West (Midwest and West):** 2:41 PM ET. **Comedian tours:** 5:47 PM ET.
   - They follow `tools/update/east.md` and `tools/update/west.md`.
   - The web reader can only open URLs that appear in a search result or in the task's own prompt.
     So the task prompts list every approved venue and comedian URL. When adding venues or
@@ -109,7 +109,7 @@ Background for a new Claude chat picking up this project, or starting a sister s
   Footer address for emails: 3103 Hulmeville Road, Suite 200, Bensalem, PA 19020; phone 215-543-6489.
 - **Social:** pending. Use the business phone 215-543-6489 and info@laughslive.com for sign-ups.
 - **Hosting is free** (GitHub Pages). The site keeps running without a Claude subscription, but the
-  twice-weekly Claude updates would stop. The Ticketmaster Action keeps running.
+  weekly Claude updates would stop. The Ticketmaster Action keeps running.
 
 ## Starting a sister site (e.g. reggae)
 1. **Copy the code.** Create a new repo, copy this one, and rename LaughsLive throughout: name, logo,
