@@ -1,73 +1,7 @@
 {
-"fetched": "2026-12-18T15:45:26+00:00",
+"fetched": "2026-12-19T14:58:42+00:00",
 "source": "Ticketmaster Discovery API",
 "events": [
-{
-"city": "ATL",
-"id": "vvG1zZ_FDxvrbX",
-"name": "ZARNA GARG: MILLION DOLLAR EXCUSES",
-"date": "2026-12-18",
-"time": "18:30",
-"status": "onsale",
-"venue": "Buckhead Theatre by SCANA Energy",
-"venueCity": "Atlanta",
-"state": "GA",
-"address": "3110 Roswell Rd",
-"lat": 33.8402272,
-"lng": -84.3795437,
-"url": "https://www.ticketmaster.com/zarna-garg-million-dollar-excuses-atlanta-georgia-12-18-2026/event/0E00648EE205E63E",
-"priceMin": null,
-"priceMax": null,
-"subGenre": "Comedy",
-"attractions": [
-"Zarna Garg"
-],
-"ageRestricted": false
-},
-{
-"city": "ATL",
-"id": "Z7r9jZ1A708k9",
-"name": "Geoffrey Asmus",
-"date": "2026-12-18",
-"time": "21:15",
-"status": "onsale",
-"venue": "Helium Comedy Club - GA",
-"venueCity": "Alpharetta",
-"state": "GA",
-"address": "3070 Windward Plaza",
-"lat": 34.084301,
-"lng": -84.224899,
-"url": "https://www.ticketmaster.com/event/Z7r9jZ1A708k9",
-"priceMin": null,
-"priceMax": null,
-"subGenre": "Comedy",
-"attractions": [
-"Geoffrey Asmus"
-],
-"ageRestricted": false
-},
-{
-"city": "ATL",
-"id": "vvG1zZ_o5L5T7s",
-"name": "ZARNA GARG: MILLION DOLLAR EXCUSES",
-"date": "2026-12-18",
-"time": "21:30",
-"status": "onsale",
-"venue": "Buckhead Theatre by SCANA Energy",
-"venueCity": "Atlanta",
-"state": "GA",
-"address": "3110 Roswell Rd",
-"lat": 33.8402272,
-"lng": -84.3795437,
-"url": "https://www.ticketmaster.com/zarna-garg-million-dollar-excuses-atlanta-georgia-12-18-2026/event/0E006512DF2FF131",
-"priceMin": null,
-"priceMax": null,
-"subGenre": "Comedy",
-"attractions": [
-"Zarna Garg"
-],
-"ageRestricted": false
-},
 {
 "city": "ATL",
 "id": "Z7r9jZ1A708kb",
@@ -529,6 +463,28 @@
 "subGenre": "Comedy",
 "attractions": [
 "Laura Clery"
+],
+"ageRestricted": false
+},
+{
+"city": "ATL",
+"id": "vvG1zZ_3n0y1CL",
+"name": "Alfred Robles",
+"date": "2027-02-26",
+"time": "19:00",
+"status": "onsale",
+"venue": "Center Stage Theater",
+"venueCity": "Atlanta",
+"state": "GA",
+"address": "1374 W Peachtree St. NW",
+"lat": 33.7918926,
+"lng": -84.3877907,
+"url": "https://www.ticketmaster.com/alfred-robles-atlanta-georgia-02-26-2027/event/0E00652AA4E4A39F",
+"priceMin": null,
+"priceMax": null,
+"subGenre": "Comedy",
+"attractions": [
+"Alfred Robles"
 ],
 "ageRestricted": false
 },
@@ -1170,6 +1126,28 @@
 },
 {
 "city": "BAL",
+"id": "Z7r9jZ1AA7kC_",
+"name": "Ben Bankas",
+"date": "2027-02-05",
+"time": "19:00",
+"status": "onsale",
+"venue": "Magoobys Joke House",
+"venueCity": "Lutherville Timonium",
+"state": "MD",
+"address": "9603 Deereco Rd, Lutherville-Timonium, MD 21093",
+"lat": 39.4394,
+"lng": -76.655502,
+"url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7kC_",
+"priceMin": null,
+"priceMax": null,
+"subGenre": "Comedy",
+"attractions": [
+"Ben Bankas"
+],
+"ageRestricted": false
+},
+{
+"city": "BAL",
 "id": "1A4Zk48Gkde4Bgp",
 "name": "Gary Owen: No Hard Feelings Tour",
 "date": "2027-02-06",
@@ -1187,6 +1165,50 @@
 "subGenre": "Comedy",
 "attractions": [
 "Gary Owen"
+],
+"ageRestricted": false
+},
+{
+"city": "BAL",
+"id": "Z7r9jZ1AA7kCb",
+"name": "Ben Bankas",
+"date": "2027-02-06",
+"time": "19:00",
+"status": "onsale",
+"venue": "Magoobys Joke House",
+"venueCity": "Lutherville Timonium",
+"state": "MD",
+"address": "9603 Deereco Rd, Lutherville-Timonium, MD 21093",
+"lat": 39.4394,
+"lng": -76.655502,
+"url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7kCb",
+"priceMin": null,
+"priceMax": null,
+"subGenre": "Comedy",
+"attractions": [
+"Ben Bankas"
+],
+"ageRestricted": false
+},
+{
+"city": "BAL",
+"id": "Z7r9jZ1AA7kC9",
+"name": "Ben Bankas",
+"date": "2027-02-06",
+"time": "21:30",
+"status": "onsale",
+"venue": "Magoobys Joke House",
+"venueCity": "Lutherville Timonium",
+"state": "MD",
+"address": "9603 Deereco Rd, Lutherville-Timonium, MD 21093",
+"lat": 39.4394,
+"lng": -76.655502,
+"url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7kC9",
+"priceMin": null,
+"priceMax": null,
+"subGenre": "Comedy",
+"attractions": [
+"Ben Bankas"
 ],
 "ageRestricted": false
 },
@@ -1367,50 +1389,26 @@
 "ageRestricted": false
 },
 {
-"city": "BOS",
-"id": "rZ7HnEZ1AfCZj7",
-"name": "James Dorsey with John Perrotta",
-"date": "2026-12-18",
+"city": "BAL",
+"id": "1A4Zk46GkdOGByB",
+"name": "Jimmy O. Yang Has No Friends Tour",
+"date": "2027-02-26",
 "time": "20:00",
 "status": "onsale",
-"venue": "Bally's Twin River Casino",
-"venueCity": "Lincoln",
-"state": "RI",
-"address": "100 Twin River Rd",
-"lat": 41.888243,
-"lng": -71.448906,
-"url": "https://www.ticketweb.com/event/james-dorsey-with-john-perrotta-ballys-twin-river-casino-tickets/14380704",
-"priceMin": 28.65,
-"priceMax": 38.91,
+"venue": "DAR Constitution Hall",
+"venueCity": "Washington",
+"state": "DC",
+"address": "1776 D Street NW",
+"lat": 38.89423638,
+"lng": -77.04092216,
+"url": "https://www.ticketmaster.com/jimmy-o-yang-has-no-friends-washington-district-of-columbia-02-26-2027/event/15006547E033AE7A",
+"priceMin": null,
+"priceMax": null,
 "subGenre": "Comedy",
 "attractions": [
-"James Dorsey",
-"John Perrotta"
+"Jimmy O. Yang"
 ],
-"ageRestricted": false
-},
-{
-"city": "BOS",
-"id": "rZ7HnEZ1A4v00d",
-"name": "James Dorsey with John Perrotta",
-"date": "2026-12-18",
-"time": "20:00",
-"status": "onsale",
-"venue": "Bally's Twin River Casino",
-"venueCity": "Lincoln",
-"state": "RI",
-"address": "100 Twin River Rd",
-"lat": 41.888243,
-"lng": -71.448906,
-"url": "https://www.ticketweb.com/event/james-dorsey-with-john-perrotta-ballys-twin-river-casino-tickets/15064903",
-"priceMin": 28.65,
-"priceMax": 38.91,
-"subGenre": "Comedy",
-"attractions": [
-"James Dorsey",
-"John Perrotta"
-],
-"ageRestricted": false
+"ageRestricted": true
 },
 {
 "city": "BOS",
@@ -2932,46 +2930,46 @@
 "ageRestricted": false
 },
 {
-"city": "CHI",
-"id": "rZ7HnEZ1Afas-7",
-"name": "Natasha Leggero",
-"date": "2026-12-18",
-"time": "19:00",
+"city": "BOS",
+"id": "vv177Z_8GknI6DKy",
+"name": "Brian Regan",
+"date": "2027-02-26",
+"time": "19:30",
 "status": "onsale",
-"venue": "Chicago Improv",
-"venueCity": "Schaumburg",
-"state": "IL",
-"address": "5 Woodfield Mall K120B",
-"lat": 42.045532,
-"lng": -88.035151,
-"url": "https://www.ticketweb.com/event/natasha-leggero-chicago-improv-tickets/14271844",
-"priceMin": 33.14,
-"priceMax": 52.42,
+"venue": "The Wilbur",
+"venueCity": "Boston",
+"state": "MA",
+"address": "246 Tremont St.",
+"lat": 42.3504843,
+"lng": -71.065086,
+"url": "https://www.ticketmaster.com/brian-regan-boston-massachusetts-02-26-2027/event/0100650AA81FB4F9",
+"priceMin": null,
+"priceMax": null,
 "subGenre": "Comedy",
 "attractions": [
-"Natasha Leggero"
+"Brian Regan"
 ],
 "ageRestricted": false
 },
 {
-"city": "CHI",
-"id": "rZ7HnEZ1Afas-0",
-"name": "Natasha Leggero",
-"date": "2026-12-18",
-"time": "21:30",
+"city": "BOS",
+"id": "vv177Z_pGkzCStFR",
+"name": "Same Gays, New Wigs",
+"date": "2027-02-26",
+"time": "19:30",
 "status": "onsale",
-"venue": "Chicago Improv",
-"venueCity": "Schaumburg",
-"state": "IL",
-"address": "5 Woodfield Mall K120B",
-"lat": 42.045532,
-"lng": -88.035151,
-"url": "https://www.ticketweb.com/event/natasha-leggero-chicago-improv-tickets/14271864",
-"priceMin": 33.14,
-"priceMax": 52.42,
+"venue": "Crystal Ballroom at Somerville Theatre",
+"venueCity": "Somerville",
+"state": "MA",
+"address": "55 Davis Square",
+"lat": 42.396646,
+"lng": -71.123041,
+"url": "https://www.ticketmaster.com/same-gays-new-wigs-somerville-massachusetts-02-26-2027/event/0100656E0ECE922F",
+"priceMin": null,
+"priceMax": null,
 "subGenre": "Comedy",
 "attractions": [
-"Natasha Leggero"
+"Reality Gays LIVE! w/ Mattie and Poodle!"
 ],
 "ageRestricted": false
 },
@@ -3139,8 +3137,30 @@
 "lat": 42.045532,
 "lng": -88.035151,
 "url": "https://www.ticketweb.com/event/rob-schneider-chicago-improv-tickets/14395714",
+"priceMin": 0.0,
+"priceMax": 0.0,
+"subGenre": "Comedy",
+"attractions": [
+"Rob Schneider"
+],
+"ageRestricted": false
+},
+{
+"city": "CHI",
+"id": "rZ7HnEZ1A47YfK",
+"name": "Rob Schneider",
+"date": "2026-12-30",
+"time": "21:15",
+"status": "onsale",
+"venue": "Chicago Improv",
+"venueCity": "Schaumburg",
+"state": "IL",
+"address": "5 Woodfield Mall K120B",
+"lat": 42.045532,
+"lng": -88.035151,
+"url": "https://www.ticketweb.com/event/rob-schneider-chicago-improv-tickets/15130513",
 "priceMin": 52.42,
-"priceMax": 52.42,
+"priceMax": 71.95,
 "subGenre": "Comedy",
 "attractions": [
 "Rob Schneider"
@@ -3216,6 +3236,72 @@
 "subGenre": "Comedy",
 "attractions": [
 "Rob Schneider"
+],
+"ageRestricted": false
+},
+{
+"city": "CHI",
+"id": "rZ7HnEZ1A47IjK",
+"name": "Carmen Lynch",
+"date": "2027-01-02",
+"time": "19:00",
+"status": "onsale",
+"venue": "Chicago Improv",
+"venueCity": "Schaumburg",
+"state": "IL",
+"address": "5 Woodfield Mall K120B",
+"lat": 42.045532,
+"lng": -88.035151,
+"url": "https://www.ticketweb.com/event/carmen-lynch-chicago-improv-tickets/15128713",
+"priceMin": 29.29,
+"priceMax": 29.29,
+"subGenre": "Comedy",
+"attractions": [
+"Carmen Lynch"
+],
+"ageRestricted": false
+},
+{
+"city": "CHI",
+"id": "rZ7HnEZ1A47IjS",
+"name": "Carmen Lynch",
+"date": "2027-01-02",
+"time": "21:15",
+"status": "onsale",
+"venue": "Chicago Improv",
+"venueCity": "Schaumburg",
+"state": "IL",
+"address": "5 Woodfield Mall K120B",
+"lat": 42.045532,
+"lng": -88.035151,
+"url": "https://www.ticketweb.com/event/carmen-lynch-chicago-improv-tickets/15128733",
+"priceMin": 29.29,
+"priceMax": 29.29,
+"subGenre": "Comedy",
+"attractions": [
+"Carmen Lynch"
+],
+"ageRestricted": false
+},
+{
+"city": "CHI",
+"id": "rZ7HnEZ1A47IjN",
+"name": "Carmen Lynch",
+"date": "2027-01-03",
+"time": "18:00",
+"status": "onsale",
+"venue": "Chicago Improv",
+"venueCity": "Schaumburg",
+"state": "IL",
+"address": "5 Woodfield Mall K120B",
+"lat": 42.045532,
+"lng": -88.035151,
+"url": "https://www.ticketweb.com/event/carmen-lynch-chicago-improv-tickets/15128723",
+"priceMin": 29.29,
+"priceMax": 29.29,
+"subGenre": "Comedy",
+"attractions": [
+"Carmen Lynch"
 ],
 "ageRestricted": false
 },
@@ -4698,6 +4784,28 @@
 "ageRestricted": false
 },
 {
+"city": "CHI",
+"id": "rZ7HnEZ1Afoa77",
+"name": "Damon Wayans",
+"date": "2027-02-26",
+"time": "19:00",
+"status": "onsale",
+"venue": "Chicago Improv",
+"venueCity": "Schaumburg",
+"state": "IL",
+"address": "5 Woodfield Mall K120B",
+"lat": 42.045532,
+"lng": -88.035151,
+"url": "https://www.ticketweb.com/event/damon-wayans-chicago-improv-tickets/14449104",
+"priceMin": 71.95,
+"priceMax": 82.68,
+"subGenre": "Comedy",
+"attractions": [
+"Damon Wayans"
+],
+"ageRestricted": false
+},
+{
 "city": "CIN",
 "id": "1AvbZ_kGkYW4JO7",
 "name": "Davide De Pierro",
@@ -4929,12 +5037,34 @@
 "ageRestricted": true
 },
 {
+"city": "CIN",
+"id": "1ApZkfyGkdIdi3G",
+"name": "David Spade",
+"date": "2027-02-26",
+"time": "20:00",
+"status": "onsale",
+"venue": "Hard Rock Cincinnati Ballroom",
+"venueCity": "Cincinnati",
+"state": "OH",
+"address": "1000 Broadway St",
+"lat": 39.10835784,
+"lng": -84.50565787,
+"url": "https://www.ticketmaster.com/david-spade-cincinnati-ohio-02-26-2027/event/16006539E80EC48C",
+"priceMin": null,
+"priceMax": null,
+"subGenre": "Comedy",
+"attractions": [
+"David Spade"
+],
+"ageRestricted": true
+},
+{
 "city": "CLE",
 "id": "vv1AAZkp8Gkd6VaeG",
 "name": "Michael Blaustein: Bad Bad Boy",
 "date": "2027-02-10",
 "time": "19:00",
-"status": "offsale",
+"status": "onsale",
 "venue": "Goodyear Theater",
 "venueCity": "Akron",
 "state": "OH",
@@ -5765,6 +5895,50 @@
 "ageRestricted": false
 },
 {
+"city": "DEN",
+"id": "rZ7HnEZ1Af14G7",
+"name": "Jess Hilarious",
+"date": "2027-02-26",
+"time": "19:30",
+"status": "onsale",
+"venue": "Denver Improv",
+"venueCity": "Denver",
+"state": "CO",
+"address": "8246 E 49th Ave #1400",
+"lat": 39.782478,
+"lng": -104.89133,
+"url": "https://www.ticketweb.com/event/jess-hilarious-denver-improv-tickets/14295304",
+"priceMin": 43.19,
+"priceMax": 61.53,
+"subGenre": "Comedy",
+"attractions": [
+"Jess Hilarious"
+],
+"ageRestricted": false
+},
+{
+"city": "DEN",
+"id": "rZ7HnEZ1Af14GV",
+"name": "Jess Hilarious",
+"date": "2027-02-26",
+"time": "21:45",
+"status": "onsale",
+"venue": "Denver Improv",
+"venueCity": "Denver",
+"state": "CO",
+"address": "8246 E 49th Ave #1400",
+"lat": 39.782478,
+"lng": -104.89133,
+"url": "https://www.ticketweb.com/event/jess-hilarious-denver-improv-tickets/14295334",
+"priceMin": 43.19,
+"priceMax": 61.53,
+"subGenre": "Comedy",
+"attractions": [
+"Jess Hilarious"
+],
+"ageRestricted": false
+},
+{
 "city": "DET",
 "id": "vv17OZ_3Gkmw8gMK",
 "name": "Rene Vaca & That Mexican OT (Ages 18+)",
@@ -6077,182 +6251,6 @@
 "Tom Segura"
 ],
 "ageRestricted": true
-},
-{
-"city": "DFW",
-"id": "rZ7HnEZ1A4v_JK",
-"name": "Gabriel Iglesias",
-"date": "2026-12-18",
-"time": "18:00",
-"status": "onsale",
-"venue": "Addison Improv",
-"venueCity": "Addison",
-"state": "TX",
-"address": "4980 Beltline Road #250",
-"lat": 32.95394,
-"lng": -96.82502,
-"url": "https://www.ticketweb.com/event/gabriel-iglesias-addison-improv-tickets/15059993",
-"priceMin": 67.45,
-"priceMax": 77.75,
-"subGenre": "Comedy",
-"attractions": [
-"Gabriel Iglesias"
-],
-"ageRestricted": false
-},
-{
-"city": "DFW",
-"id": "vvG1YZ_fGA3wEg",
-"name": "Taylor Williamson",
-"date": "2026-12-18",
-"time": "19:00",
-"status": "onsale",
-"venue": "Punch Line Irving",
-"venueCity": "Irving",
-"state": "TX",
-"address": "310 W Las Colinas Blvd., Suite 130",
-"lat": 32.86581,
-"lng": -96.93776,
-"url": "https://www.ticketmaster.com/taylor-williamson-irving-texas-12-18-2026/event/0C006543054B29F5",
-"priceMin": null,
-"priceMax": null,
-"subGenre": "Comedy",
-"attractions": [
-"Taylor Williamson"
-],
-"ageRestricted": false
-},
-{
-"city": "DFW",
-"id": "1718v0G61VZROH8",
-"name": "Alfred Robles: Vatos with Gatos Tour",
-"date": "2026-12-18",
-"time": "19:30",
-"status": "onsale",
-"venue": "Arlington Improv",
-"venueCity": "Arlington",
-"state": "TX",
-"address": "309 Curtis Mathes Way #147",
-"lat": 32.68074,
-"lng": -97.107349,
-"url": "https://www.ticketweb.com/event/alfred-robles-vatos-with-gatos-arlington-improv-tickets/14921213?REFERRAL_ID=tmfeed",
-"priceMin": null,
-"priceMax": null,
-"subGenre": "Comedy",
-"attractions": [
-"Alfred Robles"
-],
-"ageRestricted": false
-},
-{
-"city": "DFW",
-"id": "vvG1YZ_2NGNegJ",
-"name": "Matt Rife: Stay Golden World Tour",
-"date": "2026-12-18",
-"time": "20:00",
-"status": "onsale",
-"venue": "Ariat Arena",
-"venueCity": "Fort Worth",
-"state": "TX",
-"address": "1911 Montgomery Street",
-"lat": 32.741072,
-"lng": -97.368507,
-"url": "https://www.ticketmaster.com/matt-rife-stay-golden-world-tour-fort-worth-texas-12-18-2026/event/0C0064F8CC8C2D66",
-"priceMin": null,
-"priceMax": null,
-"subGenre": "Comedy",
-"attractions": [
-"Matt Rife"
-],
-"ageRestricted": true
-},
-{
-"city": "DFW",
-"id": "vvG1YZ_2mA17SL",
-"name": "Suites: Matt Rife: Stay Golden World Tour",
-"date": "2026-12-18",
-"time": "20:00",
-"status": "onsale",
-"venue": "Ariat Arena",
-"venueCity": "Fort Worth",
-"state": "TX",
-"address": "1911 Montgomery Street",
-"lat": 32.741072,
-"lng": -97.368507,
-"url": "https://www.ticketmaster.com/suites-matt-rife-stay-golden-world-fort-worth-texas-12-18-2026/event/0C0064FB85284CDF",
-"priceMin": null,
-"priceMax": null,
-"subGenre": "Comedy",
-"attractions": [
-"Ariat Arena Suites"
-],
-"ageRestricted": false
-},
-{
-"city": "DFW",
-"id": "rZ7HnEZ1A4vOZK",
-"name": "Gabriel Iglesias",
-"date": "2026-12-18",
-"time": "21:00",
-"status": "onsale",
-"venue": "Addison Improv",
-"venueCity": "Addison",
-"state": "TX",
-"address": "4980 Beltline Road #250",
-"lat": 32.95394,
-"lng": -96.82502,
-"url": "https://www.ticketweb.com/event/gabriel-iglesias-addison-improv-tickets/15060013",
-"priceMin": 67.45,
-"priceMax": 77.75,
-"subGenre": "Comedy",
-"attractions": [
-"Gabriel Iglesias"
-],
-"ageRestricted": false
-},
-{
-"city": "DFW",
-"id": "vvG1YZ_42P_FT0",
-"name": "Comedy Allstars",
-"date": "2026-12-18",
-"time": "21:30",
-"status": "onsale",
-"venue": "Punch Line Irving",
-"venueCity": "Irving",
-"state": "TX",
-"address": "310 W Las Colinas Blvd., Suite 130",
-"lat": 32.86581,
-"lng": -96.93776,
-"url": "https://www.ticketmaster.com/comedy-allstars-irving-texas-12-18-2026/event/0C006553E5648FE4",
-"priceMin": null,
-"priceMax": null,
-"subGenre": "Comedy",
-"attractions": [
-"Comedy Allstars"
-],
-"ageRestricted": false
-},
-{
-"city": "DFW",
-"id": "1718v0G61VvB8Hy",
-"name": "Alfred Robles: Vatos with Gatos Tour",
-"date": "2026-12-18",
-"time": "21:45",
-"status": "onsale",
-"venue": "Arlington Improv",
-"venueCity": "Arlington",
-"state": "TX",
-"address": "309 Curtis Mathes Way #147",
-"lat": 32.68074,
-"lng": -97.107349,
-"url": "https://www.ticketweb.com/event/alfred-robles-vatos-with-gatos-arlington-improv-tickets/14921223?REFERRAL_ID=tmfeed",
-"priceMin": null,
-"priceMax": null,
-"subGenre": "Comedy",
-"attractions": [
-"Alfred Robles"
-],
-"ageRestricted": false
 },
 {
 "city": "DFW",
@@ -7759,6 +7757,26 @@
 },
 {
 "city": "DFW",
+"id": "16e0Z__FPG7s-lL",
+"name": "HaHa Davis",
+"date": "2027-01-15",
+"time": "19:30",
+"status": "onsale",
+"venue": "Arlington Improv",
+"venueCity": "Arlington",
+"state": "TX",
+"address": "309 Curtis Mathes Way #147",
+"lat": 32.68074,
+"lng": -97.107349,
+"url": "https://www.ticketweb.com/event/haha-davis-arlington-improv-tickets/15129233?REFERRAL_ID=tmfeed",
+"priceMin": null,
+"priceMax": null,
+"subGenre": "Comedy",
+"attractions": [],
+"ageRestricted": false
+},
+{
+"city": "DFW",
 "id": "vvG1YZ_KK7la40",
 "name": "Ron Funches",
 "date": "2027-01-15",
@@ -7799,6 +7817,26 @@
 "attractions": [
 "Russell Peters"
 ],
+"ageRestricted": false
+},
+{
+"city": "DFW",
+"id": "16e0Z__FPG7s-i0",
+"name": "HaHa Davis",
+"date": "2027-01-15",
+"time": "21:45",
+"status": "onsale",
+"venue": "Arlington Improv",
+"venueCity": "Arlington",
+"state": "TX",
+"address": "309 Curtis Mathes Way #147",
+"lat": 32.68074,
+"lng": -97.107349,
+"url": "https://www.ticketweb.com/event/haha-davis-arlington-improv-tickets/15129273?REFERRAL_ID=tmfeed",
+"priceMin": null,
+"priceMax": null,
+"subGenre": "Comedy",
+"attractions": [],
 "ageRestricted": false
 },
 {
@@ -7847,6 +7885,26 @@
 },
 {
 "city": "DFW",
+"id": "16e0Z__FJG7HsmK",
+"name": "HaHa Davis",
+"date": "2027-01-16",
+"time": "19:00",
+"status": "onsale",
+"venue": "Arlington Improv",
+"venueCity": "Arlington",
+"state": "TX",
+"address": "309 Curtis Mathes Way #147",
+"lat": 32.68074,
+"lng": -97.107349,
+"url": "https://www.ticketweb.com/event/haha-davis-arlington-improv-tickets/15129253?REFERRAL_ID=tmfeed",
+"priceMin": null,
+"priceMax": null,
+"subGenre": "Comedy",
+"attractions": [],
+"ageRestricted": false
+},
+{
+"city": "DFW",
 "id": "vvG1YZ_KK7ct4W",
 "name": "Ron Funches",
 "date": "2027-01-16",
@@ -7891,6 +7949,26 @@
 },
 {
 "city": "DFW",
+"id": "16e0Z__FPG7s-l5",
+"name": "HaHa Davis",
+"date": "2027-01-16",
+"time": "21:30",
+"status": "onsale",
+"venue": "Arlington Improv",
+"venueCity": "Arlington",
+"state": "TX",
+"address": "309 Curtis Mathes Way #147",
+"lat": 32.68074,
+"lng": -97.107349,
+"url": "https://www.ticketweb.com/event/haha-davis-arlington-improv-tickets/15129263?REFERRAL_ID=tmfeed",
+"priceMin": null,
+"priceMax": null,
+"subGenre": "Comedy",
+"attractions": [],
+"ageRestricted": false
+},
+{
+"city": "DFW",
 "id": "vvG1YZ_pJqcf1T",
 "name": "Annie Teicher & Friends",
 "date": "2027-01-17",
@@ -7909,6 +7987,26 @@
 "attractions": [
 "Annie Teicher"
 ],
+"ageRestricted": false
+},
+{
+"city": "DFW",
+"id": "16e0Z__FPG7ssil",
+"name": "HaHa Davis",
+"date": "2027-01-17",
+"time": "19:00",
+"status": "onsale",
+"venue": "Arlington Improv",
+"venueCity": "Arlington",
+"state": "TX",
+"address": "309 Curtis Mathes Way #147",
+"lat": 32.68074,
+"lng": -97.107349,
+"url": "https://www.ticketweb.com/event/haha-davis-arlington-improv-tickets/15129243?REFERRAL_ID=tmfeed",
+"priceMin": null,
+"priceMax": null,
+"subGenre": "Comedy",
+"attractions": [],
 "ageRestricted": false
 },
 {
@@ -8511,7 +8609,7 @@
 "name": "Dezz White: No Further Questions",
 "date": "2027-02-03",
 "time": "19:30",
-"status": "offsale",
+"status": "onsale",
 "venue": "Punch Line Irving",
 "venueCity": "Irving",
 "state": "TX",
@@ -8885,7 +8983,7 @@
 "name": "Paul Varghese & Friends",
 "date": "2027-02-10",
 "time": "19:30",
-"status": "offsale",
+"status": "onsale",
 "venue": "Punch Line Irving",
 "venueCity": "Irving",
 "state": "TX",
@@ -8995,7 +9093,7 @@
 "name": "Comedy Allstars",
 "date": "2027-02-12",
 "time": "21:30",
-"status": "offsale",
+"status": "onsale",
 "venue": "Punch Line Irving",
 "venueCity": "Irving",
 "state": "TX",
@@ -9589,7 +9687,7 @@
 "name": "Dressed To Kill: Irving's Classiest Comedy Show",
 "date": "2027-02-21",
 "time": "19:00",
-"status": "offsale",
+"status": "onsale",
 "venue": "Punch Line Irving",
 "venueCity": "Irving",
 "state": "TX",
@@ -9677,7 +9775,7 @@
 "name": "Kia Leiani & Friends: BORN TO TALK ISHHH!",
 "date": "2027-02-25",
 "time": "19:30",
-"status": "offsale",
+"status": "onsale",
 "venue": "Punch Line Irving",
 "venueCity": "Irving",
 "state": "TX",
@@ -9694,25 +9792,134 @@
 "ageRestricted": false
 },
 {
-"city": "HFD",
-"id": "vv1AvZk4aGkdpiPCf",
-"name": "ROAR! Comedy: Tina Friml",
-"date": "2026-12-18",
-"time": "20:00",
+"city": "DFW",
+"id": "vvG1YZ_bK3azm_",
+"name": "UpDating",
+"date": "2027-02-26",
+"time": "18:00",
 "status": "onsale",
-"venue": "The Armory at MGM Springfield",
-"venueCity": "Springfield",
-"state": "MA",
-"address": "One MGM Way",
-"lat": 42.100016,
-"lng": -72.587027,
-"url": "https://www.ticketmaster.com/roar-comedy-tina-friml-springfield-massachusetts-12-18-2026/event/01006549D6B25394",
+"venue": "House of Blues Dallas ",
+"venueCity": "Dallas",
+"state": "TX",
+"address": "2200 N Lamar St",
+"lat": 32.78521325,
+"lng": -96.80851279,
+"url": "https://www.ticketmaster.com/updating-dallas-texas-02-26-2027/event/0C006584D2278B99",
 "priceMin": null,
 "priceMax": null,
 "subGenre": "Comedy",
 "attractions": [
-"Tina Friml",
-"Roar Comedy"
+"UpDating"
+],
+"ageRestricted": false
+},
+{
+"city": "DFW",
+"id": "vvG1YZ_bTEKbW2",
+"name": "Pete Correale",
+"date": "2027-02-26",
+"time": "19:00",
+"status": "onsale",
+"venue": "Punch Line Irving",
+"venueCity": "Irving",
+"state": "TX",
+"address": "310 W Las Colinas Blvd., Suite 130",
+"lat": 32.86581,
+"lng": -96.93776,
+"url": "https://www.ticketmaster.com/pete-correale-irving-texas-02-26-2027/event/0C00658FE74D8F4F",
+"priceMin": null,
+"priceMax": null,
+"subGenre": "Comedy",
+"attractions": [
+"Pete Correale"
+],
+"ageRestricted": false
+},
+{
+"city": "DFW",
+"id": "rZ7HnEZ1AfF-ZV",
+"name": "Chris D'Elia",
+"date": "2027-02-26",
+"time": "19:30",
+"status": "onsale",
+"venue": "Addison Improv",
+"venueCity": "Addison",
+"state": "TX",
+"address": "4980 Beltline Road #250",
+"lat": 32.95394,
+"lng": -96.82502,
+"url": "https://www.ticketweb.com/event/chris-delia-addison-improv-tickets/14221034",
+"priceMin": 43.76,
+"priceMax": 371.3,
+"subGenre": "Comedy",
+"attractions": [
+"Chris D'Elia"
+],
+"ageRestricted": false
+},
+{
+"city": "DFW",
+"id": "1Ae0Z_pGkIQ5Z-Q",
+"name": "Sommore ÂThe Chandelier Experienceâ",
+"date": "2027-02-26",
+"time": "19:30",
+"status": "onsale",
+"venue": "Arlington Improv",
+"venueCity": "Arlington",
+"state": "TX",
+"address": "309 Curtis Mathes Way #147",
+"lat": 32.68074,
+"lng": -97.107349,
+"url": "https://www.ticketweb.com/event/sommore-the-chandelier-experience-arlington-improv-tickets/14437934?REFERRAL_ID=tmfeed",
+"priceMin": null,
+"priceMax": null,
+"subGenre": "Comedy",
+"attractions": [
+"Sommore"
+],
+"ageRestricted": false
+},
+{
+"city": "DFW",
+"id": "rZ7HnEZ1AfF-v0",
+"name": "Chris D'Elia",
+"date": "2027-02-26",
+"time": "21:45",
+"status": "onsale",
+"venue": "Addison Improv",
+"venueCity": "Addison",
+"state": "TX",
+"address": "4980 Beltline Road #250",
+"lat": 32.95394,
+"lng": -96.82502,
+"url": "https://www.ticketweb.com/event/chris-delia-addison-improv-tickets/14221064",
+"priceMin": 43.76,
+"priceMax": 371.3,
+"subGenre": "Comedy",
+"attractions": [
+"Chris D'Elia"
+],
+"ageRestricted": false
+},
+{
+"city": "DFW",
+"id": "1Ae0Z_pGkIQ58Ja",
+"name": "Sommore ÂThe Chandelier Experienceâ",
+"date": "2027-02-26",
+"time": "21:45",
+"status": "onsale",
+"venue": "Arlington Improv",
+"venueCity": "Arlington",
+"state": "TX",
+"address": "309 Curtis Mathes Way #147",
+"lat": 32.68074,
+"lng": -97.107349,
+"url": "https://www.ticketweb.com/event/sommore-the-chandelier-experience-arlington-improv-tickets/14437954?REFERRAL_ID=tmfeed",
+"priceMin": null,
+"priceMax": null,
+"subGenre": "Comedy",
+"attractions": [
+"Sommore"
 ],
 "ageRestricted": false
 },
@@ -10010,6 +10217,28 @@
 },
 {
 "city": "HFD",
+"id": "Z7r9jZ1AAepCp",
+"name": "Ben Bankas",
+"date": "2027-01-22",
+"time": "19:00",
+"status": "onsale",
+"venue": "Funny Bone Comedy Club - Hartford",
+"venueCity": "Manchester",
+"state": "CT",
+"address": "194 Buckland Hills Drive",
+"lat": 41.8008,
+"lng": -72.5159,
+"url": "https://www.ticketmaster.com/event/Z7r9jZ1AAepCp",
+"priceMin": null,
+"priceMax": null,
+"subGenre": "Comedy",
+"attractions": [
+"Ben Bankas"
+],
+"ageRestricted": false
+},
+{
+"city": "HFD",
 "id": "vv177Z_4GkRow3k5",
 "name": "ROAR! Comedy: Chris Kattan",
 "date": "2027-01-22",
@@ -10055,6 +10284,28 @@
 },
 {
 "city": "HFD",
+"id": "Z7r9jZ1AAepC9",
+"name": "Ben Bankas",
+"date": "2027-01-22",
+"time": "21:30",
+"status": "onsale",
+"venue": "Funny Bone Comedy Club - Hartford",
+"venueCity": "Manchester",
+"state": "CT",
+"address": "194 Buckland Hills Drive",
+"lat": 41.8008,
+"lng": -72.5159,
+"url": "https://www.ticketmaster.com/event/Z7r9jZ1AAepC9",
+"priceMin": null,
+"priceMax": null,
+"subGenre": "Comedy",
+"attractions": [
+"Ben Bankas"
+],
+"ageRestricted": false
+},
+{
+"city": "HFD",
 "id": "G5vVZ_9YRrF_x",
 "name": "Bob Marley Comedian",
 "date": "2027-01-23",
@@ -10074,6 +10325,28 @@
 "Bob Marley Comedian"
 ],
 "ageRestricted": true
+},
+{
+"city": "HFD",
+"id": "Z7r9jZ1AAepC_",
+"name": "Ben Bankas",
+"date": "2027-01-23",
+"time": "18:30",
+"status": "onsale",
+"venue": "Funny Bone Comedy Club - Hartford",
+"venueCity": "Manchester",
+"state": "CT",
+"address": "194 Buckland Hills Drive",
+"lat": 41.8008,
+"lng": -72.5159,
+"url": "https://www.ticketmaster.com/event/Z7r9jZ1AAepC_",
+"priceMin": null,
+"priceMax": null,
+"subGenre": "Comedy",
+"attractions": [
+"Ben Bankas"
+],
+"ageRestricted": false
 },
 {
 "city": "HFD",
@@ -10119,6 +10392,28 @@
 "Bob Marley Comedian"
 ],
 "ageRestricted": true
+},
+{
+"city": "HFD",
+"id": "Z7r9jZ1AAepCb",
+"name": "Ben Bankas",
+"date": "2027-01-24",
+"time": "18:00",
+"status": "onsale",
+"venue": "Funny Bone Comedy Club - Hartford",
+"venueCity": "Manchester",
+"state": "CT",
+"address": "194 Buckland Hills Drive",
+"lat": 41.8008,
+"lng": -72.5159,
+"url": "https://www.ticketmaster.com/event/Z7r9jZ1AAepCb",
+"priceMin": null,
+"priceMax": null,
+"subGenre": "Comedy",
+"attractions": [
+"Ben Bankas"
+],
+"ageRestricted": false
 },
 {
 "city": "HFD",
@@ -10262,92 +10557,26 @@
 "ageRestricted": false
 },
 {
-"city": "HOU",
-"id": "G5dIZ_aKGJLAT",
-"name": "Gabby Bryan",
-"date": "2026-12-18",
-"time": "19:00",
-"status": "onsale",
-"venue": "Punch Line Houston",
-"venueCity": "Houston",
-"state": "TX",
-"address": "1204 Caroline Street",
-"lat": 29.75338,
-"lng": -95.36397,
-"url": "https://www.ticketmaster.com/gabby-bryan-houston-texas-12-18-2026/event/3A006494CC99F17F",
-"priceMin": null,
-"priceMax": null,
-"subGenre": "Comedy",
-"attractions": [
-"Gabby Bryan"
-],
-"ageRestricted": false
-},
-{
-"city": "HOU",
-"id": "1718v0G6G5YnYs4",
-"name": "DeRay Davis",
-"date": "2026-12-18",
+"city": "HFD",
+"id": "G5vVZ_9YYfFQz",
+"name": "Desi Banks: Yeen Need Nothing Else Tour",
+"date": "2027-02-26",
 "time": "19:30",
 "status": "onsale",
-"venue": "Houston Improv",
-"venueCity": "Houston",
-"state": "TX",
-"address": "7620 Katy Freeway, Ste. 455",
-"lat": 29.785454,
-"lng": -95.463962,
-"url": "https://www.ticketweb.com/event/deray-davis-houston-improv-tickets/14950163?REFERRAL_ID=tmfeed",
+"venue": "Great Cedar Showroom at Foxwoods Resort Casino",
+"venueCity": "Mashantucket",
+"state": "CT",
+"address": "39 Norwich Westerly Road",
+"lat": 41.4489233,
+"lng": -71.975699,
+"url": "https://www.ticketmaster.com/desi-banks-yeen-need-nothing-else-mashantucket-connecticut-02-26-2027/event/1D00657C305086B8",
 "priceMin": null,
 "priceMax": null,
 "subGenre": "Comedy",
 "attractions": [
-"DeRay Davis"
+"Desi Banks"
 ],
-"ageRestricted": false
-},
-{
-"city": "HOU",
-"id": "G5dIZ_fiXL0Mz",
-"name": "Comedy Allstars",
-"date": "2026-12-18",
-"time": "21:30",
-"status": "onsale",
-"venue": "Punch Line Houston",
-"venueCity": "Houston",
-"state": "TX",
-"address": "1204 Caroline Street",
-"lat": 29.75338,
-"lng": -95.36397,
-"url": "https://www.ticketmaster.com/comedy-allstars-houston-texas-12-18-2026/event/3A00654B3E7E4DF8",
-"priceMin": null,
-"priceMax": null,
-"subGenre": "Comedy",
-"attractions": [
-"Comedy Allstars"
-],
-"ageRestricted": false
-},
-{
-"city": "HOU",
-"id": "1718v0G6G5YnOmI",
-"name": "DeRay Davis",
-"date": "2026-12-18",
-"time": "21:45",
-"status": "onsale",
-"venue": "Houston Improv",
-"venueCity": "Houston",
-"state": "TX",
-"address": "7620 Katy Freeway, Ste. 455",
-"lat": 29.785454,
-"lng": -95.463962,
-"url": "https://www.ticketweb.com/event/deray-davis-houston-improv-tickets/14950183?REFERRAL_ID=tmfeed",
-"priceMin": null,
-"priceMax": null,
-"subGenre": "Comedy",
-"attractions": [
-"DeRay Davis"
-],
-"ageRestricted": false
+"ageRestricted": true
 },
 {
 "city": "HOU",
@@ -12418,7 +12647,7 @@
 "name": "Alvin Perry & Friends",
 "date": "2027-02-05",
 "time": "21:30",
-"status": "offsale",
+"status": "onsale",
 "venue": "Punch Line Houston",
 "venueCity": "Houston",
 "state": "TX",
@@ -12767,7 +12996,7 @@
 "name": "Comedy Allstars",
 "date": "2027-02-12",
 "time": "21:30",
-"status": "offsale",
+"status": "onsale",
 "venue": "Punch Line Houston",
 "venueCity": "Houston",
 "state": "TX",
@@ -12939,7 +13168,7 @@
 "name": "Comedy Allstars",
 "date": "2027-02-18",
 "time": "19:30",
-"status": "offsale",
+"status": "onsale",
 "venue": "Punch Line Houston",
 "venueCity": "Houston",
 "state": "TX",
@@ -12961,7 +13190,7 @@
 "name": "Una cita con Jorge Cremades (En Español)",
 "date": "2027-02-19",
 "time": "19:00",
-"status": "offsale",
+"status": "onsale",
 "venue": "Punch Line Houston",
 "venueCity": "Houston",
 "state": "TX",
@@ -12983,7 +13212,7 @@
 "name": "Comedy Allstars",
 "date": "2027-02-19",
 "time": "21:30",
-"status": "offsale",
+"status": "onsale",
 "venue": "Punch Line Houston",
 "venueCity": "Houston",
 "state": "TX",
@@ -13027,7 +13256,7 @@
 "name": "Comedy Allstars",
 "date": "2027-02-20",
 "time": "21:30",
-"status": "offsale",
+"status": "onsale",
 "venue": "Punch Line Houston",
 "venueCity": "Houston",
 "state": "TX",
@@ -13091,7 +13320,7 @@
 "name": "Dressed to Kill",
 "date": "2027-02-25",
 "time": "19:30",
-"status": "offsale",
+"status": "onsale",
 "venue": "Punch Line Houston",
 "venueCity": "Houston",
 "state": "TX",
@@ -13104,6 +13333,94 @@
 "subGenre": "Comedy",
 "attractions": [
 "Dressed to Kill"
+],
+"ageRestricted": false
+},
+{
+"city": "HOU",
+"id": "G5dIZ_pl6lA9Q",
+"name": "Denny Love",
+"date": "2027-02-26",
+"time": "19:00",
+"status": "onsale",
+"venue": "Punch Line Houston",
+"venueCity": "Houston",
+"state": "TX",
+"address": "1204 Caroline Street",
+"lat": 29.75338,
+"lng": -95.36397,
+"url": "https://www.ticketmaster.com/denny-love-houston-texas-02-26-2027/event/3A00656AC7AC55DA",
+"priceMin": null,
+"priceMax": null,
+"subGenre": "Comedy",
+"attractions": [
+"Denny Love"
+],
+"ageRestricted": false
+},
+{
+"city": "HOU",
+"id": "1AtZkp8GkdVTZsp",
+"name": "Bill Bellamy",
+"date": "2027-02-26",
+"time": "19:30",
+"status": "onsale",
+"venue": "Houston Improv",
+"venueCity": "Houston",
+"state": "TX",
+"address": "7620 Katy Freeway, Ste. 455",
+"lat": 29.785454,
+"lng": -95.463962,
+"url": "https://www.ticketweb.com/event/bill-bellamy-houston-improv-tickets/15120433?REFERRAL_ID=tmfeed",
+"priceMin": null,
+"priceMax": null,
+"subGenre": "Comedy",
+"attractions": [
+"Bill Bellamy"
+],
+"ageRestricted": false
+},
+{
+"city": "HOU",
+"id": "G5dIZ_pl6iA9I",
+"name": "Denny Love",
+"date": "2027-02-26",
+"time": "21:15",
+"status": "onsale",
+"venue": "Punch Line Houston",
+"venueCity": "Houston",
+"state": "TX",
+"address": "1204 Caroline Street",
+"lat": 29.75338,
+"lng": -95.36397,
+"url": "https://www.ticketmaster.com/denny-love-houston-texas-02-26-2027/event/3A00656AC7B055E8",
+"priceMin": null,
+"priceMax": null,
+"subGenre": "Comedy",
+"attractions": [
+"Denny Love"
+],
+"ageRestricted": false
+},
+{
+"city": "HOU",
+"id": "1AtZkp8GkdVT8MX",
+"name": "Bill Bellamy",
+"date": "2027-02-26",
+"time": "21:45",
+"status": "onsale",
+"venue": "Houston Improv",
+"venueCity": "Houston",
+"state": "TX",
+"address": "7620 Katy Freeway, Ste. 455",
+"lat": 29.785454,
+"lng": -95.463962,
+"url": "https://www.ticketweb.com/event/bill-bellamy-houston-improv-tickets/15120443?REFERRAL_ID=tmfeed",
+"priceMin": null,
+"priceMax": null,
+"subGenre": "Comedy",
+"attractions": [
+"Bill Bellamy"
 ],
 "ageRestricted": false
 },
@@ -13357,252 +13674,24 @@
 "ageRestricted": true
 },
 {
-"city": "LA",
-"id": "vvG10Z_u6mlwyL",
-"name": "Ali Siddiq: The Custom Fit Tour",
-"date": "2026-12-18",
-"time": "19:00",
-"status": "onsale",
-"venue": "DigAlert Grove of Anaheim",
-"venueCity": "Anaheim",
-"state": "CA",
-"address": "2200 East Katella Ave.",
-"lat": 33.80303485,
-"lng": -117.88624041,
-"url": "https://www.ticketmaster.com/ali-siddiq-the-custom-fit-tour-anaheim-california-12-18-2026/event/090064D1EEAF2E5F",
-"priceMin": null,
-"priceMax": null,
-"subGenre": "Comedy",
-"attractions": [
-"Ali Siddiq"
-],
-"ageRestricted": false
-},
-{
-"city": "LA",
-"id": "rZ7HnEZ1A4vfjN",
-"name": "Tonight at the Improv ft. Nikki Glaser, Jeff Ross, Donnell Rawlings, Esther Povitsky, Brian Monarch, Greg Wilson and Very Special Guests",
-"date": "2026-12-18",
-"time": "19:30",
-"status": "onsale",
-"venue": "Hollywood Improv (The Main Room) ",
-"venueCity": "Hollywood",
-"state": "CA",
-"address": "8162 Melrose Avenue",
-"lat": 34.083418,
-"lng": -118.366556,
-"url": "https://www.ticketweb.com/event/tonight-at-the-improv-ft-hollywood-improv-the-main-room-tickets/15054723",
-"priceMin": 44.79,
-"priceMax": 44.79,
-"subGenre": "Comedy",
-"attractions": [
-"Nikki Glaser",
-"Jeff Ross",
-"Donnell Rawlings",
-"Esther Povitsky",
-"Greg Wilson"
-],
-"ageRestricted": false
-},
-{
-"city": "LA",
-"id": "rZ7HnEZ1AfO00K",
-"name": "Marlon Wayans",
-"date": "2026-12-18",
-"time": "19:30",
-"status": "onsale",
-"venue": "Ontario Improv",
-"venueCity": "Ontario",
-"state": "CA",
-"address": "4555 Mills Cir",
-"lat": 34.074345,
-"lng": -117.550029,
-"url": "https://www.ticketweb.com/event/marlon-wayans-ontario-improv-tickets/14824913",
-"priceMin": 61.53,
-"priceMax": 71.83,
-"subGenre": "Comedy",
-"attractions": [
-"Marlon Wayans"
-],
-"ageRestricted": false
-},
-{
-"city": "LA",
-"id": "rZ7HnEZ1AfJpjd",
-"name": "Mike Epps",
-"date": "2026-12-18",
-"time": "19:30",
-"status": "onsale",
-"venue": "Irvine Improv",
-"venueCity": "Irvine",
-"state": "CA",
-"address": "527 Spectrum Center Dr.",
-"lat": 33.652275,
-"lng": -117.744924,
-"url": "https://www.ticketweb.com/event/mike-epps-irvine-improv-tickets/14996703",
-"priceMin": 61.53,
-"priceMax": 132.03,
-"subGenre": "Comedy",
-"attractions": [
-"Mike Epps"
-],
-"ageRestricted": false
-},
-{
-"city": "LA",
-"id": "rZ7HnEZ1Af14ef",
-"name": "Eddie Ifft",
-"date": "2026-12-18",
-"time": "19:30",
-"status": "onsale",
-"venue": "Corona Improv",
-"venueCity": "Corona",
-"state": "CA",
-"address": "2710 Lakeshore Dr",
-"lat": 33.8139578,
-"lng": -117.5096982,
-"url": "https://www.ticketweb.com/event/eddie-ifft-corona-improv-tickets/14295094",
-"priceMin": 5.0,
-"priceMax": 25.22,
-"subGenre": "Comedy",
-"attractions": [
-"Eddie Ifft"
-],
-"ageRestricted": false
-},
-{
-"city": "LA",
-"id": "vvG10Z_1riKu-P",
-"name": "That's Not Me Comedy Tour with Concrete",
-"date": "2026-12-18",
+"city": "IND",
+"id": "vvG1fZ_5RV17mt",
+"name": "Gabriel Iglesias: The 1976 Tour",
+"date": "2027-02-26",
 "time": "20:00",
-"status": "onsale",
-"venue": "The Wiltern",
-"venueCity": "Los Angeles",
-"state": "CA",
-"address": "3790 Wilshire Blvd.",
-"lat": 34.06141494,
-"lng": -118.30879207,
-"url": "https://www.ticketmaster.com/thats-not-me-comedy-tour-with-los-angeles-california-12-18-2026/event/090064A7AC4CD865",
+"status": "rescheduled",
+"venue": "Gainbridge Fieldhouse",
+"venueCity": "Indianapolis",
+"state": "IN",
+"address": "125 S. Pennsylvania St.",
+"lat": 39.764064,
+"lng": -86.155507,
+"url": "https://www.ticketmaster.com/gabriel-iglesias-the-1976-tour-indianapolis-indiana-02-26-2027/event/050064BBF4284BA9",
 "priceMin": null,
 "priceMax": null,
 "subGenre": "Comedy",
 "attractions": [
-"Concrete"
-],
-"ageRestricted": false
-},
-{
-"city": "LA",
-"id": "rZ7HnEZ1A4v0aN",
-"name": "Tonight at the Improv ft. Nikki Glaser, Amir K, Greg Fitzsimmons, Dustin Nickerson, Dean Delray, Lachlan Patterson, Grant Cotter, and More TBA",
-"date": "2026-12-18",
-"time": "21:30",
-"status": "onsale",
-"venue": "Hollywood Improv (The Main Room) ",
-"venueCity": "Hollywood",
-"state": "CA",
-"address": "8162 Melrose Avenue",
-"lat": 34.083418,
-"lng": -118.366556,
-"url": "https://www.ticketweb.com/event/tonight-at-the-improv-ft-hollywood-improv-the-main-room-tickets/15064263",
-"priceMin": 29.34,
-"priceMax": 29.34,
-"subGenre": "Comedy",
-"attractions": [
-"Nikki Glaser",
-"Amir K",
-"Greg Fitzsimmons",
-"Dustin Nickerson",
-"Grant Cotter"
-],
-"ageRestricted": false
-},
-{
-"city": "LA",
-"id": "rZ7HnEZ1AfO00S",
-"name": "Marlon Wayans",
-"date": "2026-12-18",
-"time": "21:45",
-"status": "onsale",
-"venue": "Ontario Improv",
-"venueCity": "Ontario",
-"state": "CA",
-"address": "4555 Mills Cir",
-"lat": 34.074345,
-"lng": -117.550029,
-"url": "https://www.ticketweb.com/event/marlon-wayans-ontario-improv-tickets/14824933",
-"priceMin": 61.53,
-"priceMax": 61.53,
-"subGenre": "Comedy",
-"attractions": [
-"Marlon Wayans"
-],
-"ageRestricted": false
-},
-{
-"city": "LA",
-"id": "rZ7HnEZ1AfJpqd",
-"name": "Mike Epps",
-"date": "2026-12-18",
-"time": "21:45",
-"status": "onsale",
-"venue": "Irvine Improv",
-"venueCity": "Irvine",
-"state": "CA",
-"address": "527 Spectrum Center Dr.",
-"lat": 33.652275,
-"lng": -117.744924,
-"url": "https://www.ticketweb.com/event/mike-epps-irvine-improv-tickets/14996743",
-"priceMin": 61.53,
-"priceMax": 132.03,
-"subGenre": "Comedy",
-"attractions": [
-"Mike Epps"
-],
-"ageRestricted": false
-},
-{
-"city": "LA",
-"id": "rZ7HnEZ1Af1470",
-"name": "Eddie Ifft",
-"date": "2026-12-18",
-"time": "21:45",
-"status": "onsale",
-"venue": "Corona Improv",
-"venueCity": "Corona",
-"state": "CA",
-"address": "2710 Lakeshore Dr",
-"lat": 33.8139578,
-"lng": -117.5096982,
-"url": "https://www.ticketweb.com/event/eddie-ifft-corona-improv-tickets/14295124",
-"priceMin": 5.0,
-"priceMax": 25.22,
-"subGenre": "Comedy",
-"attractions": [
-"Eddie Ifft"
-],
-"ageRestricted": false
-},
-{
-"city": "LA",
-"id": "vvG10Z_2LLJCVA",
-"name": "Ali Siddiq: The Custom Fit Tour",
-"date": "2026-12-18",
-"time": "22:00",
-"status": "onsale",
-"venue": "DigAlert Grove of Anaheim",
-"venueCity": "Anaheim",
-"state": "CA",
-"address": "2200 East Katella Ave.",
-"lat": 33.80303485,
-"lng": -117.88624041,
-"url": "https://www.ticketmaster.com/ali-siddiq-the-custom-fit-tour-anaheim-california-12-18-2026/event/090064F7DF98ED05",
-"priceMin": null,
-"priceMax": null,
-"subGenre": "Comedy",
-"attractions": [
-"Ali Siddiq"
+"Gabriel Iglesias"
 ],
 "ageRestricted": false
 },
@@ -14220,7 +14309,7 @@
 {
 "city": "LA",
 "id": "rZ7HnEZ1A4ekbS",
-"name": "Tonight at the Improv ft. Iliza Shlesinger, Finesse Mitchell, Oliver Polak, Saul Trujillo and more TBA",
+"name": "Tonight at the Improv ft. Iliza Shlesinger, Jeff Dye, Finesse Mitchell, Laurie Kilmartin, Oliver Polak, Saul Trujillo and more TBA",
 "date": "2026-12-23",
 "time": "20:00",
 "status": "onsale",
@@ -14236,7 +14325,9 @@
 "subGenre": "Comedy",
 "attractions": [
 "Iliza Shlesinger",
+"Jeff Dye",
 "Finesse Mitchell",
+"Laurie Kilmartin",
 "Oliver Polak"
 ],
 "ageRestricted": false
@@ -14332,7 +14423,7 @@
 {
 "city": "LA",
 "id": "vv1AaZkfkGkd5IHgD",
-"name": "Elon Gold & Friends: Merry Erev Xmas",
+"name": "Merry Erev Xmas Elon Gold and Friends with Tiffany Haddish",
 "date": "2026-12-24",
 "time": "19:00",
 "status": "onsale",
@@ -14342,12 +14433,15 @@
 "address": "3790 Wilshire Blvd.",
 "lat": 34.06141494,
 "lng": -118.30879207,
-"url": "https://www.ticketmaster.com/elon-gold-friends-merry-erev-xmas-los-angeles-california-12-24-2026/event/09006506CBA3CD7B",
+"url": "https://www.ticketmaster.com/merry-erev-xmas-elon-gold-and-los-angeles-california-12-24-2026/event/09006506CBA3CD7B",
 "priceMin": null,
 "priceMax": null,
 "subGenre": "Comedy",
 "attractions": [
-"Elon Gold"
+"Elon Gold",
+"Tiffany Haddish",
+"Dovi Neuburger",
+"Kira Soltanovich"
 ],
 "ageRestricted": false
 },
@@ -14954,7 +15048,7 @@
 {
 "city": "LA",
 "id": "rZ7HnEZ1AfC8oV",
-"name": "Tonight at the Improv ft. Nikki Glaser, Brian Monarch and Very Special Guests",
+"name": "Tonight at the Improv ft. Sebastian Maniscalco, Nikki Glaser, David Spade, Jay Leno, Brian Monarch, Julia Jasunas and more TBD",
 "date": "2026-12-29",
 "time": "19:30",
 "status": "onsale",
@@ -14965,11 +15059,14 @@
 "lat": 34.083418,
 "lng": -118.366556,
 "url": "https://www.ticketweb.com/event/tonight-at-the-improv-ft-hollywood-improv-the-main-room-tickets/14390474",
-"priceMin": 44.79,
-"priceMax": 44.79,
+"priceMin": 106.59,
+"priceMax": 106.59,
 "subGenre": "Comedy",
 "attractions": [
-"Nikki Glaser"
+"Sebastian Maniscalco",
+"Nikki Glaser",
+"David Spade",
+"Jay Leno"
 ],
 "ageRestricted": false
 },
@@ -15331,7 +15428,7 @@
 {
 "city": "LA",
 "id": "rZ7HnEZ1A47fZK",
-"name": "New Year's Eve At The Improv ft. Nikki Glaser, Iliza Shlesinger, Craig Conant and more TBA",
+"name": "New Year's Eve At The Improv ft. Nikki Glaser, Iliza Shlesinger, Frankie Quinones, Craig Conant and more TBA",
 "date": "2026-12-31",
 "time": "21:30",
 "status": "onsale",
@@ -15347,7 +15444,8 @@
 "subGenre": "Comedy",
 "attractions": [
 "Nikki Glaser",
-"Iliza Shlesinger"
+"Iliza Shlesinger",
+"Frankie Quinones"
 ],
 "ageRestricted": false
 },
@@ -15546,6 +15644,28 @@
 "subGenre": "Comedy",
 "attractions": [
 "Steve Byrne"
+],
+"ageRestricted": false
+},
+{
+"city": "LA",
+"id": "rZ7HnEZ1A47I4S",
+"name": "Sammy Obeid",
+"date": "2027-01-01",
+"time": "20:30",
+"status": "onsale",
+"venue": "Irvine Improv",
+"venueCity": "Irvine",
+"state": "CA",
+"address": "527 Spectrum Center Dr.",
+"lat": 33.652275,
+"lng": -117.744924,
+"url": "https://www.ticketweb.com/event/sammy-obeid-irvine-improv-tickets/15128573",
+"priceMin": 49.22,
+"priceMax": 119.88,
+"subGenre": "Comedy",
+"attractions": [
+"Sammy Obeid"
 ],
 "ageRestricted": false
 },
@@ -17175,6 +17295,28 @@
 "subGenre": "Comedy",
 "attractions": [
 "Dana Gould"
+],
+"ageRestricted": false
+},
+{
+"city": "LA",
+"id": "Z7r9jZ1AAe93o",
+"name": "Ben Bankas",
+"date": "2027-01-15",
+"time": "19:30",
+"status": "onsale",
+"venue": "Improv Comedy Club-Irvine",
+"venueCity": "Irvine",
+"state": "CA",
+"address": "527 Spectrum Center Dr.",
+"lat": 33.6828,
+"lng": -117.725403,
+"url": "https://www.ticketmaster.com/event/Z7r9jZ1AAe93o",
+"priceMin": null,
+"priceMax": null,
+"subGenre": "Comedy",
+"attractions": [
+"Ben Bankas"
 ],
 "ageRestricted": false
 },
@@ -20534,304 +20676,46 @@
 "ageRestricted": false
 },
 {
-"city": "LAS",
-"id": "17AYv0G651i-4nZ",
-"name": "Popovich Comedy Pet Theater",
-"date": "2026-12-18",
-"time": "14:30",
-"status": "onsale",
-"venue": "V Theater at Planet Hollywood Inside the Miracle Mile Mall",
-"venueCity": "Las Vegas",
-"state": "NV",
-"address": "3663 Las Vegas Blvd South Suite 360A",
-"lat": 36.1101115,
-"lng": -115.1708107,
-"url": "https://www.ticketmaster.com/popovich-comedy-pet-theater-las-vegas-nevada-12-18-2026/event/170064B2AC855A80",
-"priceMin": null,
-"priceMax": null,
-"subGenre": "Comedy",
-"attractions": [
-"Popovich Comedy Pet Theater"
-],
-"ageRestricted": false
-},
-{
-"city": "LAS",
-"id": "1Ad0Z_eGkSbo5tF",
-"name": "Comedy Cellar (Las Vegas)",
-"date": "2026-12-18",
+"city": "LA",
+"id": "rZ7HnEZ1AfC8O0",
+"name": "Carlos Mencia",
+"date": "2027-02-26",
 "time": "19:00",
 "status": "onsale",
-"venue": "Comedy Cellar at Rio Las Vegas",
-"venueCity": "Las Vegas",
-"state": "NV",
-"address": "3700 W Flamingo Rd",
-"lat": 36.117575,
-"lng": -115.187717,
-"url": "https://www.ticketmaster.com/comedy-cellar-las-vegas-las-vegas-nevada-12-18-2026/event/3900642CD844BA48",
-"priceMin": null,
-"priceMax": null,
+"venue": "Irvine Improv",
+"venueCity": "Irvine",
+"state": "CA",
+"address": "527 Spectrum Center Dr.",
+"lat": 33.652275,
+"lng": -117.744924,
+"url": "https://www.ticketweb.com/event/carlos-mencia-irvine-improv-tickets/14390824",
+"priceMin": 31.14,
+"priceMax": 113.8,
 "subGenre": "Comedy",
 "attractions": [
-"Comedy Cellar (Las Vegas)",
-"Mark Cohen",
-"Julio Diaz",
-"Ty Barnett",
-"James Mattern",
-"Jamie Wolf"
+"Carlos Mencia"
 ],
 "ageRestricted": false
 },
 {
-"city": "LAS",
-"id": "16d0Z_7J8G7t-Ia",
-"name": "Jessimae Peluso At Jimmy Kimmel's Comedy Club",
-"date": "2026-12-18",
-"time": "19:30",
+"city": "LA",
+"id": "rZ7HnEZ1AfC8-f",
+"name": "Carlos Mencia",
+"date": "2027-02-26",
+"time": "21:15",
 "status": "onsale",
-"venue": "Jimmy Kimmel's Comedy Club",
-"venueCity": "Las Vegas",
-"state": "NV",
-"address": "3545 S Las Vegas Blvd",
-"lat": 36.11793,
-"lng": -115.171531,
-"url": "https://www.ticketmaster.com/jessimae-peluso-at-jimmy-kimmels-comedy-las-vegas-nevada-12-18-2026/event/3900644990A61A09",
-"priceMin": null,
-"priceMax": null,
+"venue": "Irvine Improv",
+"venueCity": "Irvine",
+"state": "CA",
+"address": "527 Spectrum Center Dr.",
+"lat": 33.652275,
+"lng": -117.744924,
+"url": "https://www.ticketweb.com/event/carlos-mencia-irvine-improv-tickets/14390854",
+"priceMin": 31.14,
+"priceMax": 113.8,
 "subGenre": "Comedy",
 "attractions": [
-"Jessimae Peluso",
-"Jimmy Kimmel's Comedy Club - Las Vegas"
-],
-"ageRestricted": false
-},
-{
-"city": "LAS",
-"id": "G5ezZbgZ6vtjI",
-"name": "BGCC: Brad Garrett with Spencer James",
-"date": "2026-12-18",
-"time": "20:00",
-"status": "onsale",
-"venue": "Brad Garrett's Comedy Club",
-"venueCity": "Las Vegas",
-"state": "NV",
-"address": "3799 Las Vegas Blvd South Las Vegas",
-"lat": 36.102906,
-"lng": -115.168696,
-"url": "https://www.ticketmaster.com/bgcc-brad-garrett-with-spencer-james-las-vegas-nevada-12-18-2026/event/2E00635007069728",
-"priceMin": null,
-"priceMax": null,
-"subGenre": "Comedy",
-"attractions": [
-"Brad Garrett's Comedy Club",
-"Brad Garrett",
-"Spencer James"
-],
-"ageRestricted": false
-},
-{
-"city": "LAS",
-"id": "G5ezZ_1UmWea4",
-"name": "Steve Falcon",
-"date": "2026-12-18",
-"time": "20:00",
-"status": "onsale",
-"venue": "Underground Theater at MGM Grand",
-"venueCity": "Las Vegas",
-"state": "NV",
-"address": "3799 Las Vegas Blvd South",
-"lat": 36.10226,
-"lng": -115.167991,
-"url": "https://www.ticketmaster.com/steve-falcon-las-vegas-nevada-12-18-2026/event/2E0064ADAEF42255",
-"priceMin": null,
-"priceMax": null,
-"subGenre": "Comedy",
-"attractions": [
-"Steve Falcon"
-],
-"ageRestricted": false
-},
-{
-"city": "LAS",
-"id": "G5ezZbY9R3wxz",
-"name": "Carrot Top",
-"date": "2026-12-18",
-"time": "20:00",
-"status": "onsale",
-"venue": "Atrium Showroom at Luxor Hotel and Casino",
-"venueCity": "Las Vegas",
-"state": "NV",
-"address": "3900 Las Vegas Blvd South",
-"lat": 36.095325,
-"lng": -115.175975,
-"url": "https://www.ticketmaster.com/carrot-top-las-vegas-nevada-12-18-2026/event/2E006305EF4B28B8",
-"priceMin": null,
-"priceMax": null,
-"subGenre": "Comedy",
-"attractions": [
-"Carrot Top"
-],
-"ageRestricted": false
-},
-{
-"city": "LAS",
-"id": "1Ad0ZbzGkStmWql",
-"name": "Ruben Paul at Laugh Factory Las Vegas",
-"date": "2026-12-18",
-"time": "20:30",
-"status": "onsale",
-"venue": "Laugh Factory at Horseshoe Las Vegas",
-"venueCity": "Las Vegas",
-"state": "NV",
-"address": "3645 Las Vegas Blvd. South",
-"lat": 36.11376452,
-"lng": -115.16889906,
-"url": "https://www.ticketmaster.com/ruben-paul-at-laugh-factory-las-las-vegas-nevada-12-18-2026/event/3900638CE9BBD76B",
-"priceMin": null,
-"priceMax": null,
-"subGenre": "Comedy",
-"attractions": [
-"Laugh Factory Las Vegas",
-"Ruben Paul"
-],
-"ageRestricted": false
-},
-{
-"city": "LAS",
-"id": "17AYv0G6GGHNNF3",
-"name": "Eddie Griffin (Las Vegas)",
-"date": "2026-12-18",
-"time": "20:30",
-"status": "cancelled",
-"venue": "Saxe Theater at Planet Hollywood Inside the Miracle Mile Mall",
-"venueCity": "Las Vegas",
-"state": "NV",
-"address": "3663 Las Vegas Blvd South Suite 454A",
-"lat": 36.11012884,
-"lng": -115.1708107,
-"url": "https://www.ticketmaster.com/eddie-griffin-las-vegas-las-vegas-nevada-12-18-2026/event/170064C33C8E3212",
-"priceMin": null,
-"priceMax": null,
-"subGenre": "Comedy",
-"attractions": [
-"Eddie Griffin (Las Vegas)"
-],
-"ageRestricted": false
-},
-{
-"city": "LAS",
-"id": "17AYv0G6GKi_DkN",
-"name": "Big Black Comedy Show",
-"date": "2026-12-18",
-"time": "20:30",
-"status": "onsale",
-"venue": "V Theater at Planet Hollywood Inside the Miracle Mile Mall",
-"venueCity": "Las Vegas",
-"state": "NV",
-"address": "3663 Las Vegas Blvd South Suite 360A",
-"lat": 36.1101115,
-"lng": -115.1708107,
-"url": "https://www.ticketmaster.com/big-black-comedy-show-las-vegas-nevada-12-18-2026/event/170064C4EC67B1A3",
-"priceMin": null,
-"priceMax": null,
-"subGenre": "Comedy",
-"attractions": [
-"Big Black Comedy Show"
-],
-"ageRestricted": false
-},
-{
-"city": "LAS",
-"id": "16d0Z_7J8G7n-I5",
-"name": "Jessimae Peluso At Jimmy Kimmel's Comedy Club",
-"date": "2026-12-18",
-"time": "21:30",
-"status": "onsale",
-"venue": "Jimmy Kimmel's Comedy Club",
-"venueCity": "Las Vegas",
-"state": "NV",
-"address": "3545 S Las Vegas Blvd",
-"lat": 36.11793,
-"lng": -115.171531,
-"url": "https://www.ticketmaster.com/jessimae-peluso-at-jimmy-kimmels-comedy-las-vegas-nevada-12-18-2026/event/3900644990AA1A0B",
-"priceMin": null,
-"priceMax": null,
-"subGenre": "Comedy",
-"attractions": [
-"Jessimae Peluso",
-"Jimmy Kimmel's Comedy Club - Las Vegas"
-],
-"ageRestricted": false
-},
-{
-"city": "LAS",
-"id": "1Ad0Z_eGkSb3ht5",
-"name": "Comedy Cellar (Las Vegas)",
-"date": "2026-12-18",
-"time": "21:30",
-"status": "onsale",
-"venue": "Comedy Cellar at Rio Las Vegas",
-"venueCity": "Las Vegas",
-"state": "NV",
-"address": "3700 W Flamingo Rd",
-"lat": 36.117575,
-"lng": -115.187717,
-"url": "https://www.ticketmaster.com/comedy-cellar-las-vegas-las-vegas-nevada-12-18-2026/event/3900642CD849BA4B",
-"priceMin": null,
-"priceMax": null,
-"subGenre": "Comedy",
-"attractions": [
-"Comedy Cellar (Las Vegas)",
-"Mark Cohen",
-"Julio Diaz",
-"Ty Barnett",
-"James Mattern",
-"Jamie Wolf"
-],
-"ageRestricted": false
-},
-{
-"city": "LAS",
-"id": "G5ezZ_1UmX3a9",
-"name": "Steve Falcon",
-"date": "2026-12-18",
-"time": "21:30",
-"status": "onsale",
-"venue": "Underground Theater at MGM Grand",
-"venueCity": "Las Vegas",
-"state": "NV",
-"address": "3799 Las Vegas Blvd South",
-"lat": 36.10226,
-"lng": -115.167991,
-"url": "https://www.ticketmaster.com/steve-falcon-las-vegas-nevada-12-18-2026/event/2E0064ADAEF92257",
-"priceMin": null,
-"priceMax": null,
-"subGenre": "Comedy",
-"attractions": [
-"Steve Falcon"
-],
-"ageRestricted": false
-},
-{
-"city": "LAS",
-"id": "1Ad0ZbzGkStYuqc",
-"name": "Ruben Paul at Laugh Factory Las Vegas",
-"date": "2026-12-18",
-"time": "22:30",
-"status": "onsale",
-"venue": "Laugh Factory at Horseshoe Las Vegas",
-"venueCity": "Las Vegas",
-"state": "NV",
-"address": "3645 Las Vegas Blvd. South",
-"lat": 36.11376452,
-"lng": -115.16889906,
-"url": "https://www.ticketmaster.com/ruben-paul-at-laugh-factory-las-las-vegas-nevada-12-18-2026/event/3900638CE9C0D76D",
-"priceMin": null,
-"priceMax": null,
-"subGenre": "Comedy",
-"attractions": [
-"Laugh Factory Las Vegas",
-"Ruben Paul"
+"Carlos Mencia"
 ],
 "ageRestricted": false
 },
@@ -24518,6 +24402,50 @@
 },
 {
 "city": "LAS",
+"id": "1A9ZkpoGkegtlAd",
+"name": "Popovich Comedy Pet Theater",
+"date": "2027-01-01",
+"time": "14:30",
+"status": "onsale",
+"venue": "V Theater at Planet Hollywood Inside the Miracle Mile Mall",
+"venueCity": "Las Vegas",
+"state": "NV",
+"address": "3663 Las Vegas Blvd South Suite 360A",
+"lat": 36.1101115,
+"lng": -115.1708107,
+"url": "https://www.ticketmaster.com/popovich-comedy-pet-theater-las-vegas-nevada-01-01-2027/event/17006591B5A6B143",
+"priceMin": null,
+"priceMax": null,
+"subGenre": "Comedy",
+"attractions": [
+"Popovich Comedy Pet Theater"
+],
+"ageRestricted": false
+},
+{
+"city": "LAS",
+"id": "1A9ZkpoGkegilAK",
+"name": "Popovich Comedy Pet Theater",
+"date": "2027-01-01",
+"time": "16:00",
+"status": "onsale",
+"venue": "V Theater at Planet Hollywood Inside the Miracle Mile Mall",
+"venueCity": "Las Vegas",
+"state": "NV",
+"address": "3663 Las Vegas Blvd South Suite 360A",
+"lat": 36.1101115,
+"lng": -115.1708107,
+"url": "https://www.ticketmaster.com/popovich-comedy-pet-theater-las-vegas-nevada-01-01-2027/event/17006591B5B2B153",
+"priceMin": null,
+"priceMax": null,
+"subGenre": "Comedy",
+"attractions": [
+"Popovich Comedy Pet Theater"
+],
+"ageRestricted": false
+},
+{
+"city": "LAS",
 "id": "1Ad0Z_4GkBlz1SH",
 "name": "Alonzo Bodden",
 "date": "2027-01-01",
@@ -24774,6 +24702,50 @@
 "attractions": [
 "Laugh Factory Las Vegas",
 "Butch Bradley"
+],
+"ageRestricted": false
+},
+{
+"city": "LAS",
+"id": "1A9ZkpoGkeglhAC",
+"name": "Popovich Comedy Pet Theater",
+"date": "2027-01-02",
+"time": "14:30",
+"status": "onsale",
+"venue": "V Theater at Planet Hollywood Inside the Miracle Mile Mall",
+"venueCity": "Las Vegas",
+"state": "NV",
+"address": "3663 Las Vegas Blvd South Suite 360A",
+"lat": 36.1101115,
+"lng": -115.1708107,
+"url": "https://www.ticketmaster.com/popovich-comedy-pet-theater-las-vegas-nevada-01-02-2027/event/17006591B5ADB14E",
+"priceMin": null,
+"priceMax": null,
+"subGenre": "Comedy",
+"attractions": [
+"Popovich Comedy Pet Theater"
+],
+"ageRestricted": false
+},
+{
+"city": "LAS",
+"id": "1A9ZkpoGkegm5AQ",
+"name": "Popovich Comedy Pet Theater",
+"date": "2027-01-02",
+"time": "16:00",
+"status": "onsale",
+"venue": "V Theater at Planet Hollywood Inside the Miracle Mile Mall",
+"venueCity": "Las Vegas",
+"state": "NV",
+"address": "3663 Las Vegas Blvd South Suite 360A",
+"lat": 36.1101115,
+"lng": -115.1708107,
+"url": "https://www.ticketmaster.com/popovich-comedy-pet-theater-las-vegas-nevada-01-02-2027/event/17006591B5B8B15A",
+"priceMin": null,
+"priceMax": null,
+"subGenre": "Comedy",
+"attractions": [
+"Popovich Comedy Pet Theater"
 ],
 "ageRestricted": false
 },
@@ -25079,6 +25051,50 @@
 "attractions": [
 "Laugh Factory Las Vegas",
 "Butch Bradley"
+],
+"ageRestricted": false
+},
+{
+"city": "LAS",
+"id": "1A9ZkpoGkegzDkQ",
+"name": "Popovich Comedy Pet Theater",
+"date": "2027-01-03",
+"time": "14:30",
+"status": "onsale",
+"venue": "V Theater at Planet Hollywood Inside the Miracle Mile Mall",
+"venueCity": "Las Vegas",
+"state": "NV",
+"address": "3663 Las Vegas Blvd South Suite 360A",
+"lat": 36.1101115,
+"lng": -115.1708107,
+"url": "https://www.ticketmaster.com/popovich-comedy-pet-theater-las-vegas-nevada-01-03-2027/event/17006591B5E3B19A",
+"priceMin": null,
+"priceMax": null,
+"subGenre": "Comedy",
+"attractions": [
+"Popovich Comedy Pet Theater"
+],
+"ageRestricted": false
+},
+{
+"city": "LAS",
+"id": "1A9ZkpoGkeS51gz",
+"name": "Popovich Comedy Pet Theater",
+"date": "2027-01-03",
+"time": "16:00",
+"status": "onsale",
+"venue": "V Theater at Planet Hollywood Inside the Miracle Mile Mall",
+"venueCity": "Las Vegas",
+"state": "NV",
+"address": "3663 Las Vegas Blvd South Suite 360A",
+"lat": 36.1101115,
+"lng": -115.1708107,
+"url": "https://www.ticketmaster.com/popovich-comedy-pet-theater-las-vegas-nevada-01-03-2027/event/17006591B32CAD78",
+"priceMin": null,
+"priceMax": null,
+"subGenre": "Comedy",
+"attractions": [
+"Popovich Comedy Pet Theater"
 ],
 "ageRestricted": false
 },
@@ -25441,6 +25457,28 @@
 },
 {
 "city": "LAS",
+"id": "1A9ZkpoGkd9Vmfq",
+"name": "Eddie Griffin (Las Vegas)",
+"date": "2027-01-04",
+"time": "20:30",
+"status": "onsale",
+"venue": "Saxe Theater at Planet Hollywood Inside the Miracle Mile Mall",
+"venueCity": "Las Vegas",
+"state": "NV",
+"address": "3663 Las Vegas Blvd South Suite 454A",
+"lat": 36.11012884,
+"lng": -115.1708107,
+"url": "https://www.ticketmaster.com/eddie-griffin-las-vegas-las-vegas-nevada-01-04-2027/event/17006591D7D2E51D",
+"priceMin": null,
+"priceMax": null,
+"subGenre": "Comedy",
+"attractions": [
+"Eddie Griffin (Las Vegas)"
+],
+"ageRestricted": false
+},
+{
+"city": "LAS",
 "id": "1AyZk4VGken4fKF",
 "name": "Loni Love At Jimmy Kimmel's Comedy Club",
 "date": "2027-01-04",
@@ -25605,6 +25643,28 @@
 "attractions": [
 "Laugh Factory Las Vegas",
 "Greg Morton"
+],
+"ageRestricted": false
+},
+{
+"city": "LAS",
+"id": "1A9ZkpoGkd9UCfR",
+"name": "Eddie Griffin (Las Vegas)",
+"date": "2027-01-05",
+"time": "20:30",
+"status": "onsale",
+"venue": "Saxe Theater at Planet Hollywood Inside the Miracle Mile Mall",
+"venueCity": "Las Vegas",
+"state": "NV",
+"address": "3663 Las Vegas Blvd South Suite 454A",
+"lat": 36.11012884,
+"lng": -115.1708107,
+"url": "https://www.ticketmaster.com/eddie-griffin-las-vegas-las-vegas-nevada-01-05-2027/event/17006591D7D8E52F",
+"priceMin": null,
+"priceMax": null,
+"subGenre": "Comedy",
+"attractions": [
+"Eddie Griffin (Las Vegas)"
 ],
 "ageRestricted": false
 },
@@ -25795,6 +25855,28 @@
 "attractions": [
 "Laugh Factory Las Vegas",
 "Greg Morton"
+],
+"ageRestricted": false
+},
+{
+"city": "LAS",
+"id": "1A9ZkpoGkd9MrfU",
+"name": "Eddie Griffin (Las Vegas)",
+"date": "2027-01-06",
+"time": "20:30",
+"status": "onsale",
+"venue": "Saxe Theater at Planet Hollywood Inside the Miracle Mile Mall",
+"venueCity": "Las Vegas",
+"state": "NV",
+"address": "3663 Las Vegas Blvd South Suite 454A",
+"lat": 36.11012884,
+"lng": -115.1708107,
+"url": "https://www.ticketmaster.com/eddie-griffin-las-vegas-las-vegas-nevada-01-06-2027/event/17006591D7DDE536",
+"priceMin": null,
+"priceMax": null,
+"subGenre": "Comedy",
+"attractions": [
+"Eddie Griffin (Las Vegas)"
 ],
 "ageRestricted": false
 },
@@ -26064,6 +26146,28 @@
 },
 {
 "city": "LAS",
+"id": "1A9ZkpoGkeSGQUe",
+"name": "Popovich Comedy Pet Theater",
+"date": "2027-01-08",
+"time": "14:30",
+"status": "onsale",
+"venue": "V Theater at Planet Hollywood Inside the Miracle Mile Mall",
+"venueCity": "Las Vegas",
+"state": "NV",
+"address": "3663 Las Vegas Blvd South Suite 360A",
+"lat": 36.1101115,
+"lng": -115.1708107,
+"url": "https://www.ticketmaster.com/popovich-comedy-pet-theater-las-vegas-nevada-01-08-2027/event/17006591B331AD82",
+"priceMin": null,
+"priceMax": null,
+"subGenre": "Comedy",
+"attractions": [
+"Popovich Comedy Pet Theater"
+],
+"ageRestricted": false
+},
+{
+"city": "LAS",
 "id": "1Ad0Z_4GkBi5BVs",
 "name": "Comedy Cellar (Las Vegas)",
 "date": "2027-01-08",
@@ -26256,6 +26360,28 @@
 },
 {
 "city": "LAS",
+"id": "1A9ZkpoGkeSCBU8",
+"name": "Popovich Comedy Pet Theater",
+"date": "2027-01-09",
+"time": "14:30",
+"status": "onsale",
+"venue": "V Theater at Planet Hollywood Inside the Miracle Mile Mall",
+"venueCity": "Las Vegas",
+"state": "NV",
+"address": "3663 Las Vegas Blvd South Suite 360A",
+"lat": 36.1101115,
+"lng": -115.1708107,
+"url": "https://www.ticketmaster.com/popovich-comedy-pet-theater-las-vegas-nevada-01-09-2027/event/17006591B33BAD90",
+"priceMin": null,
+"priceMax": null,
+"subGenre": "Comedy",
+"attractions": [
+"Popovich Comedy Pet Theater"
+],
+"ageRestricted": false
+},
+{
+"city": "LAS",
 "id": "1Ad0Z_4GkBiCQVB",
 "name": "Comedy Cellar (Las Vegas)",
 "date": "2027-01-09",
@@ -26443,6 +26569,28 @@
 "attractions": [
 "Laugh Factory Las Vegas",
 "Greg Morton"
+],
+"ageRestricted": false
+},
+{
+"city": "LAS",
+"id": "1A9ZkpoGkeS81U4",
+"name": "Popovich Comedy Pet Theater",
+"date": "2027-01-10",
+"time": "14:30",
+"status": "onsale",
+"venue": "V Theater at Planet Hollywood Inside the Miracle Mile Mall",
+"venueCity": "Las Vegas",
+"state": "NV",
+"address": "3663 Las Vegas Blvd South Suite 360A",
+"lat": 36.1101115,
+"lng": -115.1708107,
+"url": "https://www.ticketmaster.com/popovich-comedy-pet-theater-las-vegas-nevada-01-10-2027/event/17006591B340AD95",
+"priceMin": null,
+"priceMax": null,
+"subGenre": "Comedy",
+"attractions": [
+"Popovich Comedy Pet Theater"
 ],
 "ageRestricted": false
 },
@@ -26781,6 +26929,28 @@
 },
 {
 "city": "LAS",
+"id": "1A9ZkpoGkd9zX41",
+"name": "Eddie Griffin (Las Vegas)",
+"date": "2027-01-11",
+"time": "20:30",
+"status": "onsale",
+"venue": "Saxe Theater at Planet Hollywood Inside the Miracle Mile Mall",
+"venueCity": "Las Vegas",
+"state": "NV",
+"address": "3663 Las Vegas Blvd South Suite 454A",
+"lat": 36.11012884,
+"lng": -115.1708107,
+"url": "https://www.ticketmaster.com/eddie-griffin-las-vegas-las-vegas-nevada-01-11-2027/event/17006591D7E3E54A",
+"priceMin": null,
+"priceMax": null,
+"subGenre": "Comedy",
+"attractions": [
+"Eddie Griffin (Las Vegas)"
+],
+"ageRestricted": false
+},
+{
+"city": "LAS",
 "id": "1AyZk4VGkenb7K3",
 "name": "Loni Love At Jimmy Kimmel's Comedy Club",
 "date": "2027-01-11",
@@ -26826,6 +26996,28 @@
 "Jaye Devan",
 "Kathleen Dunbar",
 "Mark Cohen"
+],
+"ageRestricted": false
+},
+{
+"city": "LAS",
+"id": "1A9ZkpoGkeSonUx",
+"name": "Popovich Comedy Pet Theater",
+"date": "2027-01-12",
+"time": "14:30",
+"status": "onsale",
+"venue": "V Theater at Planet Hollywood Inside the Miracle Mile Mall",
+"venueCity": "Las Vegas",
+"state": "NV",
+"address": "3663 Las Vegas Blvd South Suite 360A",
+"lat": 36.1101115,
+"lng": -115.1708107,
+"url": "https://www.ticketmaster.com/popovich-comedy-pet-theater-las-vegas-nevada-01-12-2027/event/17006591B346ADA2",
+"priceMin": null,
+"priceMax": null,
+"subGenre": "Comedy",
+"attractions": [
+"Popovich Comedy Pet Theater"
 ],
 "ageRestricted": false
 },
@@ -26944,6 +27136,28 @@
 "subGenre": "Comedy",
 "attractions": [
 "Laugh Factory Las Vegas"
+],
+"ageRestricted": false
+},
+{
+"city": "LAS",
+"id": "1A9ZkpoGkd9Br4x",
+"name": "Eddie Griffin (Las Vegas)",
+"date": "2027-01-12",
+"time": "20:30",
+"status": "onsale",
+"venue": "Saxe Theater at Planet Hollywood Inside the Miracle Mile Mall",
+"venueCity": "Las Vegas",
+"state": "NV",
+"address": "3663 Las Vegas Blvd South Suite 454A",
+"lat": 36.11012884,
+"lng": -115.1708107,
+"url": "https://www.ticketmaster.com/eddie-griffin-las-vegas-las-vegas-nevada-01-12-2027/event/17006591D7E9E562",
+"priceMin": null,
+"priceMax": null,
+"subGenre": "Comedy",
+"attractions": [
+"Eddie Griffin (Las Vegas)"
 ],
 "ageRestricted": false
 },
@@ -27134,6 +27348,28 @@
 "subGenre": "Comedy",
 "attractions": [
 "Laugh Factory Las Vegas"
+],
+"ageRestricted": false
+},
+{
+"city": "LAS",
+"id": "1A9ZkpoGkd9DmpA",
+"name": "Eddie Griffin (Las Vegas)",
+"date": "2027-01-13",
+"time": "20:30",
+"status": "onsale",
+"venue": "Saxe Theater at Planet Hollywood Inside the Miracle Mile Mall",
+"venueCity": "Las Vegas",
+"state": "NV",
+"address": "3663 Las Vegas Blvd South Suite 454A",
+"lat": 36.11012884,
+"lng": -115.1708107,
+"url": "https://www.ticketmaster.com/eddie-griffin-las-vegas-las-vegas-nevada-01-13-2027/event/17006591D7EEE585",
+"priceMin": null,
+"priceMax": null,
+"subGenre": "Comedy",
+"attractions": [
+"Eddie Griffin (Las Vegas)"
 ],
 "ageRestricted": false
 },
@@ -27424,6 +27660,28 @@
 },
 {
 "city": "LAS",
+"id": "1A9ZkpoGkeS3BUc",
+"name": "Popovich Comedy Pet Theater",
+"date": "2027-01-15",
+"time": "14:30",
+"status": "onsale",
+"venue": "V Theater at Planet Hollywood Inside the Miracle Mile Mall",
+"venueCity": "Las Vegas",
+"state": "NV",
+"address": "3663 Las Vegas Blvd South Suite 360A",
+"lat": 36.1101115,
+"lng": -115.1708107,
+"url": "https://www.ticketmaster.com/popovich-comedy-pet-theater-las-vegas-nevada-01-15-2027/event/17006591B34BADAD",
+"priceMin": null,
+"priceMax": null,
+"subGenre": "Comedy",
+"attractions": [
+"Popovich Comedy Pet Theater"
+],
+"ageRestricted": false
+},
+{
+"city": "LAS",
 "id": "1Ad0Z_4GkBirQUh",
 "name": "Adam Hunter",
 "date": "2027-01-15",
@@ -27675,6 +27933,28 @@
 "subGenre": "Comedy",
 "attractions": [
 "Laugh Factory Las Vegas"
+],
+"ageRestricted": false
+},
+{
+"city": "LAS",
+"id": "1A9ZkpoGkeSf1Uz",
+"name": "Popovich Comedy Pet Theater",
+"date": "2027-01-16",
+"time": "14:30",
+"status": "onsale",
+"venue": "V Theater at Planet Hollywood Inside the Miracle Mile Mall",
+"venueCity": "Las Vegas",
+"state": "NV",
+"address": "3663 Las Vegas Blvd South Suite 360A",
+"lat": 36.1101115,
+"lng": -115.1708107,
+"url": "https://www.ticketmaster.com/popovich-comedy-pet-theater-las-vegas-nevada-01-16-2027/event/17006591B350ADB8",
+"priceMin": null,
+"priceMax": null,
+"subGenre": "Comedy",
+"attractions": [
+"Popovich Comedy Pet Theater"
 ],
 "ageRestricted": false
 },
@@ -27953,6 +28233,28 @@
 "subGenre": "Comedy",
 "attractions": [
 "Laugh Factory Las Vegas"
+],
+"ageRestricted": false
+},
+{
+"city": "LAS",
+"id": "1A9ZkpoGkeS4QMe",
+"name": "Popovich Comedy Pet Theater",
+"date": "2027-01-17",
+"time": "14:30",
+"status": "onsale",
+"venue": "V Theater at Planet Hollywood Inside the Miracle Mile Mall",
+"venueCity": "Las Vegas",
+"state": "NV",
+"address": "3663 Las Vegas Blvd South Suite 360A",
+"lat": 36.1101115,
+"lng": -115.1708107,
+"url": "https://www.ticketmaster.com/popovich-comedy-pet-theater-las-vegas-nevada-01-17-2027/event/17006591B355ADC2",
+"priceMin": null,
+"priceMax": null,
+"subGenre": "Comedy",
+"attractions": [
+"Popovich Comedy Pet Theater"
 ],
 "ageRestricted": false
 },
@@ -28354,6 +28656,28 @@
 },
 {
 "city": "LAS",
+"id": "1A9ZkpoGkd9HXpq",
+"name": "Eddie Griffin (Las Vegas)",
+"date": "2027-01-18",
+"time": "20:30",
+"status": "onsale",
+"venue": "Saxe Theater at Planet Hollywood Inside the Miracle Mile Mall",
+"venueCity": "Las Vegas",
+"state": "NV",
+"address": "3663 Las Vegas Blvd South Suite 454A",
+"lat": 36.11012884,
+"lng": -115.1708107,
+"url": "https://www.ticketmaster.com/eddie-griffin-las-vegas-las-vegas-nevada-01-18-2027/event/17006591D7F3E59D",
+"priceMin": null,
+"priceMax": null,
+"subGenre": "Comedy",
+"attractions": [
+"Eddie Griffin (Las Vegas)"
+],
+"ageRestricted": false
+},
+{
+"city": "LAS",
 "id": "1AyZk4VGkenQVKh",
 "name": "Loni Love At Jimmy Kimmel's Comedy Club",
 "date": "2027-01-18",
@@ -28421,6 +28745,28 @@
 "subGenre": "Comedy",
 "attractions": [
 "Steve Falcon"
+],
+"ageRestricted": false
+},
+{
+"city": "LAS",
+"id": "1A9ZkpoGkeSpnM2",
+"name": "Popovich Comedy Pet Theater",
+"date": "2027-01-19",
+"time": "14:30",
+"status": "onsale",
+"venue": "V Theater at Planet Hollywood Inside the Miracle Mile Mall",
+"venueCity": "Las Vegas",
+"state": "NV",
+"address": "3663 Las Vegas Blvd South Suite 360A",
+"lat": 36.1101115,
+"lng": -115.1708107,
+"url": "https://www.ticketmaster.com/popovich-comedy-pet-theater-las-vegas-nevada-01-19-2027/event/17006591B35AADCF",
+"priceMin": null,
+"priceMax": null,
+"subGenre": "Comedy",
+"attractions": [
+"Popovich Comedy Pet Theater"
 ],
 "ageRestricted": false
 },
@@ -28583,6 +28929,28 @@
 "subGenre": "Comedy",
 "attractions": [
 "Laugh Factory Las Vegas"
+],
+"ageRestricted": false
+},
+{
+"city": "LAS",
+"id": "1A9ZkpoGkd9XrpV",
+"name": "Eddie Griffin (Las Vegas)",
+"date": "2027-01-19",
+"time": "20:30",
+"status": "onsale",
+"venue": "Saxe Theater at Planet Hollywood Inside the Miracle Mile Mall",
+"venueCity": "Las Vegas",
+"state": "NV",
+"address": "3663 Las Vegas Blvd South Suite 454A",
+"lat": 36.11012884,
+"lng": -115.1708107,
+"url": "https://www.ticketmaster.com/eddie-griffin-las-vegas-las-vegas-nevada-01-19-2027/event/17006591D7F9E5B4",
+"priceMin": null,
+"priceMax": null,
+"subGenre": "Comedy",
+"attractions": [
+"Eddie Griffin (Las Vegas)"
 ],
 "ageRestricted": false
 },
@@ -28794,6 +29162,28 @@
 "subGenre": "Comedy",
 "attractions": [
 "Laugh Factory Las Vegas"
+],
+"ageRestricted": false
+},
+{
+"city": "LAS",
+"id": "1A9ZkpoGkd9TmpW",
+"name": "Eddie Griffin (Las Vegas)",
+"date": "2027-01-20",
+"time": "20:30",
+"status": "onsale",
+"venue": "Saxe Theater at Planet Hollywood Inside the Miracle Mile Mall",
+"venueCity": "Las Vegas",
+"state": "NV",
+"address": "3663 Las Vegas Blvd South Suite 454A",
+"lat": 36.11012884,
+"lng": -115.1708107,
+"url": "https://www.ticketmaster.com/eddie-griffin-las-vegas-las-vegas-nevada-01-20-2027/event/17006591D7FEE5BD",
+"priceMin": null,
+"priceMax": null,
+"subGenre": "Comedy",
+"attractions": [
+"Eddie Griffin (Las Vegas)"
 ],
 "ageRestricted": false
 },
@@ -29127,6 +29517,28 @@
 },
 {
 "city": "LAS",
+"id": "1A9ZkpoGkeS9BMK",
+"name": "Popovich Comedy Pet Theater",
+"date": "2027-01-22",
+"time": "14:30",
+"status": "onsale",
+"venue": "V Theater at Planet Hollywood Inside the Miracle Mile Mall",
+"venueCity": "Las Vegas",
+"state": "NV",
+"address": "3663 Las Vegas Blvd South Suite 360A",
+"lat": 36.1101115,
+"lng": -115.1708107,
+"url": "https://www.ticketmaster.com/popovich-comedy-pet-theater-las-vegas-nevada-01-22-2027/event/17006591B35FADD3",
+"priceMin": null,
+"priceMax": null,
+"subGenre": "Comedy",
+"attractions": [
+"Popovich Comedy Pet Theater"
+],
+"ageRestricted": false
+},
+{
+"city": "LAS",
 "id": "1Ad0Z_4GkBiYQMu",
 "name": "Comedy Cellar (Las Vegas)",
 "date": "2027-01-22",
@@ -29380,6 +29792,28 @@
 },
 {
 "city": "LAS",
+"id": "1A9ZkpoGkdbvC9K",
+"name": "Eddie Griffin (Las Vegas)",
+"date": "2027-01-22",
+"time": "20:30",
+"status": "onsale",
+"venue": "Saxe Theater at Planet Hollywood Inside the Miracle Mile Mall",
+"venueCity": "Las Vegas",
+"state": "NV",
+"address": "3663 Las Vegas Blvd South Suite 454A",
+"lat": 36.11012884,
+"lng": -115.1708107,
+"url": "https://www.ticketmaster.com/eddie-griffin-las-vegas-las-vegas-nevada-01-22-2027/event/17006591D804E5D3",
+"priceMin": null,
+"priceMax": null,
+"subGenre": "Comedy",
+"attractions": [
+"Eddie Griffin (Las Vegas)"
+],
+"ageRestricted": false
+},
+{
+"city": "LAS",
 "id": "16d0Z_4uaG7tYIz",
 "name": "Cactus Tate At Jimmy Kimmel's Comedy Club",
 "date": "2027-01-22",
@@ -29469,6 +29903,28 @@
 "subGenre": "Comedy",
 "attractions": [
 "Laugh Factory Las Vegas"
+],
+"ageRestricted": false
+},
+{
+"city": "LAS",
+"id": "1A9ZkpoGkeS_QM0",
+"name": "Popovich Comedy Pet Theater",
+"date": "2027-01-23",
+"time": "14:30",
+"status": "onsale",
+"venue": "V Theater at Planet Hollywood Inside the Miracle Mile Mall",
+"venueCity": "Las Vegas",
+"state": "NV",
+"address": "3663 Las Vegas Blvd South Suite 360A",
+"lat": 36.1101115,
+"lng": -115.1708107,
+"url": "https://www.ticketmaster.com/popovich-comedy-pet-theater-las-vegas-nevada-01-23-2027/event/17006591B365ADE4",
+"priceMin": null,
+"priceMax": null,
+"subGenre": "Comedy",
+"attractions": [
+"Popovich Comedy Pet Theater"
 ],
 "ageRestricted": false
 },
@@ -29771,6 +30227,28 @@
 },
 {
 "city": "LAS",
+"id": "1A9ZkpoGkdbem9x",
+"name": "Eddie Griffin (Las Vegas)",
+"date": "2027-01-23",
+"time": "20:30",
+"status": "onsale",
+"venue": "Saxe Theater at Planet Hollywood Inside the Miracle Mile Mall",
+"venueCity": "Las Vegas",
+"state": "NV",
+"address": "3663 Las Vegas Blvd South Suite 454A",
+"lat": 36.11012884,
+"lng": -115.1708107,
+"url": "https://www.ticketmaster.com/eddie-griffin-las-vegas-las-vegas-nevada-01-23-2027/event/17006591D80AE5E2",
+"priceMin": null,
+"priceMax": null,
+"subGenre": "Comedy",
+"attractions": [
+"Eddie Griffin (Las Vegas)"
+],
+"ageRestricted": false
+},
+{
+"city": "LAS",
 "id": "16d0Z_4uaG7i8IH",
 "name": "Cactus Tate At Jimmy Kimmel's Comedy Club",
 "date": "2027-01-23",
@@ -29860,6 +30338,28 @@
 "subGenre": "Comedy",
 "attractions": [
 "Nate Bargatze"
+],
+"ageRestricted": false
+},
+{
+"city": "LAS",
+"id": "1A9ZkpoGkeSQnMV",
+"name": "Popovich Comedy Pet Theater",
+"date": "2027-01-24",
+"time": "14:30",
+"status": "onsale",
+"venue": "V Theater at Planet Hollywood Inside the Miracle Mile Mall",
+"venueCity": "Las Vegas",
+"state": "NV",
+"address": "3663 Las Vegas Blvd South Suite 360A",
+"lat": 36.1101115,
+"lng": -115.1708107,
+"url": "https://www.ticketmaster.com/popovich-comedy-pet-theater-las-vegas-nevada-01-24-2027/event/17006591B36AADF4",
+"priceMin": null,
+"priceMax": null,
+"subGenre": "Comedy",
+"attractions": [
+"Popovich Comedy Pet Theater"
 ],
 "ageRestricted": false
 },
@@ -30241,6 +30741,28 @@
 },
 {
 "city": "LAS",
+"id": "1A9ZkpoGkdbdX9i",
+"name": "Eddie Griffin (Las Vegas)",
+"date": "2027-01-25",
+"time": "20:30",
+"status": "onsale",
+"venue": "Saxe Theater at Planet Hollywood Inside the Miracle Mile Mall",
+"venueCity": "Las Vegas",
+"state": "NV",
+"address": "3663 Las Vegas Blvd South Suite 454A",
+"lat": 36.11012884,
+"lng": -115.1708107,
+"url": "https://www.ticketmaster.com/eddie-griffin-las-vegas-las-vegas-nevada-01-25-2027/event/17006591D80FE5EC",
+"priceMin": null,
+"priceMax": null,
+"subGenre": "Comedy",
+"attractions": [
+"Eddie Griffin (Las Vegas)"
+],
+"ageRestricted": false
+},
+{
+"city": "LAS",
 "id": "1AyZk4VGkenr7KJ",
 "name": "Loni Love At Jimmy Kimmel's Comedy Club",
 "date": "2027-01-25",
@@ -30286,6 +30808,28 @@
 "Mark Cohen",
 "Nick Griffin",
 "Peter Revello"
+],
+"ageRestricted": false
+},
+{
+"city": "LAS",
+"id": "1A9ZkpoGkeShBzv",
+"name": "Popovich Comedy Pet Theater",
+"date": "2027-01-26",
+"time": "14:30",
+"status": "onsale",
+"venue": "V Theater at Planet Hollywood Inside the Miracle Mile Mall",
+"venueCity": "Las Vegas",
+"state": "NV",
+"address": "3663 Las Vegas Blvd South Suite 360A",
+"lat": 36.1101115,
+"lng": -115.1708107,
+"url": "https://www.ticketmaster.com/popovich-comedy-pet-theater-las-vegas-nevada-01-26-2027/event/17006591B36FAE01",
+"priceMin": null,
+"priceMax": null,
+"subGenre": "Comedy",
+"attractions": [
+"Popovich Comedy Pet Theater"
 ],
 "ageRestricted": false
 },
@@ -30427,6 +30971,28 @@
 "attractions": [
 "Laugh Factory Las Vegas",
 "Trixx"
+],
+"ageRestricted": false
+},
+{
+"city": "LAS",
+"id": "1A9ZkpoGkdbACbL",
+"name": "Eddie Griffin (Las Vegas)",
+"date": "2027-01-26",
+"time": "20:30",
+"status": "onsale",
+"venue": "Saxe Theater at Planet Hollywood Inside the Miracle Mile Mall",
+"venueCity": "Las Vegas",
+"state": "NV",
+"address": "3663 Las Vegas Blvd South Suite 454A",
+"lat": 36.11012884,
+"lng": -115.1708107,
+"url": "https://www.ticketmaster.com/eddie-griffin-las-vegas-las-vegas-nevada-01-26-2027/event/17006591D814E61F",
+"priceMin": null,
+"priceMax": null,
+"subGenre": "Comedy",
+"attractions": [
+"Eddie Griffin (Las Vegas)"
 ],
 "ageRestricted": false
 },
@@ -30618,6 +31184,28 @@
 "attractions": [
 "Laugh Factory Las Vegas",
 "Trixx"
+],
+"ageRestricted": false
+},
+{
+"city": "LAS",
+"id": "1A9ZkpoGkdbkmbY",
+"name": "Eddie Griffin (Las Vegas)",
+"date": "2027-01-27",
+"time": "20:30",
+"status": "onsale",
+"venue": "Saxe Theater at Planet Hollywood Inside the Miracle Mile Mall",
+"venueCity": "Las Vegas",
+"state": "NV",
+"address": "3663 Las Vegas Blvd South Suite 454A",
+"lat": 36.11012884,
+"lng": -115.1708107,
+"url": "https://www.ticketmaster.com/eddie-griffin-las-vegas-las-vegas-nevada-01-27-2027/event/17006591D81AE630",
+"priceMin": null,
+"priceMax": null,
+"subGenre": "Comedy",
+"attractions": [
+"Eddie Griffin (Las Vegas)"
 ],
 "ageRestricted": false
 },
@@ -30909,6 +31497,28 @@
 },
 {
 "city": "LAS",
+"id": "1A9ZkpoGkeSq1za",
+"name": "Popovich Comedy Pet Theater",
+"date": "2027-01-29",
+"time": "14:30",
+"status": "onsale",
+"venue": "V Theater at Planet Hollywood Inside the Miracle Mile Mall",
+"venueCity": "Las Vegas",
+"state": "NV",
+"address": "3663 Las Vegas Blvd South Suite 360A",
+"lat": 36.1101115,
+"lng": -115.1708107,
+"url": "https://www.ticketmaster.com/popovich-comedy-pet-theater-las-vegas-nevada-01-29-2027/event/17006591B374AE09",
+"priceMin": null,
+"priceMax": null,
+"subGenre": "Comedy",
+"attractions": [
+"Popovich Comedy Pet Theater"
+],
+"ageRestricted": false
+},
+{
+"city": "LAS",
 "id": "1Ad0Z_4GkBce5vW",
 "name": "Chloe Hilliard",
 "date": "2027-01-29",
@@ -31095,6 +31705,28 @@
 },
 {
 "city": "LAS",
+"id": "1A9ZkpoGkdb6X_Z",
+"name": "Eddie Griffin (Las Vegas)",
+"date": "2027-01-29",
+"time": "20:30",
+"status": "onsale",
+"venue": "Saxe Theater at Planet Hollywood Inside the Miracle Mile Mall",
+"venueCity": "Las Vegas",
+"state": "NV",
+"address": "3663 Las Vegas Blvd South Suite 454A",
+"lat": 36.11012884,
+"lng": -115.1708107,
+"url": "https://www.ticketmaster.com/eddie-griffin-las-vegas-las-vegas-nevada-01-29-2027/event/17006591D81FE640",
+"priceMin": null,
+"priceMax": null,
+"subGenre": "Comedy",
+"attractions": [
+"Eddie Griffin (Las Vegas)"
+],
+"ageRestricted": false
+},
+{
+"city": "LAS",
 "id": "1AyZk4YGkdCRV3Y",
 "name": "Craig Gass At Jimmy Kimmel's Comedy Club",
 "date": "2027-01-29",
@@ -31185,6 +31817,28 @@
 "attractions": [
 "Laugh Factory Las Vegas",
 "Trixx"
+],
+"ageRestricted": false
+},
+{
+"city": "LAS",
+"id": "1A9ZkpoGkeSrQz9",
+"name": "Popovich Comedy Pet Theater",
+"date": "2027-01-30",
+"time": "14:30",
+"status": "onsale",
+"venue": "V Theater at Planet Hollywood Inside the Miracle Mile Mall",
+"venueCity": "Las Vegas",
+"state": "NV",
+"address": "3663 Las Vegas Blvd South Suite 360A",
+"lat": 36.1101115,
+"lng": -115.1708107,
+"url": "https://www.ticketmaster.com/popovich-comedy-pet-theater-las-vegas-nevada-01-30-2027/event/17006591B379AE17",
+"priceMin": null,
+"priceMax": null,
+"subGenre": "Comedy",
+"attractions": [
+"Popovich Comedy Pet Theater"
 ],
 "ageRestricted": false
 },
@@ -31354,6 +32008,28 @@
 },
 {
 "city": "LAS",
+"id": "1A9ZkpoGkdbaC_4",
+"name": "Eddie Griffin (Las Vegas)",
+"date": "2027-01-30",
+"time": "20:30",
+"status": "onsale",
+"venue": "Saxe Theater at Planet Hollywood Inside the Miracle Mile Mall",
+"venueCity": "Las Vegas",
+"state": "NV",
+"address": "3663 Las Vegas Blvd South Suite 454A",
+"lat": 36.11012884,
+"lng": -115.1708107,
+"url": "https://www.ticketmaster.com/eddie-griffin-las-vegas-las-vegas-nevada-01-30-2027/event/17006591D824E655",
+"priceMin": null,
+"priceMax": null,
+"subGenre": "Comedy",
+"attractions": [
+"Eddie Griffin (Las Vegas)"
+],
+"ageRestricted": false
+},
+{
+"city": "LAS",
 "id": "1AyZk4YGkdCS0Ke",
 "name": "Craig Gass At Jimmy Kimmel's Comedy Club",
 "date": "2027-01-30",
@@ -31488,6 +32164,28 @@
 "attractions": [
 "Laugh Factory Las Vegas",
 "Trixx"
+],
+"ageRestricted": false
+},
+{
+"city": "LAS",
+"id": "1A9ZkpoGkeSLnzj",
+"name": "Popovich Comedy Pet Theater",
+"date": "2027-01-31",
+"time": "14:30",
+"status": "onsale",
+"venue": "V Theater at Planet Hollywood Inside the Miracle Mile Mall",
+"venueCity": "Las Vegas",
+"state": "NV",
+"address": "3663 Las Vegas Blvd South Suite 360A",
+"lat": 36.1101115,
+"lng": -115.1708107,
+"url": "https://www.ticketmaster.com/popovich-comedy-pet-theater-las-vegas-nevada-01-31-2027/event/17006591B37EAE1C",
+"priceMin": null,
+"priceMax": null,
+"subGenre": "Comedy",
+"attractions": [
+"Popovich Comedy Pet Theater"
 ],
 "ageRestricted": false
 },
@@ -31872,6 +32570,28 @@
 },
 {
 "city": "LAS",
+"id": "1A9ZkpoGkdb1m_0",
+"name": "Eddie Griffin (Las Vegas)",
+"date": "2027-02-01",
+"time": "20:30",
+"status": "onsale",
+"venue": "Saxe Theater at Planet Hollywood Inside the Miracle Mile Mall",
+"venueCity": "Las Vegas",
+"state": "NV",
+"address": "3663 Las Vegas Blvd South Suite 454A",
+"lat": 36.11012884,
+"lng": -115.1708107,
+"url": "https://www.ticketmaster.com/eddie-griffin-las-vegas-las-vegas-nevada-02-01-2027/event/17006591D82AE664",
+"priceMin": null,
+"priceMax": null,
+"subGenre": "Comedy",
+"attractions": [
+"Eddie Griffin (Las Vegas)"
+],
+"ageRestricted": false
+},
+{
+"city": "LAS",
 "id": "1AyZk4VGkenOVKV",
 "name": "Loni Love At Jimmy Kimmel's Comedy Club",
 "date": "2027-02-01",
@@ -31917,6 +32637,28 @@
 "Lewis Dix Jr.",
 "Mark Cohen",
 "Matt Kirshen"
+],
+"ageRestricted": false
+},
+{
+"city": "LAS",
+"id": "1A9ZkpoGkeSOBzI",
+"name": "Popovich Comedy Pet Theater",
+"date": "2027-02-02",
+"time": "14:30",
+"status": "onsale",
+"venue": "V Theater at Planet Hollywood Inside the Miracle Mile Mall",
+"venueCity": "Las Vegas",
+"state": "NV",
+"address": "3663 Las Vegas Blvd South Suite 360A",
+"lat": 36.1101115,
+"lng": -115.1708107,
+"url": "https://www.ticketmaster.com/popovich-comedy-pet-theater-las-vegas-nevada-02-02-2027/event/17006591B383AE28",
+"priceMin": null,
+"priceMax": null,
+"subGenre": "Comedy",
+"attractions": [
+"Popovich Comedy Pet Theater"
 ],
 "ageRestricted": false
 },
@@ -32058,6 +32800,28 @@
 "attractions": [
 "Laugh Factory Las Vegas",
 "Lowell Sanders"
+],
+"ageRestricted": false
+},
+{
+"city": "LAS",
+"id": "1A9ZkpoGkdb5X_y",
+"name": "Eddie Griffin (Las Vegas)",
+"date": "2027-02-02",
+"time": "20:30",
+"status": "onsale",
+"venue": "Saxe Theater at Planet Hollywood Inside the Miracle Mile Mall",
+"venueCity": "Las Vegas",
+"state": "NV",
+"address": "3663 Las Vegas Blvd South Suite 454A",
+"lat": 36.11012884,
+"lng": -115.1708107,
+"url": "https://www.ticketmaster.com/eddie-griffin-las-vegas-las-vegas-nevada-02-02-2027/event/17006591D82FE679",
+"priceMin": null,
+"priceMax": null,
+"subGenre": "Comedy",
+"attractions": [
+"Eddie Griffin (Las Vegas)"
 ],
 "ageRestricted": false
 },
@@ -32249,6 +33013,28 @@
 "attractions": [
 "Laugh Factory Las Vegas",
 "Lowell Sanders"
+],
+"ageRestricted": false
+},
+{
+"city": "LAS",
+"id": "1A9ZkpoGkdburQG",
+"name": "Eddie Griffin (Las Vegas)",
+"date": "2027-02-03",
+"time": "20:30",
+"status": "onsale",
+"venue": "Saxe Theater at Planet Hollywood Inside the Miracle Mile Mall",
+"venueCity": "Las Vegas",
+"state": "NV",
+"address": "3663 Las Vegas Blvd South Suite 454A",
+"lat": 36.11012884,
+"lng": -115.1708107,
+"url": "https://www.ticketmaster.com/eddie-griffin-las-vegas-las-vegas-nevada-02-03-2027/event/17006591D835E68C",
+"priceMin": null,
+"priceMax": null,
+"subGenre": "Comedy",
+"attractions": [
+"Eddie Griffin (Las Vegas)"
 ],
 "ageRestricted": false
 },
@@ -32540,6 +33326,28 @@
 },
 {
 "city": "LAS",
+"id": "1A9ZkpoGkeSx1zy",
+"name": "Popovich Comedy Pet Theater",
+"date": "2027-02-05",
+"time": "14:30",
+"status": "onsale",
+"venue": "V Theater at Planet Hollywood Inside the Miracle Mile Mall",
+"venueCity": "Las Vegas",
+"state": "NV",
+"address": "3663 Las Vegas Blvd South Suite 360A",
+"lat": 36.1101115,
+"lng": -115.1708107,
+"url": "https://www.ticketmaster.com/popovich-comedy-pet-theater-las-vegas-nevada-02-05-2027/event/17006591B388AE39",
+"priceMin": null,
+"priceMax": null,
+"subGenre": "Comedy",
+"attractions": [
+"Popovich Comedy Pet Theater"
+],
+"ageRestricted": false
+},
+{
+"city": "LAS",
 "id": "1Ad0Z_4GkBcKldA",
 "name": "Butch Bradley",
 "date": "2027-02-05",
@@ -32703,6 +33511,28 @@
 },
 {
 "city": "LAS",
+"id": "1A9ZkpoGkdbCXQ-",
+"name": "Eddie Griffin (Las Vegas)",
+"date": "2027-02-05",
+"time": "20:30",
+"status": "onsale",
+"venue": "Saxe Theater at Planet Hollywood Inside the Miracle Mile Mall",
+"venueCity": "Las Vegas",
+"state": "NV",
+"address": "3663 Las Vegas Blvd South Suite 454A",
+"lat": 36.11012884,
+"lng": -115.1708107,
+"url": "https://www.ticketmaster.com/eddie-griffin-las-vegas-las-vegas-nevada-02-05-2027/event/17006591D83BE6A1",
+"priceMin": null,
+"priceMax": null,
+"subGenre": "Comedy",
+"attractions": [
+"Eddie Griffin (Las Vegas)"
+],
+"ageRestricted": false
+},
+{
+"city": "LAS",
 "id": "1AyZk4MGkeSl7qQ",
 "name": "Steven Lolli At Jimmy Kimmel's Comedy Club",
 "date": "2027-02-05",
@@ -32837,6 +33667,28 @@
 "attractions": [
 "Laugh Factory Las Vegas",
 "Lowell Sanders"
+],
+"ageRestricted": false
+},
+{
+"city": "LAS",
+"id": "1A9ZkpoGkeSNQya",
+"name": "Popovich Comedy Pet Theater",
+"date": "2027-02-06",
+"time": "14:30",
+"status": "onsale",
+"venue": "V Theater at Planet Hollywood Inside the Miracle Mile Mall",
+"venueCity": "Las Vegas",
+"state": "NV",
+"address": "3663 Las Vegas Blvd South Suite 360A",
+"lat": 36.1101115,
+"lng": -115.1708107,
+"url": "https://www.ticketmaster.com/popovich-comedy-pet-theater-las-vegas-nevada-02-06-2027/event/17006591B38DAE49",
+"priceMin": null,
+"priceMax": null,
+"subGenre": "Comedy",
+"attractions": [
+"Popovich Comedy Pet Theater"
 ],
 "ageRestricted": false
 },
@@ -33005,6 +33857,28 @@
 },
 {
 "city": "LAS",
+"id": "1A9ZkpoGkdb8ChW",
+"name": "Eddie Griffin (Las Vegas)",
+"date": "2027-02-06",
+"time": "20:30",
+"status": "onsale",
+"venue": "Saxe Theater at Planet Hollywood Inside the Miracle Mile Mall",
+"venueCity": "Las Vegas",
+"state": "NV",
+"address": "3663 Las Vegas Blvd South Suite 454A",
+"lat": 36.11012884,
+"lng": -115.1708107,
+"url": "https://www.ticketmaster.com/eddie-griffin-las-vegas-las-vegas-nevada-02-06-2027/event/17006591D840E6FD",
+"priceMin": null,
+"priceMax": null,
+"subGenre": "Comedy",
+"attractions": [
+"Eddie Griffin (Las Vegas)"
+],
+"ageRestricted": false
+},
+{
+"city": "LAS",
 "id": "1AyZk4MGkeSEVhP",
 "name": "Steven Lolli At Jimmy Kimmel's Comedy Club",
 "date": "2027-02-06",
@@ -33117,6 +33991,28 @@
 "attractions": [
 "Laugh Factory Las Vegas",
 "Lowell Sanders"
+],
+"ageRestricted": false
+},
+{
+"city": "LAS",
+"id": "1A9ZkpoGkeS0Byp",
+"name": "Popovich Comedy Pet Theater",
+"date": "2027-02-07",
+"time": "14:30",
+"status": "onsale",
+"venue": "V Theater at Planet Hollywood Inside the Miracle Mile Mall",
+"venueCity": "Las Vegas",
+"state": "NV",
+"address": "3663 Las Vegas Blvd South Suite 360A",
+"lat": 36.1101115,
+"lng": -115.1708107,
+"url": "https://www.ticketmaster.com/popovich-comedy-pet-theater-las-vegas-nevada-02-07-2027/event/17006591B393AE56",
+"priceMin": null,
+"priceMax": null,
+"subGenre": "Comedy",
+"attractions": [
+"Popovich Comedy Pet Theater"
 ],
 "ageRestricted": false
 },
@@ -33498,6 +34394,28 @@
 },
 {
 "city": "LAS",
+"id": "1A9ZkpoGkdbomji",
+"name": "Eddie Griffin (Las Vegas)",
+"date": "2027-02-08",
+"time": "20:30",
+"status": "onsale",
+"venue": "Saxe Theater at Planet Hollywood Inside the Miracle Mile Mall",
+"venueCity": "Las Vegas",
+"state": "NV",
+"address": "3663 Las Vegas Blvd South Suite 454A",
+"lat": 36.11012884,
+"lng": -115.1708107,
+"url": "https://www.ticketmaster.com/eddie-griffin-las-vegas-las-vegas-nevada-02-08-2027/event/17006591D846E72C",
+"priceMin": null,
+"priceMax": null,
+"subGenre": "Comedy",
+"attractions": [
+"Eddie Griffin (Las Vegas)"
+],
+"ageRestricted": false
+},
+{
+"city": "LAS",
 "id": "1kC8vPj6GA1wv70",
 "name": "Luenell at Jimmy Kimmel's Comedy Club",
 "date": "2027-02-08",
@@ -33542,6 +34460,28 @@
 "Learnmore Jonasi",
 "Mark Cohen",
 "Gray West"
+],
+"ageRestricted": false
+},
+{
+"city": "LAS",
+"id": "1A9ZkpoGkeSJ1yL",
+"name": "Popovich Comedy Pet Theater",
+"date": "2027-02-09",
+"time": "14:30",
+"status": "onsale",
+"venue": "V Theater at Planet Hollywood Inside the Miracle Mile Mall",
+"venueCity": "Las Vegas",
+"state": "NV",
+"address": "3663 Las Vegas Blvd South Suite 360A",
+"lat": 36.1101115,
+"lng": -115.1708107,
+"url": "https://www.ticketmaster.com/popovich-comedy-pet-theater-las-vegas-nevada-02-09-2027/event/17006591B398AE5F",
+"priceMin": null,
+"priceMax": null,
+"subGenre": "Comedy",
+"attractions": [
+"Popovich Comedy Pet Theater"
 ],
 "ageRestricted": false
 },
@@ -33659,6 +34599,28 @@
 "attractions": [
 "Laugh Factory Las Vegas",
 "Craig Shoemaker"
+],
+"ageRestricted": false
+},
+{
+"city": "LAS",
+"id": "1A9ZkpoGkdb3Xq5",
+"name": "Eddie Griffin (Las Vegas)",
+"date": "2027-02-09",
+"time": "20:30",
+"status": "onsale",
+"venue": "Saxe Theater at Planet Hollywood Inside the Miracle Mile Mall",
+"venueCity": "Las Vegas",
+"state": "NV",
+"address": "3663 Las Vegas Blvd South Suite 454A",
+"lat": 36.11012884,
+"lng": -115.1708107,
+"url": "https://www.ticketmaster.com/eddie-griffin-las-vegas-las-vegas-nevada-02-09-2027/event/17006591D84BE74B",
+"priceMin": null,
+"priceMax": null,
+"subGenre": "Comedy",
+"attractions": [
+"Eddie Griffin (Las Vegas)"
 ],
 "ageRestricted": false
 },
@@ -33825,6 +34787,28 @@
 "attractions": [
 "Laugh Factory Las Vegas",
 "Craig Shoemaker"
+],
+"ageRestricted": false
+},
+{
+"city": "LAS",
+"id": "1A9ZkpoGkdbfrq0",
+"name": "Eddie Griffin (Las Vegas)",
+"date": "2027-02-10",
+"time": "20:30",
+"status": "onsale",
+"venue": "Saxe Theater at Planet Hollywood Inside the Miracle Mile Mall",
+"venueCity": "Las Vegas",
+"state": "NV",
+"address": "3663 Las Vegas Blvd South Suite 454A",
+"lat": 36.11012884,
+"lng": -115.1708107,
+"url": "https://www.ticketmaster.com/eddie-griffin-las-vegas-las-vegas-nevada-02-10-2027/event/17006591D851E764",
+"priceMin": null,
+"priceMax": null,
+"subGenre": "Comedy",
+"attractions": [
+"Eddie Griffin (Las Vegas)"
 ],
 "ageRestricted": false
 },
@@ -34114,6 +35098,28 @@
 },
 {
 "city": "LAS",
+"id": "1A9ZkpoGkeSEQyP",
+"name": "Popovich Comedy Pet Theater",
+"date": "2027-02-12",
+"time": "14:30",
+"status": "onsale",
+"venue": "V Theater at Planet Hollywood Inside the Miracle Mile Mall",
+"venueCity": "Las Vegas",
+"state": "NV",
+"address": "3663 Las Vegas Blvd South Suite 360A",
+"lat": 36.1101115,
+"lng": -115.1708107,
+"url": "https://www.ticketmaster.com/popovich-comedy-pet-theater-las-vegas-nevada-02-12-2027/event/17006591B39DAE65",
+"priceMin": null,
+"priceMax": null,
+"subGenre": "Comedy",
+"attractions": [
+"Popovich Comedy Pet Theater"
+],
+"ageRestricted": false
+},
+{
+"city": "LAS",
 "id": "1Ad0Z_4GkBcPh7-",
 "name": "Brandi Denise",
 "date": "2027-02-12",
@@ -34276,6 +35282,28 @@
 },
 {
 "city": "LAS",
+"id": "1A9ZkpoGkdb4mr1",
+"name": "Eddie Griffin (Las Vegas)",
+"date": "2027-02-12",
+"time": "20:30",
+"status": "onsale",
+"venue": "Saxe Theater at Planet Hollywood Inside the Miracle Mile Mall",
+"venueCity": "Las Vegas",
+"state": "NV",
+"address": "3663 Las Vegas Blvd South Suite 454A",
+"lat": 36.11012884,
+"lng": -115.1708107,
+"url": "https://www.ticketmaster.com/eddie-griffin-las-vegas-las-vegas-nevada-02-12-2027/event/17006591D856E78A",
+"priceMin": null,
+"priceMax": null,
+"subGenre": "Comedy",
+"attractions": [
+"Eddie Griffin (Las Vegas)"
+],
+"ageRestricted": false
+},
+{
+"city": "LAS",
 "id": "17C8v0G62ZSZFi1",
 "name": "Vicki Barbolak Trailer Park Happy Hour At Jimmy Kimmel's Comedy Club",
 "date": "2027-02-12",
@@ -34409,6 +35437,28 @@
 "attractions": [
 "Laugh Factory Las Vegas",
 "Craig Shoemaker"
+],
+"ageRestricted": false
+},
+{
+"city": "LAS",
+"id": "1A9ZkpoGkeSInyR",
+"name": "Popovich Comedy Pet Theater",
+"date": "2027-02-13",
+"time": "14:30",
+"status": "onsale",
+"venue": "V Theater at Planet Hollywood Inside the Miracle Mile Mall",
+"venueCity": "Las Vegas",
+"state": "NV",
+"address": "3663 Las Vegas Blvd South Suite 360A",
+"lat": 36.1101115,
+"lng": -115.1708107,
+"url": "https://www.ticketmaster.com/popovich-comedy-pet-theater-las-vegas-nevada-02-13-2027/event/17006591B3A2AE6F",
+"priceMin": null,
+"priceMax": null,
+"subGenre": "Comedy",
+"attractions": [
+"Popovich Comedy Pet Theater"
 ],
 "ageRestricted": false
 },
@@ -34598,6 +35648,28 @@
 },
 {
 "city": "LAS",
+"id": "1A9ZkpoGkdb9rrR",
+"name": "Eddie Griffin (Las Vegas)",
+"date": "2027-02-13",
+"time": "20:30",
+"status": "onsale",
+"venue": "Saxe Theater at Planet Hollywood Inside the Miracle Mile Mall",
+"venueCity": "Las Vegas",
+"state": "NV",
+"address": "3663 Las Vegas Blvd South Suite 454A",
+"lat": 36.11012884,
+"lng": -115.1708107,
+"url": "https://www.ticketmaster.com/eddie-griffin-las-vegas-las-vegas-nevada-02-13-2027/event/17006591D85DE7AF",
+"priceMin": null,
+"priceMax": null,
+"subGenre": "Comedy",
+"attractions": [
+"Eddie Griffin (Las Vegas)"
+],
+"ageRestricted": false
+},
+{
+"city": "LAS",
 "id": "1A9Zk4fGkdSqIos",
 "name": "Jerry Seinfeld With Very Special Guest Brian Regan",
 "date": "2027-02-13",
@@ -34753,6 +35825,28 @@
 "attractions": [
 "Laugh Factory Las Vegas",
 "Craig Shoemaker"
+],
+"ageRestricted": false
+},
+{
+"city": "LAS",
+"id": "1A9ZkpoGkeStByz",
+"name": "Popovich Comedy Pet Theater",
+"date": "2027-02-14",
+"time": "14:30",
+"status": "onsale",
+"venue": "V Theater at Planet Hollywood Inside the Miracle Mile Mall",
+"venueCity": "Las Vegas",
+"state": "NV",
+"address": "3663 Las Vegas Blvd South Suite 360A",
+"lat": 36.1101115,
+"lng": -115.1708107,
+"url": "https://www.ticketmaster.com/popovich-comedy-pet-theater-las-vegas-nevada-02-14-2027/event/17006591B3A7AE78",
+"priceMin": null,
+"priceMax": null,
+"subGenre": "Comedy",
+"attractions": [
+"Popovich Comedy Pet Theater"
 ],
 "ageRestricted": false
 },
@@ -35060,6 +36154,28 @@
 },
 {
 "city": "LAS",
+"id": "1A9ZkpoGkdb_CrV",
+"name": "Eddie Griffin (Las Vegas)",
+"date": "2027-02-15",
+"time": "20:30",
+"status": "onsale",
+"venue": "Saxe Theater at Planet Hollywood Inside the Miracle Mile Mall",
+"venueCity": "Las Vegas",
+"state": "NV",
+"address": "3663 Las Vegas Blvd South Suite 454A",
+"lat": 36.11012884,
+"lng": -115.1708107,
+"url": "https://www.ticketmaster.com/eddie-griffin-las-vegas-las-vegas-nevada-02-15-2027/event/17006591D864E7B4",
+"priceMin": null,
+"priceMax": null,
+"subGenre": "Comedy",
+"attractions": [
+"Eddie Griffin (Las Vegas)"
+],
+"ageRestricted": false
+},
+{
+"city": "LAS",
 "id": "1kC8vPj6GA1V-FW",
 "name": "Luenell at Jimmy Kimmel's Comedy Club",
 "date": "2027-02-15",
@@ -35122,6 +36238,28 @@
 "subGenre": "Comedy",
 "attractions": [
 "Steve Falcon"
+],
+"ageRestricted": false
+},
+{
+"city": "LAS",
+"id": "1A9ZkpoGkeSl1BZ",
+"name": "Popovich Comedy Pet Theater",
+"date": "2027-02-16",
+"time": "14:30",
+"status": "onsale",
+"venue": "V Theater at Planet Hollywood Inside the Miracle Mile Mall",
+"venueCity": "Las Vegas",
+"state": "NV",
+"address": "3663 Las Vegas Blvd South Suite 360A",
+"lat": 36.1101115,
+"lng": -115.1708107,
+"url": "https://www.ticketmaster.com/popovich-comedy-pet-theater-las-vegas-nevada-02-16-2027/event/17006591B3ACAE80",
+"priceMin": null,
+"priceMax": null,
+"subGenre": "Comedy",
+"attractions": [
+"Popovich Comedy Pet Theater"
 ],
 "ageRestricted": false
 },
@@ -35258,6 +36396,28 @@
 "attractions": [
 "Laugh Factory Las Vegas",
 "Jerry Garcia"
+],
+"ageRestricted": false
+},
+{
+"city": "LAS",
+"id": "1A9ZkpoGkdbQmrH",
+"name": "Eddie Griffin (Las Vegas)",
+"date": "2027-02-16",
+"time": "20:30",
+"status": "onsale",
+"venue": "Saxe Theater at Planet Hollywood Inside the Miracle Mile Mall",
+"venueCity": "Las Vegas",
+"state": "NV",
+"address": "3663 Las Vegas Blvd South Suite 454A",
+"lat": 36.11012884,
+"lng": -115.1708107,
+"url": "https://www.ticketmaster.com/eddie-griffin-las-vegas-las-vegas-nevada-02-16-2027/event/17006591D86AE7BC",
+"priceMin": null,
+"priceMax": null,
+"subGenre": "Comedy",
+"attractions": [
+"Eddie Griffin (Las Vegas)"
 ],
 "ageRestricted": false
 },
@@ -35439,6 +36599,28 @@
 "attractions": [
 "Laugh Factory Las Vegas",
 "Jerry Garcia"
+],
+"ageRestricted": false
+},
+{
+"city": "LAS",
+"id": "1A9ZkpoGkdbjCLC",
+"name": "Eddie Griffin (Las Vegas)",
+"date": "2027-02-17",
+"time": "20:30",
+"status": "onsale",
+"venue": "Saxe Theater at Planet Hollywood Inside the Miracle Mile Mall",
+"venueCity": "Las Vegas",
+"state": "NV",
+"address": "3663 Las Vegas Blvd South Suite 454A",
+"lat": 36.11012884,
+"lng": -115.1708107,
+"url": "https://www.ticketmaster.com/eddie-griffin-las-vegas-las-vegas-nevada-02-17-2027/event/17006591D870E7CE",
+"priceMin": null,
+"priceMax": null,
+"subGenre": "Comedy",
+"attractions": [
+"Eddie Griffin (Las Vegas)"
 ],
 "ageRestricted": false
 },
@@ -35716,6 +36898,28 @@
 },
 {
 "city": "LAS",
+"id": "1A9ZkpoGkeSiQBe",
+"name": "Popovich Comedy Pet Theater",
+"date": "2027-02-19",
+"time": "14:30",
+"status": "onsale",
+"venue": "V Theater at Planet Hollywood Inside the Miracle Mile Mall",
+"venueCity": "Las Vegas",
+"state": "NV",
+"address": "3663 Las Vegas Blvd South Suite 360A",
+"lat": 36.1101115,
+"lng": -115.1708107,
+"url": "https://www.ticketmaster.com/popovich-comedy-pet-theater-las-vegas-nevada-02-19-2027/event/17006591B3B1AE82",
+"priceMin": null,
+"priceMax": null,
+"subGenre": "Comedy",
+"attractions": [
+"Popovich Comedy Pet Theater"
+],
+"ageRestricted": false
+},
+{
+"city": "LAS",
 "id": "1Ad0Z_4GkBcUhk6",
 "name": "Comedy Cellar (Las Vegas)",
 "date": "2027-02-19",
@@ -35810,7 +37014,7 @@
 "name": "Bill Engvall",
 "date": "2027-02-19",
 "time": "20:00",
-"status": "offsale",
+"status": "onsale",
 "venue": "Penn & Teller Theater at Rio Las Vegas",
 "venueCity": "Las Vegas",
 "state": "NV",
@@ -35937,6 +37141,28 @@
 "attractions": [
 "Laugh Factory Las Vegas",
 "Jerry Garcia"
+],
+"ageRestricted": false
+},
+{
+"city": "LAS",
+"id": "1A9ZkpoGkdbqrLp",
+"name": "Eddie Griffin (Las Vegas)",
+"date": "2027-02-19",
+"time": "20:30",
+"status": "onsale",
+"venue": "Saxe Theater at Planet Hollywood Inside the Miracle Mile Mall",
+"venueCity": "Las Vegas",
+"state": "NV",
+"address": "3663 Las Vegas Blvd South Suite 454A",
+"lat": 36.11012884,
+"lng": -115.1708107,
+"url": "https://www.ticketmaster.com/eddie-griffin-las-vegas-las-vegas-nevada-02-19-2027/event/17006591D875E7D6",
+"priceMin": null,
+"priceMax": null,
+"subGenre": "Comedy",
+"attractions": [
+"Eddie Griffin (Las Vegas)"
 ],
 "ageRestricted": false
 },
@@ -36094,6 +37320,28 @@
 "attractions": [
 "Laugh Factory Las Vegas",
 "Jerry Garcia"
+],
+"ageRestricted": false
+},
+{
+"city": "LAS",
+"id": "1A9ZkpoGkeScnBf",
+"name": "Popovich Comedy Pet Theater",
+"date": "2027-02-20",
+"time": "14:30",
+"status": "onsale",
+"venue": "V Theater at Planet Hollywood Inside the Miracle Mile Mall",
+"venueCity": "Las Vegas",
+"state": "NV",
+"address": "3663 Las Vegas Blvd South Suite 360A",
+"lat": 36.1101115,
+"lng": -115.1708107,
+"url": "https://www.ticketmaster.com/popovich-comedy-pet-theater-las-vegas-nevada-02-20-2027/event/17006591B3B6AE94",
+"priceMin": null,
+"priceMax": null,
+"subGenre": "Comedy",
+"attractions": [
+"Popovich Comedy Pet Theater"
 ],
 "ageRestricted": false
 },
@@ -36275,6 +37523,28 @@
 "attractions": [
 "Laugh Factory Las Vegas",
 "Jerry Garcia"
+],
+"ageRestricted": false
+},
+{
+"city": "LAS",
+"id": "1A9ZkpoGkdbrXL0",
+"name": "Eddie Griffin (Las Vegas)",
+"date": "2027-02-20",
+"time": "20:30",
+"status": "onsale",
+"venue": "Saxe Theater at Planet Hollywood Inside the Miracle Mile Mall",
+"venueCity": "Las Vegas",
+"state": "NV",
+"address": "3663 Las Vegas Blvd South Suite 454A",
+"lat": 36.11012884,
+"lng": -115.1708107,
+"url": "https://www.ticketmaster.com/eddie-griffin-las-vegas-las-vegas-nevada-02-20-2027/event/17006591D87BE7E4",
+"priceMin": null,
+"priceMax": null,
+"subGenre": "Comedy",
+"attractions": [
+"Eddie Griffin (Las Vegas)"
 ],
 "ageRestricted": false
 },
@@ -36710,6 +37980,28 @@
 },
 {
 "city": "LAS",
+"id": "1A9ZkpoGkdbOCLz",
+"name": "Eddie Griffin (Las Vegas)",
+"date": "2027-02-22",
+"time": "20:30",
+"status": "onsale",
+"venue": "Saxe Theater at Planet Hollywood Inside the Miracle Mile Mall",
+"venueCity": "Las Vegas",
+"state": "NV",
+"address": "3663 Las Vegas Blvd South Suite 454A",
+"lat": 36.11012884,
+"lng": -115.1708107,
+"url": "https://www.ticketmaster.com/eddie-griffin-las-vegas-las-vegas-nevada-02-22-2027/event/17006591D880E7F8",
+"priceMin": null,
+"priceMax": null,
+"subGenre": "Comedy",
+"attractions": [
+"Eddie Griffin (Las Vegas)"
+],
+"ageRestricted": false
+},
+{
+"city": "LAS",
 "id": "1kC8vPj6GA1Ms1C",
 "name": "Luenell at Jimmy Kimmel's Comedy Club",
 "date": "2027-02-22",
@@ -36750,6 +38042,28 @@
 "subGenre": "Comedy",
 "attractions": [
 "Comedy Cellar (Las Vegas)"
+],
+"ageRestricted": false
+},
+{
+"city": "LAS",
+"id": "1A9ZkpoGkeSmBB-",
+"name": "Popovich Comedy Pet Theater",
+"date": "2027-02-23",
+"time": "14:30",
+"status": "onsale",
+"venue": "V Theater at Planet Hollywood Inside the Miracle Mile Mall",
+"venueCity": "Las Vegas",
+"state": "NV",
+"address": "3663 Las Vegas Blvd South Suite 360A",
+"lat": 36.1101115,
+"lng": -115.1708107,
+"url": "https://www.ticketmaster.com/popovich-comedy-pet-theater-las-vegas-nevada-02-23-2027/event/17006591B3BBAEA1",
+"priceMin": null,
+"priceMax": null,
+"subGenre": "Comedy",
+"attractions": [
+"Popovich Comedy Pet Theater"
 ],
 "ageRestricted": false
 },
@@ -36884,6 +38198,28 @@
 "subGenre": "Comedy",
 "attractions": [
 "Laugh Factory Las Vegas"
+],
+"ageRestricted": false
+},
+{
+"city": "LAS",
+"id": "1A9ZkpoGkdb-mOk",
+"name": "Eddie Griffin (Las Vegas)",
+"date": "2027-02-23",
+"time": "20:30",
+"status": "onsale",
+"venue": "Saxe Theater at Planet Hollywood Inside the Miracle Mile Mall",
+"venueCity": "Las Vegas",
+"state": "NV",
+"address": "3663 Las Vegas Blvd South Suite 454A",
+"lat": 36.11012884,
+"lng": -115.1708107,
+"url": "https://www.ticketmaster.com/eddie-griffin-las-vegas-las-vegas-nevada-02-23-2027/event/17006591D886E806",
+"priceMin": null,
+"priceMax": null,
+"subGenre": "Comedy",
+"attractions": [
+"Eddie Griffin (Las Vegas)"
 ],
 "ageRestricted": false
 },
@@ -37090,6 +38426,28 @@
 },
 {
 "city": "LAS",
+"id": "1A9ZkpoGkdbNCOG",
+"name": "Eddie Griffin (Las Vegas)",
+"date": "2027-02-24",
+"time": "20:30",
+"status": "onsale",
+"venue": "Saxe Theater at Planet Hollywood Inside the Miracle Mile Mall",
+"venueCity": "Las Vegas",
+"state": "NV",
+"address": "3663 Las Vegas Blvd South Suite 454A",
+"lat": 36.11012884,
+"lng": -115.1708107,
+"url": "https://www.ticketmaster.com/eddie-griffin-las-vegas-las-vegas-nevada-02-24-2027/event/17006591D88CE80C",
+"priceMin": null,
+"priceMax": null,
+"subGenre": "Comedy",
+"attractions": [
+"Eddie Griffin (Las Vegas)"
+],
+"ageRestricted": false
+},
+{
+"city": "LAS",
 "id": "1Ad0Z_4GkyytPfz",
 "name": "Carlos Mencia Vegas Residency At Jimmy Kimmel's Comedy Club",
 "date": "2027-02-24",
@@ -37271,7 +38629,7 @@
 {
 "city": "LAS",
 "id": "1AyZk4FGkdL0awQ",
-"name": "Laugh Factory Las Vegas",
+"name": "Kev Adams at Laugh Factory Las Vegas ",
 "date": "2027-02-25",
 "time": "20:30",
 "status": "onsale",
@@ -37281,12 +38639,13 @@
 "address": "3645 Las Vegas Blvd. South",
 "lat": 36.11376452,
 "lng": -115.16889906,
-"url": "https://www.ticketmaster.com/laugh-factory-las-vegas-las-vegas-nevada-02-25-2027/event/39006548DF909C9A",
+"url": "https://www.ticketmaster.com/kev-adams-at-laugh-factory-las-las-vegas-nevada-02-25-2027/event/39006548DF909C9A",
 "priceMin": null,
 "priceMax": null,
 "subGenre": "Comedy",
 "attractions": [
-"Laugh Factory Las Vegas"
+"Laugh Factory Las Vegas",
+"Kev Adams"
 ],
 "ageRestricted": false
 },
@@ -37380,24 +38739,336 @@
 "ageRestricted": false
 },
 {
-"city": "MIA",
-"id": "rZ7HnEZ1AfGE4V",
-"name": "Friday Night Live - Improv Comedy Miami Show",
-"date": "2026-12-18",
-"time": "21:00",
+"city": "LAS",
+"id": "1A9ZkpoGkeSY1BN",
+"name": "Popovich Comedy Pet Theater",
+"date": "2027-02-26",
+"time": "14:30",
 "status": "onsale",
-"venue": "Just the Funny",
-"venueCity": "Miami",
-"state": "FL",
-"address": "3119 Coral Way",
-"lat": 25.750417,
-"lng": -80.244412,
-"url": "https://www.ticketweb.com/event/friday-night-live-just-the-funny-tickets/14327574",
-"priceMin": 29.13,
-"priceMax": 29.13,
+"venue": "V Theater at Planet Hollywood Inside the Miracle Mile Mall",
+"venueCity": "Las Vegas",
+"state": "NV",
+"address": "3663 Las Vegas Blvd South Suite 360A",
+"lat": 36.1101115,
+"lng": -115.1708107,
+"url": "https://www.ticketmaster.com/popovich-comedy-pet-theater-las-vegas-nevada-02-26-2027/event/17006591B3C0AEA3",
+"priceMin": null,
+"priceMax": null,
 "subGenre": "Comedy",
 "attractions": [
-"The Big Show"
+"Popovich Comedy Pet Theater"
+],
+"ageRestricted": false
+},
+{
+"city": "LAS",
+"id": "1Ad0Z_4GkBmFDkM",
+"name": "Comedy Cellar (Las Vegas)",
+"date": "2027-02-26",
+"time": "19:00",
+"status": "onsale",
+"venue": "Comedy Cellar at Rio Las Vegas",
+"venueCity": "Las Vegas",
+"state": "NV",
+"address": "3700 W Flamingo Rd",
+"lat": 36.117575,
+"lng": -115.187717,
+"url": "https://www.ticketmaster.com/comedy-cellar-las-vegas-las-vegas-nevada-02-26-2027/event/3900655EAE23B1B7",
+"priceMin": null,
+"priceMax": null,
+"subGenre": "Comedy",
+"attractions": [
+"Comedy Cellar (Las Vegas)"
+],
+"ageRestricted": false
+},
+{
+"city": "LAS",
+"id": "1AyZk4YGkeNAKPj",
+"name": "Tone Bell At Jimmy Kimmel's Comedy Club",
+"date": "2027-02-26",
+"time": "19:30",
+"status": "onsale",
+"venue": "Jimmy Kimmel's Comedy Club",
+"venueCity": "Las Vegas",
+"state": "NV",
+"address": "3545 S Las Vegas Blvd",
+"lat": 36.11793,
+"lng": -115.171531,
+"url": "https://www.ticketmaster.com/tone-bell-at-jimmy-kimmels-comedy-las-vegas-nevada-02-26-2027/event/39006570A315395C",
+"priceMin": null,
+"priceMax": null,
+"subGenre": "Comedy",
+"attractions": [
+"Tone Bell",
+"Jimmy Kimmel"
+],
+"ageRestricted": false
+},
+{
+"city": "LAS",
+"id": "17C8v0G6GJDVoOM",
+"name": "Puppers Presents Letterkenny Live",
+"date": "2027-02-26",
+"time": "19:30",
+"status": "onsale",
+"venue": "PH Live at Planet Hollywood",
+"venueCity": "Las Vegas",
+"state": "NV",
+"address": "3667 S Las Vegas Blvd",
+"lat": 36.10961689,
+"lng": -115.17247058,
+"url": "https://www.ticketmaster.com/puppers-presents-letterkenny-live-las-vegas-nevada-02-26-2027/event/390064C9BBD11837",
+"priceMin": null,
+"priceMax": null,
+"subGenre": "Comedy",
+"attractions": [
+"Letterkenny"
+],
+"ageRestricted": false
+},
+{
+"city": "LAS",
+"id": "17C8v0G6uQhZooO",
+"name": "Letterkenny | Official Caesars Ticket + Hotel Packages",
+"date": "2027-02-26",
+"time": "19:30",
+"status": "onsale",
+"venue": "PH Live at Planet Hollywood",
+"venueCity": "Las Vegas",
+"state": "NV",
+"address": "3667 S Las Vegas Blvd",
+"lat": 36.10961689,
+"lng": -115.17247058,
+"url": "https://travel.ticketmaster.com/en-US/package-forward/125041227?_uid=2d1a81bc-09c6-45ae-ba80-43c6cfcac5ca&utm_source=Caesars_TM&utm_medium=TM_ADP_Letterkenny0226",
+"priceMin": null,
+"priceMax": null,
+"subGenre": "Comedy",
+"attractions": [
+"Letterkenny"
+],
+"ageRestricted": false
+},
+{
+"city": "LAS",
+"id": "G5ezZ_KUBT7lb",
+"name": "Tape Face",
+"date": "2027-02-26",
+"time": "19:30",
+"status": "onsale",
+"venue": "Underground Theater at MGM Grand",
+"venueCity": "Las Vegas",
+"state": "NV",
+"address": "3799 Las Vegas Blvd South",
+"lat": 36.10226,
+"lng": -115.167991,
+"url": "https://www.ticketmaster.com/tape-face-las-vegas-nevada-02-26-2027/event/2E00653DBAFC4AD8",
+"priceMin": null,
+"priceMax": null,
+"subGenre": "Comedy",
+"attractions": [
+"Tape Face"
+],
+"ageRestricted": false
+},
+{
+"city": "LAS",
+"id": "G5ezZ_fQQafOn",
+"name": "BGCC: Brad Garrett with Mike E. Winfield",
+"date": "2027-02-26",
+"time": "20:00",
+"status": "onsale",
+"venue": "Brad Garrett's Comedy Club",
+"venueCity": "Las Vegas",
+"state": "NV",
+"address": "3799 Las Vegas Blvd South Las Vegas",
+"lat": 36.102906,
+"lng": -115.168696,
+"url": "https://www.ticketmaster.com/bgcc-brad-garrett-with-mike-e-las-vegas-nevada-02-26-2027/event/2E0065469A25482A",
+"priceMin": null,
+"priceMax": null,
+"subGenre": "Comedy",
+"attractions": [
+"Brad Garrett's Comedy Club",
+"Brad Garrett",
+"Mike E. Winfield"
+],
+"ageRestricted": false
+},
+{
+"city": "LAS",
+"id": "1AvjZ_pGkRxitXU",
+"name": "Nate Bargatze Live",
+"date": "2027-02-26",
+"time": "20:00",
+"status": "onsale",
+"venue": "Encore Theater at Wynn Las Vegas",
+"venueCity": "Las Vegas",
+"state": "NV",
+"address": "3131 Las Vegas Boulevard South",
+"lat": 36.1276013,
+"lng": -115.1676835,
+"url": "https://www.ticketmaster.com/nate-bargatze-live-las-vegas-nevada-02-26-2027/event/1700656BE2B29FB6",
+"priceMin": null,
+"priceMax": null,
+"subGenre": "Comedy",
+"attractions": [
+"Nate Bargatze"
+],
+"ageRestricted": false
+},
+{
+"city": "LAS",
+"id": "G5ezZ_8BIc3Wj",
+"name": "Carrot Top",
+"date": "2027-02-26",
+"time": "20:00",
+"status": "onsale",
+"venue": "Atrium Showroom at Luxor Hotel and Casino",
+"venueCity": "Las Vegas",
+"state": "NV",
+"address": "3900 Las Vegas Blvd South",
+"lat": 36.095325,
+"lng": -115.175975,
+"url": "https://www.ticketmaster.com/carrot-top-las-vegas-nevada-02-26-2027/event/2E00650EA8B52F5C",
+"priceMin": null,
+"priceMax": null,
+"subGenre": "Comedy",
+"attractions": [
+"Carrot Top"
+],
+"ageRestricted": false
+},
+{
+"city": "LAS",
+"id": "1AyZk4FGkdLJywL",
+"name": "Laugh Factory Las Vegas",
+"date": "2027-02-26",
+"time": "20:30",
+"status": "onsale",
+"venue": "Laugh Factory at Horseshoe Las Vegas",
+"venueCity": "Las Vegas",
+"state": "NV",
+"address": "3645 Las Vegas Blvd. South",
+"lat": 36.11376452,
+"lng": -115.16889906,
+"url": "https://www.ticketmaster.com/laugh-factory-las-vegas-las-vegas-nevada-02-26-2027/event/39006548DF9B9C9F",
+"priceMin": null,
+"priceMax": null,
+"subGenre": "Comedy",
+"attractions": [
+"Laugh Factory Las Vegas"
+],
+"ageRestricted": false
+},
+{
+"city": "LAS",
+"id": "1A9ZkpoGkdb0mO3",
+"name": "Eddie Griffin (Las Vegas)",
+"date": "2027-02-26",
+"time": "20:30",
+"status": "onsale",
+"venue": "Saxe Theater at Planet Hollywood Inside the Miracle Mile Mall",
+"venueCity": "Las Vegas",
+"state": "NV",
+"address": "3663 Las Vegas Blvd South Suite 454A",
+"lat": 36.11012884,
+"lng": -115.1708107,
+"url": "https://www.ticketmaster.com/eddie-griffin-las-vegas-las-vegas-nevada-02-26-2027/event/17006591D892E812",
+"priceMin": null,
+"priceMax": null,
+"subGenre": "Comedy",
+"attractions": [
+"Eddie Griffin (Las Vegas)"
+],
+"ageRestricted": false
+},
+{
+"city": "LAS",
+"id": "1AyZk4YGkeN6dPx",
+"name": "Tone Bell At Jimmy Kimmel's Comedy Club",
+"date": "2027-02-26",
+"time": "21:30",
+"status": "onsale",
+"venue": "Jimmy Kimmel's Comedy Club",
+"venueCity": "Las Vegas",
+"state": "NV",
+"address": "3545 S Las Vegas Blvd",
+"lat": 36.11793,
+"lng": -115.171531,
+"url": "https://www.ticketmaster.com/tone-bell-at-jimmy-kimmels-comedy-las-vegas-nevada-02-26-2027/event/39006570A31C3962",
+"priceMin": null,
+"priceMax": null,
+"subGenre": "Comedy",
+"attractions": [
+"Tone Bell",
+"Jimmy Kimmel"
+],
+"ageRestricted": false
+},
+{
+"city": "LAS",
+"id": "1Ad0Z_4GkBm15kB",
+"name": "Comedy Cellar (Las Vegas)",
+"date": "2027-02-26",
+"time": "21:30",
+"status": "onsale",
+"venue": "Comedy Cellar at Rio Las Vegas",
+"venueCity": "Las Vegas",
+"state": "NV",
+"address": "3700 W Flamingo Rd",
+"lat": 36.117575,
+"lng": -115.187717,
+"url": "https://www.ticketmaster.com/comedy-cellar-las-vegas-las-vegas-nevada-02-26-2027/event/3900655EAE28B1BA",
+"priceMin": null,
+"priceMax": null,
+"subGenre": "Comedy",
+"attractions": [
+"Comedy Cellar (Las Vegas)"
+],
+"ageRestricted": false
+},
+{
+"city": "LAS",
+"id": "G5ezZ_9ClgZsR",
+"name": "Steve Falcon",
+"date": "2027-02-26",
+"time": "21:30",
+"status": "onsale",
+"venue": "Underground Theater at MGM Grand",
+"venueCity": "Las Vegas",
+"state": "NV",
+"address": "3799 Las Vegas Blvd South",
+"lat": 36.10226,
+"lng": -115.167991,
+"url": "https://www.ticketmaster.com/steve-falcon-las-vegas-nevada-02-26-2027/event/2E006573ABD40C6F",
+"priceMin": null,
+"priceMax": null,
+"subGenre": "Comedy",
+"attractions": [
+"Steve Falcon"
+],
+"ageRestricted": false
+},
+{
+"city": "LAS",
+"id": "1AyZk4FGkdLIawx",
+"name": "Laugh Factory Las Vegas",
+"date": "2027-02-26",
+"time": "22:30",
+"status": "onsale",
+"venue": "Laugh Factory at Horseshoe Las Vegas",
+"venueCity": "Las Vegas",
+"state": "NV",
+"address": "3645 Las Vegas Blvd. South",
+"lat": 36.11376452,
+"lng": -115.16889906,
+"url": "https://www.ticketmaster.com/laugh-factory-las-vegas-las-vegas-nevada-02-26-2027/event/39006548DFA09CA2",
+"priceMin": null,
+"priceMax": null,
+"subGenre": "Comedy",
+"attractions": [
+"Laugh Factory Las Vegas"
 ],
 "ageRestricted": false
 },
@@ -38175,51 +39846,6 @@
 "subGenre": "Comedy",
 "attractions": [
 "Jim Gaffigan"
-],
-"ageRestricted": false
-},
-{
-"city": "MKE",
-"id": "Z7r9jZ1AAvw4f",
-"name": "Rene Vaca & That Mexican OT - Ages 18+",
-"date": "2026-12-18",
-"time": "19:00",
-"status": "onsale",
-"venue": "Riverside Theater - WI",
-"venueCity": "Milwaukee",
-"state": "WI",
-"address": "116 W. Wisconsin Ave.",
-"lat": 43.036999,
-"lng": -87.916901,
-"url": "https://www.ticketmaster.com/event/Z7r9jZ1AAvw4f",
-"priceMin": null,
-"priceMax": null,
-"subGenre": "Comedy",
-"attractions": [
-"Rene Vaca",
-"That Mexican OT"
-],
-"ageRestricted": false
-},
-{
-"city": "MKE",
-"id": "rZ7HnEZ1A47FjK",
-"name": "Billy Wayne Davis",
-"date": "2026-12-18",
-"time": "19:00",
-"status": "onsale",
-"venue": "Milwaukee Improv (Main Room)",
-"venueCity": "Brookfield",
-"state": "WI",
-"address": "20110 Lower Union Street",
-"lat": 43.03523,
-"lng": -88.16302,
-"url": "https://www.ticketweb.com/event/billy-wayne-davis-milwaukee-improv-main-room-tickets/15108713",
-"priceMin": 5.0,
-"priceMax": 80.58,
-"subGenre": "Comedy",
-"attractions": [
-"Billy Wayne Davis"
 ],
 "ageRestricted": false
 },
@@ -39155,6 +40781,28 @@
 "ageRestricted": false
 },
 {
+"city": "MKE",
+"id": "Z7r9jZ1AAe93A",
+"name": "Ben Bankas",
+"date": "2027-02-26",
+"time": "19:00",
+"status": "onsale",
+"venue": "Milwaukee Improv",
+"venueCity": "Brookfield",
+"state": "WI",
+"address": "20110 Lower, Union St.",
+"lat": 43.071201,
+"lng": -88.152,
+"url": "https://www.ticketmaster.com/event/Z7r9jZ1AAe93A",
+"priceMin": null,
+"priceMax": null,
+"subGenre": "Comedy",
+"attractions": [
+"Ben Bankas"
+],
+"ageRestricted": false
+},
+{
 "city": "MSP",
 "id": "vv1AkZk4oGkd_Ruiv",
 "name": "Ali Siddiq: The Custom Fit Tour",
@@ -39266,28 +40914,6 @@
 },
 {
 "city": "MSP",
-"id": "vv16kZk4IkdZA5567A",
-"name": "JAY JURDEN",
-"date": "2027-01-22",
-"time": "18:30",
-"status": "onsale",
-"venue": "Varsity Theater",
-"venueCity": "Minneapolis",
-"state": "MN",
-"address": "1308 SE 4th Street",
-"lat": 44.980837,
-"lng": -93.237034,
-"url": "https://www.ticketmaster.com/jay-jurden-minneapolis-minnesota-01-22-2027/event/06006568183AA634",
-"priceMin": null,
-"priceMax": null,
-"subGenre": "Comedy",
-"attractions": [
-"Jay Jurden"
-],
-"ageRestricted": false
-},
-{
-"city": "MSP",
 "id": "vv17bZ_4GkDoZX5x",
 "name": "Ms. Pat: The Raising Chaos Tour - 18+",
 "date": "2027-01-22",
@@ -39307,6 +40933,28 @@
 "Ms. Pat"
 ],
 "ageRestricted": true
+},
+{
+"city": "MSP",
+"id": "vv16kZk4IkdZA5567A",
+"name": "JAY JURDEN",
+"date": "2027-01-22",
+"time": "18:30",
+"status": "onsale",
+"venue": "Varsity Theater",
+"venueCity": "Minneapolis",
+"state": "MN",
+"address": "1308 SE 4th Street",
+"lat": 44.980837,
+"lng": -93.237034,
+"url": "https://www.ticketmaster.com/jay-jurden-minneapolis-minnesota-01-22-2027/event/06006568183AA634",
+"priceMin": null,
+"priceMax": null,
+"subGenre": "Comedy",
+"attractions": [
+"Jay Jurden"
+],
+"ageRestricted": false
 },
 {
 "city": "MSP",
@@ -39515,6 +41163,28 @@
 },
 {
 "city": "MSP",
+"id": "vv1AkZkp8Gkdw2L5V",
+"name": "Tim Dillon",
+"date": "2027-02-11",
+"time": "19:00",
+"status": "onsale",
+"venue": "Pantages Theatre",
+"venueCity": "Minneapolis",
+"state": "MN",
+"address": "710 Hennepin Avenue",
+"lat": 44.977988,
+"lng": -93.275533,
+"url": "https://www.ticketmaster.com/tim-dillon-minneapolis-minnesota-02-11-2027/event/06006590F23DF2F4",
+"priceMin": null,
+"priceMax": null,
+"subGenre": "Comedy",
+"attractions": [
+"Tim Dillon"
+],
+"ageRestricted": false
+},
+{
+"city": "MSP",
 "id": "vv1AkZk46GkeUKBHJ",
 "name": "Giggly Squad: The Gehls Gehl Tour",
 "date": "2027-02-11",
@@ -39554,6 +41224,28 @@
 "subGenre": "Comedy",
 "attractions": [
 "Giggly Squad Podcast Live"
+],
+"ageRestricted": false
+},
+{
+"city": "MSP",
+"id": "vv1AkZkfzGkeWd_jH",
+"name": "Peter Antoniou: Brain Teaser",
+"date": "2027-02-26",
+"time": "18:00",
+"status": "onsale",
+"venue": "The Fillmore Minneapolis presented by Affinity Plus",
+"venueCity": "Minneapolis",
+"state": "MN",
+"address": "525 5th Street North",
+"lat": 44.98422,
+"lng": -93.27924,
+"url": "https://www.ticketmaster.com/peter-antoniou-brain-teaser-minneapolis-minnesota-02-26-2027/event/06006538BD0D973C",
+"priceMin": null,
+"priceMax": null,
+"subGenre": "Comedy",
+"attractions": [
+"Peter Antoniou"
 ],
 "ageRestricted": false
 },
@@ -39689,158 +41381,24 @@
 "ageRestricted": false
 },
 {
-"city": "NYC",
-"id": "k7vGF_FBi7yg4",
-"name": "Luke Abranches & Wyatt Feegrado: Sibling Rivalry Tour",
-"date": "2026-12-18",
-"time": "18:30",
-"status": "onsale",
-"venue": "Gramercy Theatre",
-"venueCity": "New York",
-"state": "NY",
-"address": "127 East 23rd Street",
-"lat": 40.73975368,
-"lng": -73.98501292,
-"url": "https://www.ticketmaster.com/luke-abranches-wyatt-feegrado-sibling-rivalry-new-york-new-york-12-18-2026/event/0000648EAC139D55",
-"priceMin": null,
-"priceMax": null,
-"subGenre": "Comedy",
-"attractions": [
-"Luke Abranches",
-"Wyatt Feegrado"
-],
-"ageRestricted": false
-},
-{
-"city": "NYC",
-"id": "rZ7HnEZ1A4eead",
-"name": "Who's Next? Comedy Showcase ft. Morgan Jay, Chloe Radcliffe, Jay Jurden, Ayanna Dookie, Max Manticof, and Shivani Dave",
-"date": "2026-12-18",
-"time": "18:45",
-"status": "onsale",
-"venue": "Brooklyn Improv (The Lab)",
-"venueCity": "Brooklyn",
-"state": "NY",
-"address": "64 N 9th Street",
-"lat": 40.7207511,
-"lng": -73.959998,
-"url": "https://www.ticketweb.com/event/whos-next-comedy-showcase-ft-brooklyn-improv-the-lab-tickets/15082243",
-"priceMin": 0.0,
-"priceMax": 0.0,
-"subGenre": "Comedy",
-"attractions": [
-"Jay Jurden"
-],
-"ageRestricted": false
-},
-{
-"city": "NYC",
-"id": "1AdZZ_9GkDRhEms",
-"name": "Jacqueline Novak: \"The Spirit of Christmas\"",
-"date": "2026-12-18",
+"city": "NSH",
+"id": "G5viZ_pxBQBBB",
+"name": "NURSE JOHN: AGAINST MEDICAL ADVICE: READMITTED",
+"date": "2027-02-26",
 "time": "19:00",
 "status": "onsale",
-"venue": "The Bell House",
-"venueCity": "Brooklyn",
-"state": "NY",
-"address": "149 7th Street",
-"lat": 40.67373,
-"lng": -73.99156,
-"url": "https://www.ticketmaster.com/jacqueline-novak-the-spirit-of-christmas-brooklyn-new-york-12-18-2026/event/3000657EEF6E7BB1",
+"venue": "The Truth",
+"venueCity": "Nashville",
+"state": "TN",
+"address": "440 Chestnut Street",
+"lat": 36.14397875,
+"lng": -86.77037483,
+"url": "https://www.ticketmaster.com/nurse-john-against-medical-advice-readmitted-nashville-tennessee-02-26-2027/event/1B006568BA6BAEBA",
 "priceMin": null,
 "priceMax": null,
 "subGenre": "Comedy",
 "attractions": [
-"Jacqueline Novak"
-],
-"ageRestricted": false
-},
-{
-"city": "NYC",
-"id": "1k18vPosGAGj8lS",
-"name": "That Metal Show Annual Holiday Bash",
-"date": "2026-12-18",
-"time": "19:00",
-"status": "onsale",
-"venue": "Dingbatz",
-"venueCity": "Clifton",
-"state": "NJ",
-"address": "620 Van Houten Avenue",
-"lat": 40.857882,
-"lng": -74.147614,
-"url": "https://www.ticketweb.com/event/that-metal-show-annual-holiday-dingbatz-tickets/14369304?REFERRAL_ID=tmfeed",
-"priceMin": null,
-"priceMax": null,
-"subGenre": "Comedy",
-"attractions": [
-"Don Jamieson",
-"Jim Florentine"
-],
-"ageRestricted": false
-},
-{
-"city": "NYC",
-"id": "vv17GZ_8GkS8pwhb",
-"name": "Becky Robinson's Holiday Spectacular",
-"date": "2026-12-18",
-"time": "20:00",
-"status": "onsale",
-"venue": "Town Hall",
-"venueCity": "New York",
-"state": "NY",
-"address": "123 West 43rd Street",
-"lat": 40.75599205,
-"lng": -73.98447747,
-"url": "https://www.ticketmaster.com/becky-robinsons-holiday-spectacular-new-york-new-york-12-18-2026/event/0300650CD05B26D8",
-"priceMin": null,
-"priceMax": null,
-"subGenre": "Comedy",
-"attractions": [
-"Becky Robinson"
-],
-"ageRestricted": false
-},
-{
-"city": "NYC",
-"id": "k7vGF_32TsH1E",
-"name": "Matt Rogers: THIS TIME IT'S *REALLY* CHRISTMAS Tour",
-"date": "2026-12-18",
-"time": "20:00",
-"status": "onsale",
-"venue": "Bowery Ballroom",
-"venueCity": "New York",
-"state": "NY",
-"address": "6 Delancey St.",
-"lat": 40.720364,
-"lng": -73.993542,
-"url": "https://www.ticketmaster.com/matt-rogers-this-time-its-really-new-york-new-york-12-18-2026/event/00006523FFC7C2A7",
-"priceMin": null,
-"priceMax": null,
-"subGenre": "Comedy",
-"attractions": [
-"Matt Rogers"
-],
-"ageRestricted": true
-},
-{
-"city": "NYC",
-"id": "16YZkpkZbZA2a6vF",
-"name": "Jacqueline Novak: \"The Spirit of Christmas\"",
-"date": "2026-12-18",
-"time": "21:30",
-"status": "onsale",
-"venue": "The Bell House",
-"venueCity": "Brooklyn",
-"state": "NY",
-"address": "149 7th Street",
-"lat": 40.67373,
-"lng": -73.99156,
-"url": "https://www.ticketmaster.com/jacqueline-novak-the-spirit-of-christmas-brooklyn-new-york-12-18-2026/event/30006586018E8607",
-"priceMin": null,
-"priceMax": null,
-"subGenre": "Comedy",
-"attractions": [
-"Jacqueline Novak"
+"Nurse John"
 ],
 "ageRestricted": false
 },
@@ -40343,8 +41901,8 @@
 "lat": 40.7207511,
 "lng": -73.959998,
 "url": "https://www.ticketweb.com/event/gabriel-iglesias-brooklyn-improv-the-main-room-tickets/15098713",
-"priceMin": 77.6,
-"priceMax": 77.6,
+"priceMin": 0.0,
+"priceMax": 0.0,
 "subGenre": "Comedy",
 "attractions": [
 "Gabriel Iglesias"
@@ -40365,8 +41923,8 @@
 "lat": 40.7207511,
 "lng": -73.959998,
 "url": "https://www.ticketweb.com/event/gabriel-iglesias-brooklyn-improv-the-main-room-tickets/15098723",
-"priceMin": 77.6,
-"priceMax": 77.6,
+"priceMin": 76.31,
+"priceMax": 76.31,
 "subGenre": "Comedy",
 "attractions": [
 "Gabriel Iglesias"
@@ -41677,6 +43235,28 @@
 "Joey Diaz"
 ],
 "ageRestricted": true
+},
+{
+"city": "NYC",
+"id": "Z7r9jZ1AAv4b-",
+"name": "Lucas Zelnick",
+"date": "2027-01-23",
+"time": "19:00",
+"status": "onsale",
+"venue": "District Music Hall",
+"venueCity": "Norwalk",
+"state": "CT",
+"address": "71 Wall Street",
+"lat": 41.116956,
+"lng": -73.413981,
+"url": "https://www.ticketmaster.com/event/Z7r9jZ1AAv4b-",
+"priceMin": null,
+"priceMax": null,
+"subGenre": "Comedy",
+"attractions": [
+"Lucas Zelnick"
+],
+"ageRestricted": false
 },
 {
 "city": "NYC",
@@ -43311,6 +44891,28 @@
 },
 {
 "city": "NYC",
+"id": "1AYZkpoGkdBZWDJ",
+"name": "Nish Kumar: Angry Humour From A Really Nice Guy",
+"date": "2027-02-24",
+"time": "19:30",
+"status": "onsale",
+"venue": "The Bell House",
+"venueCity": "Brooklyn",
+"state": "NY",
+"address": "149 7th Street",
+"lat": 40.67373,
+"lng": -73.99156,
+"url": "https://www.ticketmaster.com/nish-kumar-angry-humour-from-a-brooklyn-new-york-02-24-2027/event/30006591FA03DEE6",
+"priceMin": null,
+"priceMax": null,
+"subGenre": "Comedy",
+"attractions": [
+"Nish Kumar"
+],
+"ageRestricted": false
+},
+{
+"city": "NYC",
 "id": "G5diZ_bl_g6uw",
 "name": "NY Comedy Festival Presents Bill Burr Live",
 "date": "2027-02-25",
@@ -43354,46 +44956,229 @@
 "ageRestricted": false
 },
 {
-"city": "ORF",
-"id": "Z7r9jZ1AAZf0S",
-"name": "Nate Jackson",
-"date": "2026-12-18",
+"city": "NYC",
+"id": "k7vGF_fTAuSfU",
+"name": "MOJO BROOKZZ: OUTTA POCKET TOUR",
+"date": "2027-02-26",
 "time": "19:00",
 "status": "onsale",
-"venue": "Funny Bone Comedy Club - Virginia Beach",
-"venueCity": "Virginia Beach",
-"state": "VA",
-"address": "4554 Virginia Beach Blvd",
-"lat": 36.837601,
-"lng": -76.151001,
-"url": "https://www.ticketmaster.com/event/Z7r9jZ1AAZf0S",
+"venue": "New Jersey Performing Arts Center",
+"venueCity": "Newark",
+"state": "NJ",
+"address": "1 Center Street",
+"lat": 40.739502,
+"lng": -74.16809,
+"url": "https://www.ticketmaster.com/mojo-brookzz-outta-pocket-tour-newark-new-jersey-02-26-2027/event/0000654FC5373536",
 "priceMin": null,
 "priceMax": null,
 "subGenre": "Comedy",
 "attractions": [
-"Nate Jackson"
+"Mojo Brookzz"
 ],
 "ageRestricted": false
 },
 {
-"city": "ORF",
-"id": "Z7r9jZ1A70K_y",
-"name": "Nate Jackson",
-"date": "2026-12-18",
-"time": "21:45",
+"city": "NYC",
+"id": "G5diZ_bl_zEuX",
+"name": "NY Comedy Festival Presents Bill Burr Live",
+"date": "2027-02-26",
+"time": "19:30",
 "status": "onsale",
-"venue": "Funny Bone Comedy Club - Virginia Beach",
-"venueCity": "Virginia Beach",
-"state": "VA",
-"address": "4554 Virginia Beach Blvd",
-"lat": 36.837601,
-"lng": -76.151001,
-"url": "https://www.ticketmaster.com/event/Z7r9jZ1A70K_y",
+"venue": "Beacon Theatre",
+"venueCity": "New York",
+"state": "NY",
+"address": "2124 Broadway @ 74th St",
+"lat": 40.779925,
+"lng": -73.980673,
+"url": "https://www.ticketmaster.com/ny-comedy-festival-presents-bill-burr-new-york-new-york-02-26-2027/event/3B00658AD9E2737E",
 "priceMin": null,
 "priceMax": null,
 "subGenre": "Comedy",
 "attractions": [
-"Nate Jackson"
+"Bill Burr"
+],
+"ageRestricted": false
+},
+{
+"city": "NYC",
+"id": "1AdZZ_9Gkg7Gs4f",
+"name": "Nish Kumar: Angry Humour From A Really Nice Guy",
+"date": "2027-02-26",
+"time": "19:30",
+"status": "onsale",
+"venue": "The Bell House",
+"venueCity": "Brooklyn",
+"state": "NY",
+"address": "149 7th Street",
+"lat": 40.67373,
+"lng": -73.99156,
+"url": "https://www.ticketmaster.com/nish-kumar-angry-humour-from-a-brooklyn-new-york-02-26-2027/event/3000657D44331554",
+"priceMin": null,
+"priceMax": null,
+"subGenre": "Comedy",
+"attractions": [
+"Nish Kumar"
+],
+"ageRestricted": false
+},
+{
+"city": "NYC",
+"id": "rZ7HnEZ1A47ofK",
+"name": "Michael Yo",
+"date": "2027-02-26",
+"time": "19:30",
+"status": "onsale",
+"venue": "West Nyack Levity Live",
+"venueCity": "West Nyack",
+"state": "NY",
+"address": "4210 Palisades Center Dr A - 401",
+"lat": 41.098096,
+"lng": -73.957775,
+"url": "https://www.ticketweb.com/event/michael-yo-west-nyack-levity-live-tickets/15111513",
+"priceMin": 31.14,
+"priceMax": 101.65,
+"subGenre": "Comedy",
+"attractions": [
+"Michael Yo"
+],
+"ageRestricted": false
+},
+{
+"city": "NYC",
+"id": "1AYZk4-GkdBayO7",
+"name": "We Them One's Comedy Tour",
+"date": "2027-02-26",
+"time": "20:00",
+"status": "onsale",
+"venue": "Barclays Center",
+"venueCity": "Brooklyn",
+"state": "NY",
+"address": "620 Atlantic Ave",
+"lat": 40.68285,
+"lng": -73.97519,
+"url": "https://www.ticketmaster.com/we-them-ones-comedy-tour-brooklyn-new-york-02-26-2027/event/30006561FA279804",
+"priceMin": null,
+"priceMax": null,
+"subGenre": "Comedy",
+"attractions": [
+"We Them One's Comedy Tour",
+"Mike Epps",
+"DC Young Fly",
+"Deon Cole",
+"Karlous Miller",
+"Chico Bean",
+"Kountry Wayne",
+"Comedian CP"
+],
+"ageRestricted": false
+},
+{
+"city": "NYC",
+"id": "k7vGF_b5atR6S",
+"name": "Aaron Branch",
+"date": "2027-02-26",
+"time": "20:00",
+"status": "onsale",
+"venue": "New Jersey Performing Arts Center",
+"venueCity": "Newark",
+"state": "NJ",
+"address": "1 Center Street",
+"lat": 40.739502,
+"lng": -74.16809,
+"url": "https://www.ticketmaster.com/aaron-branch-newark-new-jersey-02-26-2027/event/00006582C9A6F1F3",
+"priceMin": null,
+"priceMax": null,
+"subGenre": "Comedy",
+"attractions": [
+"Aaron Branch"
+],
+"ageRestricted": false
+},
+{
+"city": "NYC",
+"id": "G5vVZ_dhlJfEw",
+"name": "Italian Bred Comedy Show",
+"date": "2027-02-26",
+"time": "20:00",
+"status": "rescheduled",
+"venue": "Palace Theatre Stamford",
+"venueCity": "Stamford",
+"state": "CT",
+"address": "61 Atlantic St.",
+"lat": 41.0507831,
+"lng": -73.5395426,
+"url": "https://www.ticketmaster.com/italian-bred-comedy-show-stamford-connecticut-02-26-2027/event/1D006436EB9949F2",
+"priceMin": null,
+"priceMax": null,
+"subGenre": "Comedy",
+"attractions": [
+"Italian Bred Comedy Show"
+],
+"ageRestricted": false
+},
+{
+"city": "NYC",
+"id": "k7vGF_fTACS4Z",
+"name": "MOJO BROOKZZ: OUTTA POCKET TOUR",
+"date": "2027-02-26",
+"time": "21:45",
+"status": "onsale",
+"venue": "New Jersey Performing Arts Center",
+"venueCity": "Newark",
+"state": "NJ",
+"address": "1 Center Street",
+"lat": 40.739502,
+"lng": -74.16809,
+"url": "https://www.ticketmaster.com/mojo-brookzz-outta-pocket-tour-newark-new-jersey-02-26-2027/event/0000654FC53B3540",
+"priceMin": null,
+"priceMax": null,
+"subGenre": "Comedy",
+"attractions": [
+"Mojo Brookzz"
+],
+"ageRestricted": false
+},
+{
+"city": "NYC",
+"id": "rZ7HnEZ1A47ofS",
+"name": "Michael Yo",
+"date": "2027-02-26",
+"time": "21:45",
+"status": "onsale",
+"venue": "West Nyack Levity Live",
+"venueCity": "West Nyack",
+"state": "NY",
+"address": "4210 Palisades Center Dr A - 401",
+"lat": 41.098096,
+"lng": -73.957775,
+"url": "https://www.ticketweb.com/event/michael-yo-west-nyack-levity-live-tickets/15111533",
+"priceMin": 31.14,
+"priceMax": 101.65,
+"subGenre": "Comedy",
+"attractions": [
+"Michael Yo"
+],
+"ageRestricted": false
+},
+{
+"city": "NYC",
+"id": "1kGZvPO8GAuSjVw",
+"name": "Nish Kumar: Angry Humour From A Really Nice Guy",
+"date": "2027-02-26",
+"time": "22:00",
+"status": "onsale",
+"venue": "The Bell House",
+"venueCity": "Brooklyn",
+"state": "NY",
+"address": "149 7th Street",
+"lat": 40.67373,
+"lng": -73.99156,
+"url": "https://www.ticketmaster.com/nish-kumar-angry-humour-from-a-brooklyn-new-york-02-26-2027/event/300065810DCDCD32",
+"priceMin": null,
+"priceMax": null,
+"subGenre": "Comedy",
+"attractions": [
+"Nish Kumar"
 ],
 "ageRestricted": false
 },
@@ -43601,50 +45386,6 @@
 },
 {
 "city": "ORL",
-"id": "17FOv0G61MEmnkZ",
-"name": "Matt Mathews: Not What I Ordered World Tour",
-"date": "2026-12-18",
-"time": "19:00",
-"status": "onsale",
-"venue": "Maxwell C. King Center for the Performing Arts",
-"venueCity": "Melbourne",
-"state": "FL",
-"address": "3865 N Wickham Rd",
-"lat": 28.170702,
-"lng": -80.6718609,
-"url": "https://www.kingcenter.com/events/detail/matt-mathews-1",
-"priceMin": null,
-"priceMax": null,
-"subGenre": "Comedy",
-"attractions": [
-"Matt Mathews"
-],
-"ageRestricted": false
-},
-{
-"city": "ORL",
-"id": "17FOv0G6u5hOdbJ",
-"name": "Matt Mathews: Not What I Ordered World Tour",
-"date": "2026-12-18",
-"time": "22:15",
-"status": "onsale",
-"venue": "Maxwell C. King Center for the Performing Arts",
-"venueCity": "Melbourne",
-"state": "FL",
-"address": "3865 N Wickham Rd",
-"lat": 28.170702,
-"lng": -80.6718609,
-"url": "https://kingcenter.evenue.net/cgi-bin/ncommerce3/SEGetEventInfo?ticketCode=GS:ARTS:KC19:121826B:&linkID=king-arts&dataAccId=246&locale=en_US&siteId=ev_king-arts",
-"priceMin": null,
-"priceMax": null,
-"subGenre": "Comedy",
-"attractions": [
-"Matt Mathews"
-],
-"ageRestricted": false
-},
-{
-"city": "ORL",
 "id": "Z7r9jZ1A707qd",
 "name": "Jeffrey Keller",
 "date": "2026-12-20",
@@ -43824,72 +45565,6 @@
 "subGenre": "Comedy",
 "attractions": [
 "Lewis Black"
-],
-"ageRestricted": false
-},
-{
-"city": "PHL",
-"id": "vvG1FZ_CGef3kM",
-"name": "Vladimir Caamaño",
-"date": "2026-12-18",
-"time": "19:00",
-"status": "onsale",
-"venue": "Punch Line Philly",
-"venueCity": "Philadelphia",
-"state": "PA",
-"address": "33 E. Laurel Street",
-"lat": 39.965819,
-"lng": -75.134752,
-"url": "https://www.ticketmaster.com/vladimir-caamano-philadelphia-pennsylvania-12-18-2026/event/020064E3025121B7",
-"priceMin": null,
-"priceMax": null,
-"subGenre": "Comedy",
-"attractions": [
-"Vladimir Caamano"
-],
-"ageRestricted": false
-},
-{
-"city": "PHL",
-"id": "vv1AOvPu8GAGJBOo",
-"name": "Keropi Sánchez: Remastered (en Español)",
-"date": "2026-12-18",
-"time": "21:30",
-"status": "cancelled",
-"venue": "Punch Line Philly",
-"venueCity": "Philadelphia",
-"state": "PA",
-"address": "33 E. Laurel Street",
-"lat": 39.965819,
-"lng": -75.134752,
-"url": "https://www.ticketmaster.com/keropi-sanchez-remastered-en-espanol-philadelphia-pennsylvania-12-18-2026/event/020065350C9BA811",
-"priceMin": null,
-"priceMax": null,
-"subGenre": "Comedy",
-"attractions": [
-"Keropi Sanchez"
-],
-"ageRestricted": false
-},
-{
-"city": "PHL",
-"id": "vv1AeZk4zGkddVFQ2",
-"name": "Comedy Allstars",
-"date": "2026-12-18",
-"time": "21:30",
-"status": "onsale",
-"venue": "Punch Line Philly",
-"venueCity": "Philadelphia",
-"state": "PA",
-"address": "33 E. Laurel Street",
-"lat": 39.965819,
-"lng": -75.134752,
-"url": "https://www.ticketmaster.com/comedy-allstars-philadelphia-pennsylvania-12-18-2026/event/02006578C3D0868F",
-"priceMin": null,
-"priceMax": null,
-"subGenre": "Comedy",
-"attractions": [
-"Comedy Allstars"
 ],
 "ageRestricted": false
 },
@@ -45773,6 +47448,94 @@
 "ageRestricted": false
 },
 {
+"city": "PHL",
+"id": "vv16eZk4-vKZAG85AF",
+"name": "T.J. Miller",
+"date": "2027-02-26",
+"time": "19:00",
+"status": "onsale",
+"venue": "Punch Line Philly",
+"venueCity": "Philadelphia",
+"state": "PA",
+"address": "33 E. Laurel Street",
+"lat": 39.965819,
+"lng": -75.134752,
+"url": "https://www.ticketmaster.com/tj-miller-philadelphia-pennsylvania-02-26-2027/event/02006561053BFA47",
+"priceMin": null,
+"priceMax": null,
+"subGenre": "Comedy",
+"attractions": [
+"T.J. Miller"
+],
+"ageRestricted": false
+},
+{
+"city": "PHL",
+"id": "Z7r9jZ1AAvwZ4",
+"name": "Amber Autry - All Ages (Mature Content)",
+"date": "2027-02-26",
+"time": "19:00",
+"status": "onsale",
+"venue": "Keswick Theatre",
+"venueCity": "Glenside",
+"state": "PA",
+"address": "291 Keswick Ave. & Easton Rd.",
+"lat": 40.1012,
+"lng": -75.172203,
+"url": "https://www.ticketmaster.com/event/Z7r9jZ1AAvwZ4",
+"priceMin": null,
+"priceMax": null,
+"subGenre": "Comedy",
+"attractions": [
+"Amber Autry"
+],
+"ageRestricted": false
+},
+{
+"city": "PHL",
+"id": "vv16eZk4-vKZA285AC",
+"name": "T.J. Miller",
+"date": "2027-02-26",
+"time": "21:15",
+"status": "onsale",
+"venue": "Punch Line Philly",
+"venueCity": "Philadelphia",
+"state": "PA",
+"address": "33 E. Laurel Street",
+"lat": 39.965819,
+"lng": -75.134752,
+"url": "https://www.ticketmaster.com/tj-miller-philadelphia-pennsylvania-02-26-2027/event/02006561053EFA4D",
+"priceMin": null,
+"priceMax": null,
+"subGenre": "Comedy",
+"attractions": [
+"T.J. Miller"
+],
+"ageRestricted": false
+},
+{
+"city": "PHL",
+"id": "Z7r9jZ1AAAZ_4",
+"name": "Amber Autry",
+"date": "2027-02-26",
+"time": "21:30",
+"status": "onsale",
+"venue": "Keswick Theatre",
+"venueCity": "Glenside",
+"state": "PA",
+"address": "291 Keswick Ave. & Easton Rd.",
+"lat": 40.1012,
+"lng": -75.172203,
+"url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAZ_4",
+"priceMin": null,
+"priceMax": null,
+"subGenre": "Comedy",
+"attractions": [
+"Amber Autry"
+],
+"ageRestricted": false
+},
+{
 "city": "PHX",
 "id": "17k8v0G62k0Og8a",
 "name": "Nikki Glaser: The Stunning Tour",
@@ -46282,7 +48045,7 @@
 "name": "Bert Kreischer | Official Ticket + Hotel Packages",
 "date": "2027-02-06",
 "time": "19:00",
-"status": "offsale",
+"status": "onsale",
 "venue": "The Showroom at Wild Horse Pass",
 "venueCity": "Chandler",
 "state": "AZ",
@@ -46304,7 +48067,7 @@
 "name": "Bert Kreischer Permission to Party",
 "date": "2027-02-06",
 "time": "19:00",
-"status": "offsale",
+"status": "onsale",
 "venue": "The Showroom at Wild Horse Pass",
 "venueCity": "Chandler",
 "state": "AZ",
@@ -46326,7 +48089,7 @@
 "name": "Bert Kreischer | Official Ticket + Hotel Packages",
 "date": "2027-02-06",
 "time": "22:00",
-"status": "offsale",
+"status": "onsale",
 "venue": "The Showroom at Wild Horse Pass",
 "venueCity": "Chandler",
 "state": "AZ",
@@ -46348,7 +48111,7 @@
 "name": "Bert Kreischer Permission to Party",
 "date": "2027-02-06",
 "time": "22:00",
-"status": "offsale",
+"status": "onsale",
 "venue": "The Showroom at Wild Horse Pass",
 "venueCity": "Chandler",
 "state": "AZ",
@@ -46587,46 +48350,24 @@
 "ageRestricted": false
 },
 {
-"city": "PIT",
-"id": "rZ7HnEZ1Af0vJK",
-"name": "Ms. Pat",
-"date": "2026-12-18",
-"time": "19:00",
+"city": "PHX",
+"id": "1A_ZkffGkdSP1MV",
+"name": "Kathleen Madigan",
+"date": "2027-02-26",
+"time": "20:00",
 "status": "onsale",
-"venue": "Pittsburgh Improv",
-"venueCity": "Pittsburgh",
-"state": "PA",
-"address": "166 East Bridge St",
-"lat": 40.408945,
-"lng": -79.914301,
-"url": "https://www.ticketweb.com/event/ms-pat-pittsburgh-improv-tickets/14901993",
-"priceMin": 37.17,
-"priceMax": 107.72,
+"venue": "Talking Stick Resort",
+"venueCity": "Scottsdale",
+"state": "AZ",
+"address": "9800 E. Talking Stick Way",
+"lat": 33.5385959,
+"lng": -111.8656895,
+"url": "https://www.ticketmaster.com/kathleen-madigan-scottsdale-arizona-02-26-2027/event/19006514F394ADF4",
+"priceMin": null,
+"priceMax": null,
 "subGenre": "Comedy",
 "attractions": [
-"Ms. Pat"
-],
-"ageRestricted": false
-},
-{
-"city": "PIT",
-"id": "rZ7HnEZ1Af0eZK",
-"name": "Ms. Pat",
-"date": "2026-12-18",
-"time": "21:30",
-"status": "onsale",
-"venue": "Pittsburgh Improv",
-"venueCity": "Pittsburgh",
-"state": "PA",
-"address": "166 East Bridge St",
-"lat": 40.408945,
-"lng": -79.914301,
-"url": "https://www.ticketweb.com/event/ms-pat-pittsburgh-improv-tickets/14902013",
-"priceMin": 37.17,
-"priceMax": 107.72,
-"subGenre": "Comedy",
-"attractions": [
-"Ms. Pat"
+"Kathleen Madigan"
 ],
 "ageRestricted": false
 },
@@ -47622,50 +49363,6 @@
 },
 {
 "city": "SAN",
-"id": "vvG1IZ_GXTqbmS",
-"name": "Matt McCusker: The Healing Frequency Tour",
-"date": "2026-12-18",
-"time": "19:00",
-"status": "onsale",
-"venue": "Balboa Theatre",
-"venueCity": "San Diego",
-"state": "CA",
-"address": "868 Fourth Avenue",
-"lat": 32.7143327,
-"lng": -117.1612254,
-"url": "https://www.ticketmaster.com/matt-mccusker-the-healing-frequency-tour-san-diego-california-12-18-2026/event/0A0064CFBF758BB3",
-"priceMin": null,
-"priceMax": null,
-"subGenre": "Comedy",
-"attractions": [
-"Matt McCusker"
-],
-"ageRestricted": false
-},
-{
-"city": "SAN",
-"id": "vvG1IZ_2bvNrv5",
-"name": "Anthony Jeselnik: Wrath of Man",
-"date": "2026-12-18",
-"time": "19:30",
-"status": "onsale",
-"venue": "Jacobs Music Center",
-"venueCity": "San Diego",
-"state": "CA",
-"address": "750 B Street",
-"lat": 32.718667,
-"lng": -117.157901,
-"url": "https://www.ticketmaster.com/anthony-jeselnik-wrath-of-man-san-diego-california-12-18-2026/event/0A0064F6018DE04B",
-"priceMin": null,
-"priceMax": null,
-"subGenre": "Comedy",
-"attractions": [
-"Anthony Jeselnik"
-],
-"ageRestricted": false
-},
-{
-"city": "SAN",
 "id": "vvG1IZ_p5kZUB0",
 "name": "NURSE JOHN: AGAINST MEDICAL ADVICE: READMITTED",
 "date": "2027-01-08",
@@ -48123,28 +49820,6 @@
 "subGenre": "Comedy",
 "attractions": [
 "Small Town Murder Podcast"
-],
-"ageRestricted": false
-},
-{
-"city": "SEA",
-"id": "vvG1HZ_6lxCGBz",
-"name": "Dusty Slay: The Neighborhood Guy",
-"date": "2026-12-18",
-"time": "19:00",
-"status": "onsale",
-"venue": "Moore Theatre",
-"venueCity": "Seattle",
-"state": "WA",
-"address": "1932 2nd Ave",
-"lat": 47.61196,
-"lng": -122.34142,
-"url": "https://www.ticketmaster.com/dusty-slay-the-neighborhood-guy-seattle-washington-12-18-2026/event/0F00647AE238CEB8",
-"priceMin": null,
-"priceMax": null,
-"subGenre": "Comedy",
-"attractions": [
-"Dusty Slay"
 ],
 "ageRestricted": false
 },
@@ -49355,160 +51030,6 @@
 "subGenre": "Comedy",
 "attractions": [
 "Donnell Rawlings"
-],
-"ageRestricted": false
-},
-{
-"city": "SFO",
-"id": "G5vYZ_A5ZMtw6",
-"name": "Ali Wong Live",
-"date": "2026-12-18",
-"time": "19:00",
-"status": "onsale",
-"venue": "The Masonic",
-"venueCity": "San Francisco",
-"state": "CA",
-"address": "1111 California St",
-"lat": 37.791419,
-"lng": -122.413293,
-"url": "https://www.ticketmaster.com/ali-wong-live-san-francisco-california-12-18-2026/event/1C006452C0DE9C87",
-"priceMin": null,
-"priceMax": null,
-"subGenre": "Comedy",
-"attractions": [
-"Ali Wong"
-],
-"ageRestricted": false
-},
-{
-"city": "SFO",
-"id": "G5vYZ_Ch2QvMf",
-"name": "Emily Catalano - SOLD OUT",
-"date": "2026-12-18",
-"time": "19:00",
-"status": "onsale",
-"venue": "Punch Line Comedy Club - San Francisco",
-"venueCity": "San Francisco",
-"state": "CA",
-"address": "444 Battery Street",
-"lat": 37.79550849,
-"lng": -122.40013361,
-"url": "https://www.ticketmaster.com/emily-catalano-sold-out-san-francisco-california-12-18-2026/event/1C0064E6CF681DD4",
-"priceMin": null,
-"priceMax": null,
-"subGenre": "Comedy",
-"attractions": [
-"Emily Catalano"
-],
-"ageRestricted": false
-},
-{
-"city": "SFO",
-"id": "G5vYZ_o0bhkGF",
-"name": "Rachel Feinstein",
-"date": "2026-12-18",
-"time": "19:00",
-"status": "onsale",
-"venue": "Cobb's Comedy Club",
-"venueCity": "San Francisco",
-"state": "CA",
-"address": "915 Columbus Avenue ",
-"lat": 37.802909,
-"lng": -122.414217,
-"url": "https://www.ticketmaster.com/rachel-feinstein-san-francisco-california-12-18-2026/event/1C006519186C6308",
-"priceMin": null,
-"priceMax": null,
-"subGenre": "Comedy",
-"attractions": [
-"Rachel Feinstein"
-],
-"ageRestricted": false
-},
-{
-"city": "SFO",
-"id": "rZ7HnEZ1Af--pK",
-"name": "Jason Cheny",
-"date": "2026-12-18",
-"time": "19:30",
-"status": "onsale",
-"venue": "San Jose Improv",
-"venueCity": "San Jose",
-"state": "CA",
-"address": "62 S Second St",
-"lat": 37.335634,
-"lng": -121.887954,
-"url": "https://www.ticketweb.com/event/jason-cheny-san-jose-improv-tickets/14861593",
-"priceMin": 0.0,
-"priceMax": 0.0,
-"subGenre": "Comedy",
-"attractions": [
-"Jason Cheny"
-],
-"ageRestricted": false
-},
-{
-"city": "SFO",
-"id": "G5vYZ_Ch2hvMH",
-"name": "Emily Catalano - SOLD OUT",
-"date": "2026-12-18",
-"time": "21:15",
-"status": "onsale",
-"venue": "Punch Line Comedy Club - San Francisco",
-"venueCity": "San Francisco",
-"state": "CA",
-"address": "444 Battery Street",
-"lat": 37.79550849,
-"lng": -122.40013361,
-"url": "https://www.ticketmaster.com/emily-catalano-sold-out-san-francisco-california-12-18-2026/event/1C0064E6CF6C1DFC",
-"priceMin": null,
-"priceMax": null,
-"subGenre": "Comedy",
-"attractions": [
-"Emily Catalano"
-],
-"ageRestricted": false
-},
-{
-"city": "SFO",
-"id": "G5vYZ_97d1bq4",
-"name": "Roast Battle Bay Area",
-"date": "2026-12-18",
-"time": "21:30",
-"status": "onsale",
-"venue": "Cobb's Comedy Club",
-"venueCity": "San Francisco",
-"state": "CA",
-"address": "915 Columbus Avenue ",
-"lat": 37.802909,
-"lng": -122.414217,
-"url": "https://www.ticketmaster.com/roast-battle-bay-area-san-francisco-california-12-18-2026/event/1C00657103298755",
-"priceMin": null,
-"priceMax": null,
-"subGenre": "Comedy",
-"attractions": [
-"Roast Battle Bay Area"
-],
-"ageRestricted": false
-},
-{
-"city": "SFO",
-"id": "rZ7HnEZ1Af--bd",
-"name": "Jason Cheny",
-"date": "2026-12-18",
-"time": "21:45",
-"status": "onsale",
-"venue": "San Jose Improv",
-"venueCity": "San Jose",
-"state": "CA",
-"address": "62 S Second St",
-"lat": 37.335634,
-"lng": -121.887954,
-"url": "https://www.ticketweb.com/event/jason-cheny-san-jose-improv-tickets/14861603",
-"priceMin": 0.0,
-"priceMax": 0.0,
-"subGenre": "Comedy",
-"attractions": [
-"Jason Cheny"
 ],
 "ageRestricted": false
 },
@@ -53591,7 +55112,7 @@
 "name": "Cobb's Comedy Showcase",
 "date": "2027-02-05",
 "time": "21:30",
-"status": "offsale",
+"status": "onsale",
 "venue": "Cobb's Comedy Club",
 "venueCity": "San Francisco",
 "state": "CA",
@@ -54365,7 +55886,7 @@
 "name": "Get It?! Gameshow",
 "date": "2027-02-17",
 "time": "19:30",
-"status": "offsale",
+"status": "onsale",
 "venue": "Cobb's Comedy Club",
 "venueCity": "San Francisco",
 "state": "CA",
@@ -54934,6 +56455,182 @@
 "ageRestricted": false
 },
 {
+"city": "SFO",
+"id": "G5vYZ_b33D_-9",
+"name": "Max Amini Live in San Jose!",
+"date": "2027-02-26",
+"time": "18:00",
+"status": "onsale",
+"venue": "San Jose Civic",
+"venueCity": "San Jose",
+"state": "CA",
+"address": "135 San Carlos St.",
+"lat": 37.33046417,
+"lng": -121.88966811,
+"url": "https://www.ticketmaster.com/max-amini-live-in-san-jose-san-jose-california-02-26-2027/event/1C00658492ED9857",
+"priceMin": null,
+"priceMax": null,
+"subGenre": "Comedy",
+"attractions": [
+"Max Amini"
+],
+"ageRestricted": true
+},
+{
+"city": "SFO",
+"id": "G5vYZ_35ZyXbq",
+"name": "Jared Freid",
+"date": "2027-02-26",
+"time": "19:00",
+"status": "onsale",
+"venue": "Cobb's Comedy Club",
+"venueCity": "San Francisco",
+"state": "CA",
+"address": "915 Columbus Avenue ",
+"lat": 37.802909,
+"lng": -122.414217,
+"url": "https://www.ticketmaster.com/jared-freid-san-francisco-california-02-26-2027/event/1C006522C0E7E61D",
+"priceMin": null,
+"priceMax": null,
+"subGenre": "Comedy",
+"attractions": [
+"Jared Freid"
+],
+"ageRestricted": false
+},
+{
+"city": "SFO",
+"id": "rZ7HnEZ1Af0yJd",
+"name": "Brad Williams",
+"date": "2027-02-26",
+"time": "19:00",
+"status": "onsale",
+"venue": "San Jose Improv",
+"venueCity": "San Jose",
+"state": "CA",
+"address": "62 S Second St",
+"lat": 37.335634,
+"lng": -121.887954,
+"url": "https://www.ticketweb.com/event/brad-williams-san-jose-improv-tickets/14939983",
+"priceMin": 49.22,
+"priceMax": 119.88,
+"subGenre": "Comedy",
+"attractions": [
+"Brad Williams"
+],
+"ageRestricted": false
+},
+{
+"city": "SFO",
+"id": "G5vYZ_pw2q9Tf",
+"name": "Ben Schwartz & Friends",
+"date": "2027-02-26",
+"time": "19:30",
+"status": "onsale",
+"venue": "The Masonic",
+"venueCity": "San Francisco",
+"state": "CA",
+"address": "1111 California St",
+"lat": 37.791419,
+"lng": -122.413293,
+"url": "https://www.ticketmaster.com/ben-schwartz-friends-san-francisco-california-02-26-2027/event/1C00656C8F757FD4",
+"priceMin": null,
+"priceMax": null,
+"subGenre": "Comedy",
+"attractions": [
+"Ben Schwartz"
+],
+"ageRestricted": false
+},
+{
+"city": "SFO",
+"id": "G5vYZ_1KLayEB",
+"name": "Leslie Liao",
+"date": "2027-02-26",
+"time": "19:30",
+"status": "rescheduled",
+"venue": "Punch Line Comedy Club - San Francisco",
+"venueCity": "San Francisco",
+"state": "CA",
+"address": "444 Battery Street",
+"lat": 37.79550849,
+"lng": -122.40013361,
+"url": "https://www.ticketmaster.com/leslie-liao-san-francisco-california-02-26-2027/event/1C0064A4DF2799FA",
+"priceMin": null,
+"priceMax": null,
+"subGenre": "Comedy",
+"attractions": [
+"Leslie Liao"
+],
+"ageRestricted": false
+},
+{
+"city": "SFO",
+"id": "G5vYZ_bUHuQ9L",
+"name": "Max Amini Live in San Jose!",
+"date": "2027-02-26",
+"time": "21:00",
+"status": "onsale",
+"venue": "San Jose Civic",
+"venueCity": "San Jose",
+"state": "CA",
+"address": "135 San Carlos St.",
+"lat": 37.33046417,
+"lng": -121.88966811,
+"url": "https://www.ticketmaster.com/max-amini-live-in-san-jose-san-jose-california-02-26-2027/event/1C00658DBC35A5DF",
+"priceMin": null,
+"priceMax": null,
+"subGenre": "Comedy",
+"attractions": [
+"Max Amini"
+],
+"ageRestricted": true
+},
+{
+"city": "SFO",
+"id": "G5vYZ_35ZDrbS",
+"name": "Jared Freid",
+"date": "2027-02-26",
+"time": "21:15",
+"status": "onsale",
+"venue": "Cobb's Comedy Club",
+"venueCity": "San Francisco",
+"state": "CA",
+"address": "915 Columbus Avenue ",
+"lat": 37.802909,
+"lng": -122.414217,
+"url": "https://www.ticketmaster.com/jared-freid-san-francisco-california-02-26-2027/event/1C006522C0EDE633",
+"priceMin": null,
+"priceMax": null,
+"subGenre": "Comedy",
+"attractions": [
+"Jared Freid"
+],
+"ageRestricted": false
+},
+{
+"city": "SFO",
+"id": "G5vYZ_1KLFtEx",
+"name": "Leslie Liao",
+"date": "2027-02-26",
+"time": "21:45",
+"status": "rescheduled",
+"venue": "Punch Line Comedy Club - San Francisco",
+"venueCity": "San Francisco",
+"state": "CA",
+"address": "444 Battery Street",
+"lat": 37.79550849,
+"lng": -122.40013361,
+"url": "https://www.ticketmaster.com/leslie-liao-san-francisco-california-02-26-2027/event/1C0064A4DF2299E2",
+"priceMin": null,
+"priceMax": null,
+"subGenre": "Comedy",
+"attractions": [
+"Leslie Liao"
+],
+"ageRestricted": false
+},
+{
 "city": "STL",
 "id": "1A-ZkfsGkdxvEmy",
 "name": "Charlie Berens: The Lost and Found Tour",
@@ -55044,93 +56741,26 @@
 "ageRestricted": true
 },
 {
-"city": "TPA",
-"id": "vvG1VZ_FErRmsj",
-"name": "JOSH JOHNSON'S COMEDY BAND CAMP",
-"date": "2026-12-18",
-"time": "19:00",
-"status": "onsale",
-"venue": "Mahaffey Theater",
-"venueCity": "St Petersburg",
-"state": "FL",
-"address": "400 1st Street S",
-"lat": 27.767075,
-"lng": -82.632401,
-"url": "https://www.ticketmaster.com/josh-johnsons-comedy-band-camp-st-petersburg-florida-12-18-2026/event/0D006489DEBEEC5C",
-"priceMin": null,
-"priceMax": null,
-"subGenre": "Comedy",
-"attractions": [
-"Josh Johnson"
-],
-"ageRestricted": false
-},
-{
-"city": "TPA",
-"id": "vvG1VZ_8DYZ9BT",
-"name": "CHELSEA HANDLER: THE HIGH AND MIGHTY TOUR",
-"date": "2026-12-18",
+"city": "STL",
+"id": "vv1AkZkfUGkdf5eA-",
+"name": "Jeff Foxworthy",
+"date": "2027-02-26",
 "time": "20:00",
 "status": "onsale",
-"venue": "Tampa Theatre",
-"venueCity": "Tampa",
-"state": "FL",
-"address": "711 North Franklin St",
-"lat": 27.9503334,
-"lng": -82.45911,
-"url": "https://www.etix.com/ticket/p/90469960/chelsea-handlerthe-high-and-mighty-tour-tampa-historic-duncan-auditorium",
+"venue": "River City Casino & Hotel",
+"venueCity": "Saint Louis",
+"state": "MO",
+"address": "777 River City Casino Blvd",
+"lat": 38.53548802,
+"lng": -90.26579954,
+"url": "https://www.ticketmaster.com/jeff-foxworthy-saint-louis-missouri-02-26-2027/event/06006536D42C2161",
 "priceMin": null,
 "priceMax": null,
 "subGenre": "Comedy",
 "attractions": [
-"Chelsea Handler"
-],
-"ageRestricted": false
-},
-{
-"city": "TPA",
-"id": "vvG1VZ_931YJ9G",
-"name": "Laugh Factory Presents - Jamie Kennedy & Mike  E. Winfield",
-"date": "2026-12-18",
-"time": "22:00",
-"status": "onsale",
-"venue": "Seminole Hard Rock Tampa Event Center",
-"venueCity": "Tampa",
-"state": "FL",
-"address": "5223 N. Orient Road",
-"lat": 27.993871,
-"lng": -82.37106,
-"url": "https://www.ticketmaster.com/laugh-factory-presents-jamie-kennedy-mike-tampa-florida-12-18-2026/event/0D0065748AC265CC",
-"priceMin": null,
-"priceMax": null,
-"subGenre": "Comedy",
-"attractions": [
-"Jamie Kennedy",
-"Mike E. Winfield"
+"Jeff Foxworthy"
 ],
 "ageRestricted": true
-},
-{
-"city": "TPA",
-"id": "vvG1VZ_3KSD8wD",
-"name": "CHELSEA HANDLER: THE HIGH AND MIGHTY TOUR",
-"date": "2026-12-18",
-"time": "22:30",
-"status": "onsale",
-"venue": "Tampa Theatre",
-"venueCity": "Tampa",
-"state": "FL",
-"address": "711 North Franklin St",
-"lat": 27.9503334,
-"lng": -82.45911,
-"url": "https://www.etix.com/ticket/p/43367657/chelsea-handlerthe-high-and-mighty-tour-tampa-historic-duncan-auditorium",
-"priceMin": null,
-"priceMax": null,
-"subGenre": "Comedy",
-"attractions": [
-"Chelsea Handler"
-],
-"ageRestricted": false
 },
 {
 "city": "TPA",
