@@ -507,6 +507,7 @@ const V={
  livephl:{n:"Live! Event Center at Live! Casino Philadelphia",area:"900 Packer Ave · South Philadelphia",b:"Philadelphia",c:"PHL",lat:39.9056,lng:-75.1672},
  sjimprov:{n:"San Jose Improv",area:"62 S 2nd St · Downtown",b:"San Jose",c:"SFO",lat:37.3356,lng:-121.888},
  bgcc:{n:"Brad Garrett's Comedy Club",area:"MGM Grand",b:"Las Vegas",c:"LAS",lat:36.1024,lng:-115.17},
+ hardrockgary:{n:"Hard Rock Live Northern Indiana",area:"Hard Rock Casino, 5400 W 29th Ave",b:"Gary, IN",c:"CHI",lat:41.5667,lng:-87.404},
 // <tm-venues>  (added automatically from the Ticketmaster feed; rebuilt each update)
  tm_trilith_live:{n:"Trilith LIVE",area:"Fayetteville",b:"GA",c:"ATL",lat:33.4726,lng:-84.5068},
  tm_moody_center_atx:{n:"Moody Center ATX",area:"Austin",b:"TX",c:"AUS",lat:30.2807,lng:-97.7308},
@@ -536,7 +537,6 @@ const V={
  tm_hollywood_casino_aurora:{n:"Hollywood Casino Aurora",area:"Aurora",b:"IL",c:"CHI",lat:41.8061,lng:-88.2828},
  tm_the_den_theatre:{n:"The Den Theatre",area:"Chicago",b:"IL",c:"CHI",lat:41.9022,lng:-87.6726},
  tm_uic_dorin_forum:{n:"UIC Dorin Forum",area:"Chicago",b:"IL",c:"CHI",lat:41.8671,lng:-87.6462},
- tm_hard_rock_live_northern_indi:{n:"Hard Rock Live Northern Indiana",area:"Gary",b:"IN",c:"CHI",lat:41.5667,lng:-87.4040},
  tm_rosemont_theatre:{n:"Rosemont Theatre",area:"Rosemont",b:"IL",c:"CHI",lat:41.9766,lng:-87.8637},
  tm_the_andrew_j_brady_music_cen:{n:"The Andrew J Brady Music Center",area:"Cincinnati",b:"OH",c:"CIN",lat:39.0967,lng:-84.5135},
  tm_heritage_bank_center:{n:"Heritage Bank Center",area:"Cincinnati",b:"OH",c:"CIN",lat:39.0979,lng:-84.5041},
@@ -692,6 +692,7 @@ for(const k in V)V[k].c??=(V[k].b==="Philadelphia"?"PHL":"NYC");
 // Venues' own websites / box offices. Ticket buttons use these instead of
 // listing or resale sites whenever a show's link points at one of those.
 const SITES={
+ hardrockgary:"https://www.livenation.com/venue/KovZ917AJlp/hard-rock-live-northern-indiana-events",
  bgcc:"https://www.livenation.com/artist/K8vZ9171uS7/brad-garrett-events",
  sjimprov:"https://improv.com/sanjose/",
  livephl:"https://www.livecasinohotel.com/philadelphia",
@@ -1516,6 +1517,7 @@ const RAW=[
  ["2027-04-01","19:00","Grace and Mamrie: This Might Get Weird","Grace and Mamrie","empire",S,"https://empirecomedyme.com/show/grace-and-mamrie-present-this-might-get-weird",null,["21"]],
  ["2027-04-04","18:00","Eddie Pepitone","Eddie Pepitone","empire",S,"https://empirecomedyme.com/show/eddie-pepitone",null,["21"]],
  // Chicago
+ ["2027-03-06","","Tom Segura: Preposterous","Tom Segura","hardrockgary",S,"https://www.ticketmaster.com/tom-segura-preposterous-gary-indiana-03-06-2027/event/0500653800356D97",null],
  ["2027-05-15","","Jiaoying Summers","Jiaoying Summers","chimprov",S,"https://improv.com/chicago/comic/jiaoying+summers/",null],
  ["2027-05-14","","Jiaoying Summers","Jiaoying Summers","chimprov",S,"https://improv.com/chicago/comic/jiaoying+summers/",null],
  ["2027-04-25","","Jay Pharoah","Jay Pharoah","chimprov",S,"https://improv.com/chicago/comic/jay+pharoah/",null],
@@ -4821,7 +4823,7 @@ const RAW=[
  ["2027-02-07","19:30","GenX Takeover Comedy Tour","GenX Takeover Comedy Tour","tm_north_theatre_at_north_shore",S,"https://www.ticketmaster.com/genx-takeover-comedy-tour-skokie-illinois-02-07-2027/event/07006545AF473C44",null],
  ["2027-02-11","18:30","Chicago Comedy Club","Chicago Comedy Club","tm_foundation_room_at_house_of_",S,"https://www.ticketmaster.com/chicago-comedy-club-chicago-illinois-02-11-2027/event/0400658538AE0C3A",null],
  ["2027-02-12","20:00","Davide De Pierro","Davide De Pierro","tm_north_theatre_at_north_shore",S,"https://www.ticketmaster.com/davide-de-pierro-skokie-illinois-02-12-2027/event/07006536A4FC2E14",null],
- ["2027-02-13","19:00","KATHLEEN MADIGAN: FLYING CATS TOUR","Kathleen Madigan","tm_hard_rock_live_northern_indi",S,"https://www.ticketmaster.com/kathleen-madigan-flying-cats-tour-gary-indiana-02-13-2027/event/0500650818202793",null],
+ ["2027-02-13","19:00","KATHLEEN MADIGAN: FLYING CATS TOUR","Kathleen Madigan","hardrockgary",S,"https://www.ticketmaster.com/kathleen-madigan-flying-cats-tour-gary-indiana-02-13-2027/event/0500650818202793",null],
  ["2027-02-13","19:00","Nephew Tommy & Friends Valentine's Day Comedy Show","Luenell, Damon Williams, Leon Rogers, Michael Colyar","tm_uic_dorin_forum",S,"https://www.ticketmaster.com/nephew-tommy-friends-valentines-day-comedy-chicago-illinois-02-13-2027/event/0400653EEA68F54A",null],
  ["2027-02-19","19:00","Puppers Presents Letterkenny Live","Letterkenny","tm_rosemont_theatre",S,"https://www.ticketmaster.com/puppers-presents-letterkenny-live-rosemont-illinois-02-19-2027/event/040064C6C34AA695",null],
  ["2027-02-19","19:00","Steve Trevino","Steve Treviño","chimprov",S,"https://www.ticketweb.com/event/steve-trevino-chicago-improv-tickets/15065633","$52–72"],
