@@ -176,6 +176,9 @@ GUIDES = [
 # "Latest stories" box on the home and city pages; it stays on /stories/ for good.
 # {{DAY:2026-12-31}} in a story becomes every show on that date, grouped by city, with ticket links.
 STORIES = [
+    ("sf-sketchfest-2027-guide", "SF Sketchfest 2027: What to Know Before You Go",
+     "SF Sketchfest returns January 14-31, 2027, with 230+ shows: Martin Short, a Broad City tribute, Stella at 30, club "
+     "shows at Cobb's and Punch Line, and tips for planning a trip.", "2026-12-24", "2027-01-31"),
     ("comedy-shows-january-2027", "January 2027 in Comedy: The Biggest Shows Coming Up Across the U.S.",
      "The biggest comedy shows of January 2027: John Mulaney's nine-venue NYC run, Dave Chappelle in Milwaukee, arena "
      "shows, big theater tours, Las Vegas headliners and SF Sketchfest.", "2026-12-24", "2027-01-31"),
