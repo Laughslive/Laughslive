@@ -1,5 +1,5 @@
 {
- "_note": "Instagram accounts the Thursday carousel may tag (Meta's API can't search Instagram, so only accounts listed here get tagged). Key = the name as it appears in the listings, value = the Instagram handle without @. Only add an account after checking on Instagram that it's the right one (verified, or clearly the act's or venue's own).",
+ "_note": "Instagram accounts the Thursday carousel may tag (Meta's API can't search Instagram, so only accounts listed here get tagged). Key = the name as it appears in the listings, value = the Instagram handle without @. Only add an account after checking on Instagram that it's the right one (verified, or clearly the act's or venue's own). Accounts added Dec 25, 2026 were confirmed by the owner (tagged by hand) or came from the 8k-view Dec 18-20 carousel. 'Improv' (the chain's account) is a fallback for any Improv club without its own entry; keep it last.",
  "people": {
   "Stephen Lynch": "thestephenlynch",
   "Leanne Morgan": "leannemorgancomedy",
@@ -12,7 +12,15 @@
   "Nikki Glaser": "nikkiglaser",
   "David Cross": "davidcrossofficial",
   "Ali Wong": "aliwong",
-  "Mike Feeney": "iammikefeeney"
+  "Mike Feeney": "iammikefeeney",
+  "Gabriel Iglesias": "fluffyguy",
+  "Sam Morril": "sammorril",
+  "Matt Rife": "mattrife",
+  "Guy Torry": "guytorry",
+  "LeMaire Lee": "lemairelee",
+  "Rex Navarrete": "rexnava",
+  "K-von": "kvoncomedy",
+  "Kvon": "kvoncomedy"
  },
  "venues": {
   "The Observatory North Park": "observatorynorthpark",
@@ -23,6 +31,15 @@
   "Riviera Theatre": "therivierachicago",
   "Kimmel Center": "ensembleartsphilly",
   "Miller Theater": "ensembleartsphilly",
-  "Foxwoods": "foxwoods"
+  "Foxwoods": "foxwoods",
+  "Addison Improv": "addisonimprov",
+  "Pittsburgh Improv": "pittsburghimprov",
+  "Hollywood Improv": "hollywoodimprov",
+  "The Masonic": "sfmasonic",
+  "Neptune Theatre": "neptunetheatre",
+  "Cobb's Comedy Club": "cobbscomedyclub",
+  "Laugh Factory Hollywood": "laughfactoryhw",
+  "Punch Line Irving": "punchlineirving",
+  "Improv": "attheimprov"
  }
 }
