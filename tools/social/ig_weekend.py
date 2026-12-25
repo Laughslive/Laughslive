@@ -52,6 +52,20 @@ def handles():
     return ({fold(k): v for k, v in h.get("people", {}).items()}, {fold(k): v for k, v in h.get("venues", {}).items()})
 
 
+GENERIC = re.compile(r"\b(comedy|comedians?|show|night|nights|stars?|live|improv|holiday|jam|all|open|mic|presents|tour|special|guests?|friends|and|the|of|with|ft|featuring|tbd|tba)\b", re.I)
+
+
+def lookup_ok(kind, name):
+    """Only real-looking names are looked up: a person's 2-3 word name, or a venue name."""
+    name = (name or "").strip()
+    if not name or len(name) > 40 or re.search(r"\d|[&/:!?+@]", name):
+        return False
+    words = name.split()
+    if kind == "person":
+        return 2 <= len(words) <= 3 and all(re.fullmatch(r"[A-Z][\w.'-]*", w) for w in words) and not GENERIC.search(name)
+    return 2 <= len(words) <= 5
+
+
 def find(text, table):
     t = " " + fold(text) + " "
     for name, handle in table.items():
@@ -105,14 +119,21 @@ def main():
     people, venues = handles()
     shows, per = picked["shows"], CFG["per_slide"]
     tags = [[] for _ in jpgs]
+    candidates = [[] for _ in jpgs]  # names with no saved handle: the Cloudflare timer looks these up before posting
     used, n = set(), 0
     for i, s in enumerate(shows):
         slide, row = 1 + i // per, i % per
+        if slide >= len(tags):
+            continue
         y_name, y_venue = CFG["row"](row)
-        for handle, y in ((find(s["who"] + " " + s["title"], people), y_name), (find(s["venue"], venues), y_venue)):
-            if handle and handle not in used and n < 20 and slide < len(tags):
-                tags[slide].append({"username": handle, "x": 0.5, "y": round(y, 3)})
-                used.add(handle); n += 1
+        for kind, name, handle, y in (("person", s["who"], find(s["who"] + " " + s["title"], people), y_name),
+                                      ("venue", re.sub(r"\s*\(.*?\)", "", s["venue"]).strip(), find(s["venue"], venues), y_venue)):
+            if handle:
+                if handle not in used and n < 20:
+                    tags[slide].append({"username": handle, "x": 0.5, "y": round(y, 3)})
+                    used.add(handle); n += 1
+            elif lookup_ok(kind, name):
+                candidates[slide].append({"kind": kind, "name": name, "x": 0.5, "y": round(y, 3)})
 
     # Reel: each slide centred on a 1080x1920 canvas in its own background colour, crossfaded
     d_cover, d_list, d_close = CFG["durations"]
@@ -144,7 +165,8 @@ def main():
     created = datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="seconds")
     caption = info["caption"]
     car = {"id": f"carousel-{fri}", "created": created, "type": "carousel", "weekend": fri,
-           "images": [f"{base}/{os.path.basename(p)}" for p in jpgs], "tags": tags, "caption": caption, "shows": info["shows"]}
+           "images": [f"{base}/{os.path.basename(p)}" for p in jpgs], "tags": tags, "candidates": candidates,
+           "lookup_rules": {"min_followers": 5000, "min_posts": 100}, "caption": caption, "shows": info["shows"]}
     reel = {"id": f"reel-{fri}", "created": created, "type": "reel", "weekend": fri,
             "video": f"{base}/reel.mp4", "cover": f"{base}/cover.jpg", "images": [], "caption": caption}
     json.dump(car, open(os.path.join(out, "carousel.json"), "w"), ensure_ascii=False, indent=1)
@@ -159,7 +181,8 @@ def main():
         shutil.rmtree(os.path.join(OUT_BASE, d))
 
     print(json.dumps({"weekend": fri, "slides": len(jpgs), "reel_seconds": round(total, 1), "shows": info["shows"],
-                      "dropped_by_word_filter": picked.get("dropped", 0), "tags": [t["username"] for s in tags for t in s]},
+                      "dropped_by_word_filter": picked.get("dropped", 0), "tags": [t["username"] for s in tags for t in s],
+                      "to_look_up": [c["name"] for s in candidates for c in s]},
                      ensure_ascii=False, indent=1))
 
 
