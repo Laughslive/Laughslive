@@ -1,21 +1,11 @@
 {
-"fetched": "2026-12-27T15:39:58+00:00",
+"fetched": "2026-12-28T19:27:03+00:00",
 "venues": {
 "dcimprov": {
 "ok": false,
 "read": "2026-12-26T15:17:17+00:00",
-"error": "HTTP Error 500: Internal Server Error",
+"error": "HTTP Error 503: Service Unavailable",
 "shows": [
-{
-"venue": "dcimprov",
-"date": "2026-12-27",
-"time": "18:30",
-"title": "Red Grant",
-"who": "Red Grant",
-"type": "S",
-"url": "https://dcimprov-com.seatengine.com/events/142666",
-"flags": []
-},
 {
 "venue": "dcimprov",
 "date": "2026-12-31",
@@ -1831,7 +1821,7 @@
 "loft": {
 "ok": false,
 "read": "2026-12-26T15:17:17+00:00",
-"error": "HTTP Error 500: Internal Server Error",
+"error": "HTTP Error 503: Service Unavailable",
 "shows": [
 {
 "venue": "loft",
@@ -4518,48 +4508,8 @@
 "capcity": {
 "ok": false,
 "read": "2026-12-26T15:17:17+00:00",
-"error": "HTTP Error 500: Internal Server Error",
+"error": "HTTP Error 503: Service Unavailable",
 "shows": [
-{
-"venue": "capcity",
-"date": "2026-12-27",
-"time": "18:00",
-"title": "Kat Bird · The Red Room",
-"who": "Kat Bird",
-"type": "S",
-"url": "https://www.capcitycomedy.com/events/142598",
-"flags": []
-},
-{
-"venue": "capcity",
-"date": "2026-12-27",
-"time": "18:00",
-"title": "Aries Spears",
-"who": "Aries Spears",
-"type": "S",
-"url": "https://www.capcitycomedy.com/events/143779",
-"flags": []
-},
-{
-"venue": "capcity",
-"date": "2026-12-27",
-"time": "20:15",
-"title": "Kat Bird · The Red Room",
-"who": "Kat Bird",
-"type": "S",
-"url": "https://www.capcitycomedy.com/events/142598",
-"flags": []
-},
-{
-"venue": "capcity",
-"date": "2026-12-27",
-"time": "20:15",
-"title": "Aries Spears",
-"who": "Aries Spears",
-"type": "S",
-"url": "https://www.capcitycomedy.com/events/143779",
-"flags": []
-},
 {
 "venue": "capcity",
 "date": "2026-12-28",
@@ -6985,18 +6935,8 @@
 "heliumatl": {
 "ok": false,
 "read": "2026-12-26T15:17:17+00:00",
-"error": "HTTP Error 500: Internal Server Error",
+"error": "HTTP Error 503: Service Unavailable",
 "shows": [
-{
-"venue": "heliumatl",
-"date": "2026-12-27",
-"time": "19:00",
-"title": "Michael Blackson",
-"who": "Michael Blackson",
-"type": "S",
-"url": "https://atlanta.heliumcomedy.com/shows/397131",
-"flags": []
-},
 {
 "venue": "heliumatl",
 "date": "2026-12-30",
@@ -8972,28 +8912,8 @@
 "helium": {
 "ok": false,
 "read": "2026-12-26T15:17:17+00:00",
-"error": "HTTP Error 500: Internal Server Error",
+"error": "HTTP Error 503: Service Unavailable",
 "shows": [
-{
-"venue": "helium",
-"date": "2026-12-27",
-"time": "19:00",
-"title": "Big Jay Oakerson",
-"who": "Big Jay Oakerson",
-"type": "S",
-"url": "https://philadelphia.heliumcomedy.com/shows/369422",
-"flags": []
-},
-{
-"venue": "helium",
-"date": "2026-12-27",
-"time": "21:15",
-"title": "Big Jay Oakerson",
-"who": "Big Jay Oakerson",
-"type": "S",
-"url": "https://philadelphia.heliumcomedy.com/shows/369424",
-"flags": []
-},
 {
 "venue": "helium",
 "date": "2026-12-28",
@@ -10639,48 +10559,8 @@
 "heliumind": {
 "ok": false,
 "read": "2026-12-26T15:17:17+00:00",
-"error": "HTTP Error 500: Internal Server Error",
+"error": "HTTP Error 503: Service Unavailable",
 "shows": [
-{
-"venue": "heliumind",
-"date": "2026-12-27",
-"time": "18:00",
-"title": "Sheryl Underwood",
-"who": "Sheryl Underwood",
-"type": "S",
-"url": "https://indianapolis.heliumcomedy.com/shows/388239",
-"flags": []
-},
-{
-"venue": "heliumind",
-"date": "2026-12-27",
-"time": "18:00",
-"title": "Zac Townsend · Upstairs",
-"who": "Zac Townsend",
-"type": "S",
-"url": "https://indianapolis.heliumcomedy.com/shows/380232",
-"flags": []
-},
-{
-"venue": "heliumind",
-"date": "2026-12-27",
-"time": "20:30",
-"title": "Zac Townsend · Upstairs",
-"who": "Zac Townsend",
-"type": "S",
-"url": "https://indianapolis.heliumcomedy.com/shows/386556",
-"flags": []
-},
-{
-"venue": "heliumind",
-"date": "2026-12-27",
-"time": "20:30",
-"title": "Sheryl Underwood",
-"who": "Sheryl Underwood",
-"type": "S",
-"url": "https://indianapolis.heliumcomedy.com/shows/388238",
-"flags": []
-},
 {
 "venue": "heliumind",
 "date": "2026-12-28",
@@ -12970,16 +12850,6 @@
 "shows": [
 {
 "venue": "heliumstl",
-"date": "2026-12-27",
-"time": "19:00",
-"title": "David Lucas",
-"who": "David Lucas",
-"type": "S",
-"url": "https://st-louis.heliumcomedy.com/shows/399227",
-"flags": []
-},
-{
-"venue": "heliumstl",
 "date": "2026-12-30",
 "time": "19:30",
 "title": "Charleston White",
@@ -14083,18 +13953,8 @@
 "seaEmerald": {
 "ok": false,
 "read": "2026-12-26T15:17:17+00:00",
-"error": "HTTP Error 500: Internal Server Error",
+"error": "HTTP Error 503: Service Unavailable",
 "shows": [
-{
-"venue": "seaEmerald",
-"date": "2026-12-27",
-"time": "19:00",
-"title": "Lavelle Dontae",
-"who": "Lavelle Dontae",
-"type": "S",
-"url": "https://www.emeraldcitycomedy.com/events/147407",
-"flags": []
-},
 {
 "venue": "seaEmerald",
 "date": "2026-12-30",
@@ -15380,28 +15240,8 @@
 "hilarities": {
 "ok": false,
 "read": "2026-12-26T15:17:17+00:00",
-"error": "HTTP Error 500: Internal Server Error",
+"error": "HTTP Error 503: Service Unavailable",
 "shows": [
-{
-"venue": "hilarities",
-"date": "2026-12-27",
-"time": "19:00",
-"title": "15th Annual Home for the Holidays",
-"who": "",
-"type": "S",
-"url": "https://hilarities.com/shows/393581",
-"flags": []
-},
-{
-"venue": "hilarities",
-"date": "2026-12-27",
-"time": "20:00",
-"title": "Jokes On You",
-"who": "Jokes On You",
-"type": "S",
-"url": "https://hilarities.com/shows/398151",
-"flags": []
-},
 {
 "venue": "hilarities",
 "date": "2026-12-31",
@@ -16847,18 +16687,8 @@
 "standuplive": {
 "ok": false,
 "read": "2026-12-26T15:17:17+00:00",
-"error": "HTTP Error 500: Internal Server Error",
+"error": "HTTP Error 503: Service Unavailable",
 "shows": [
-{
-"venue": "standuplive",
-"date": "2026-12-27",
-"time": "18:00",
-"title": "Tommy Davidson",
-"who": "Tommy Davidson",
-"type": "S",
-"url": "https://phoenix.standuplive.com/events/147293",
-"flags": []
-},
 {
 "venue": "standuplive",
 "date": "2026-12-31",
@@ -17514,7 +17344,7 @@
 "micdrop": {
 "ok": false,
 "read": "2026-12-26T15:17:17+00:00",
-"error": "HTTP Error 500: Internal Server Error",
+"error": "The read operation timed out",
 "shows": [
 {
 "venue": "micdrop",
@@ -18940,28 +18770,8 @@
 },
 "sdMicDrop": {
 "ok": true,
-"read": "2026-12-27T15:39:58+00:00",
+"read": "2026-12-28T19:27:03+00:00",
 "shows": [
-{
-"venue": "sdMicDrop",
-"date": "2026-12-27",
-"time": "18:00",
-"title": "Pride & Seek: the Queer Comedy Show · Gold Room",
-"who": "",
-"type": "S",
-"url": "https://www.micdropcomedysandiego.com/events/146622",
-"flags": []
-},
-{
-"venue": "sdMicDrop",
-"date": "2026-12-27",
-"time": "18:00",
-"title": "The BAD Parenting Comedy Tour",
-"who": "",
-"type": "S",
-"url": "https://www.micdropcomedysandiego.com/events/140538",
-"flags": []
-},
 {
 "venue": "sdMicDrop",
 "date": "2026-12-31",
@@ -21517,18 +21327,8 @@
 "phxTempeImprov": {
 "ok": false,
 "read": "2026-12-26T15:17:17+00:00",
-"error": "HTTP Error 500: Internal Server Error",
+"error": "HTTP Error 503: Service Unavailable",
 "shows": [
-{
-"venue": "phxTempeImprov",
-"date": "2026-12-27",
-"time": "18:00",
-"title": "Katherine Blanford",
-"who": "Katherine Blanford",
-"type": "S",
-"url": "https://www.tempeimprov.com/events/140901",
-"flags": []
-},
 {
 "venue": "phxTempeImprov",
 "date": "2026-12-28",
@@ -22384,18 +22184,8 @@
 "miaimprov": {
 "ok": false,
 "read": "2026-12-26T15:17:17+00:00",
-"error": "HTTP Error 500: Internal Server Error",
+"error": "HTTP Error 503: Service Unavailable",
 "shows": [
-{
-"venue": "miaimprov",
-"date": "2026-12-27",
-"time": "19:00",
-"title": "Live From Vice City, it's Miami's Finest!",
-"who": "",
-"type": "S",
-"url": "https://www.miamiimprov.com/events/150126",
-"flags": []
-},
 {
 "venue": "miaimprov",
 "date": "2026-12-30",
@@ -23411,7 +23201,7 @@
 "acme": {
 "ok": false,
 "read": "2026-12-26T15:17:17+00:00",
-"error": "HTTP Error 500: Internal Server Error",
+"error": "HTTP Error 503: Service Unavailable",
 "shows": [
 {
 "venue": "acme",
