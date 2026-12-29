@@ -1,10 +1,9 @@
 {
-"fetched": "2026-12-28T19:27:03+00:00",
+"fetched": "2026-12-29T16:48:13+00:00",
 "venues": {
 "dcimprov": {
-"ok": false,
-"read": "2026-12-26T15:17:17+00:00",
-"error": "HTTP Error 503: Service Unavailable",
+"ok": true,
+"read": "2026-12-29T16:48:13+00:00",
 "shows": [
 {
 "venue": "dcimprov",
@@ -20,20 +19,20 @@
 "venue": "dcimprov",
 "date": "2026-12-31",
 "time": "19:30",
-"title": "New Year's Eve Showcase (lounge showroom)",
+"title": "New Year's Eve Showcase (main showroom)",
 "who": "",
 "type": "S",
-"url": "https://dcimprov-com.seatengine.com/shows/388422",
+"url": "https://dcimprov-com.seatengine.com/shows/388419",
 "flags": []
 },
 {
 "venue": "dcimprov",
 "date": "2026-12-31",
 "time": "19:30",
-"title": "New Year's Eve Showcase (main showroom)",
+"title": "New Year's Eve Showcase (lounge showroom)",
 "who": "",
 "type": "S",
-"url": "https://dcimprov-com.seatengine.com/shows/388419",
+"url": "https://dcimprov-com.seatengine.com/shows/388422",
 "flags": []
 },
 {
@@ -60,20 +59,20 @@
 "venue": "dcimprov",
 "date": "2027-01-01",
 "time": "19:00",
-"title": "Stand-Up Showcase · Lounge",
-"who": "",
+"title": "Ryan Davis",
+"who": "Ryan Davis",
 "type": "S",
-"url": "https://dcimprov-com.seatengine.com/events/148010",
+"url": "https://dcimprov-com.seatengine.com/events/142421",
 "flags": []
 },
 {
 "venue": "dcimprov",
 "date": "2027-01-01",
 "time": "19:00",
-"title": "Ryan Davis",
-"who": "Ryan Davis",
+"title": "Stand-Up Showcase · Lounge",
+"who": "",
 "type": "S",
-"url": "https://dcimprov-com.seatengine.com/events/142421",
+"url": "https://dcimprov-com.seatengine.com/events/148010",
 "flags": []
 },
 {
@@ -90,16 +89,6 @@
 "venue": "dcimprov",
 "date": "2027-01-01",
 "time": "21:30",
-"title": "Stand-Up Showcase · Lounge",
-"who": "",
-"type": "S",
-"url": "https://dcimprov-com.seatengine.com/events/148010",
-"flags": []
-},
-{
-"venue": "dcimprov",
-"date": "2027-01-02",
-"time": "19:00",
 "title": "Stand-Up Showcase · Lounge",
 "who": "",
 "type": "S",
@@ -119,11 +108,11 @@
 {
 "venue": "dcimprov",
 "date": "2027-01-02",
-"time": "21:30",
-"title": "Ryan Davis",
-"who": "Ryan Davis",
+"time": "19:00",
+"title": "Stand-Up Showcase · Lounge",
+"who": "",
 "type": "S",
-"url": "https://dcimprov-com.seatengine.com/events/142421",
+"url": "https://dcimprov-com.seatengine.com/events/148010",
 "flags": []
 },
 {
@@ -134,6 +123,16 @@
 "who": "",
 "type": "S",
 "url": "https://dcimprov-com.seatengine.com/events/148010",
+"flags": []
+},
+{
+"venue": "dcimprov",
+"date": "2027-01-02",
+"time": "21:30",
+"title": "Ryan Davis",
+"who": "Ryan Davis",
+"type": "S",
+"url": "https://dcimprov-com.seatengine.com/events/142421",
 "flags": []
 },
 {
@@ -280,20 +279,20 @@
 "venue": "dcimprov",
 "date": "2027-01-14",
 "time": "19:30",
-"title": "Michael Yo",
-"who": "Michael Yo",
-"type": "S",
-"url": "https://dcimprov-com.seatengine.com/events/149206",
+"title": "Can I Get a Yes And improv jam · Lounge",
+"who": "",
+"type": "I",
+"url": "https://dcimprov-com.seatengine.com/events/148560",
 "flags": []
 },
 {
 "venue": "dcimprov",
 "date": "2027-01-14",
 "time": "19:30",
-"title": "Can I Get a Yes And improv jam · Lounge",
-"who": "",
-"type": "I",
-"url": "https://dcimprov-com.seatengine.com/events/148560",
+"title": "Michael Yo",
+"who": "Michael Yo",
+"type": "S",
+"url": "https://dcimprov-com.seatengine.com/events/149206",
 "flags": []
 },
 {
@@ -430,16 +429,6 @@
 "venue": "dcimprov",
 "date": "2027-01-21",
 "time": "19:30",
-"title": "Damon Williams",
-"who": "Damon Williams",
-"type": "S",
-"url": "https://dcimprov-com.seatengine.com/events/142410",
-"flags": []
-},
-{
-"venue": "dcimprov",
-"date": "2027-01-21",
-"time": "19:30",
 "title": "Make Up Party: Television · Lounge",
 "who": "",
 "type": "S",
@@ -448,12 +437,12 @@
 },
 {
 "venue": "dcimprov",
-"date": "2027-01-22",
+"date": "2027-01-21",
 "time": "19:30",
-"title": "Liza Treyger",
-"who": "Liza Treyger",
+"title": "Damon Williams",
+"who": "Damon Williams",
 "type": "S",
-"url": "https://dcimprov-com.seatengine.com/events/141657",
+"url": "https://dcimprov-com.seatengine.com/events/142410",
 "flags": []
 },
 {
@@ -469,11 +458,11 @@
 {
 "venue": "dcimprov",
 "date": "2027-01-22",
-"time": "21:45",
-"title": "Stand-Up Showcase · Lounge",
-"who": "",
+"time": "19:30",
+"title": "Liza Treyger",
+"who": "Liza Treyger",
 "type": "S",
-"url": "https://dcimprov-com.seatengine.com/events/148010",
+"url": "https://dcimprov-com.seatengine.com/events/141657",
 "flags": []
 },
 {
@@ -484,6 +473,16 @@
 "who": "Liza Treyger",
 "type": "S",
 "url": "https://dcimprov-com.seatengine.com/events/141657",
+"flags": []
+},
+{
+"venue": "dcimprov",
+"date": "2027-01-22",
+"time": "21:45",
+"title": "Stand-Up Showcase · Lounge",
+"who": "",
+"type": "S",
+"url": "https://dcimprov-com.seatengine.com/events/148010",
 "flags": []
 },
 {
@@ -510,20 +509,20 @@
 "venue": "dcimprov",
 "date": "2027-01-23",
 "time": "21:30",
-"title": "Liza Treyger",
-"who": "Liza Treyger",
+"title": "Stand-Up Showcase",
+"who": "",
 "type": "S",
-"url": "https://dcimprov-com.seatengine.com/events/141657",
+"url": "https://dcimprov-com.seatengine.com/shows/397998",
 "flags": []
 },
 {
 "venue": "dcimprov",
 "date": "2027-01-23",
 "time": "21:30",
-"title": "Stand-Up Showcase",
-"who": "",
+"title": "Liza Treyger",
+"who": "Liza Treyger",
 "type": "S",
-"url": "https://dcimprov-com.seatengine.com/shows/397998",
+"url": "https://dcimprov-com.seatengine.com/events/141657",
 "flags": []
 },
 {
@@ -640,16 +639,6 @@
 "venue": "dcimprov",
 "date": "2027-01-30",
 "time": "21:30",
-"title": "Craig Robinson",
-"who": "Craig Robinson",
-"type": "S",
-"url": "https://dcimprov-com.seatengine.com/events/141665",
-"flags": []
-},
-{
-"venue": "dcimprov",
-"date": "2027-01-30",
-"time": "21:30",
 "title": "Stand-Up Showcase",
 "who": "",
 "type": "S",
@@ -658,8 +647,8 @@
 },
 {
 "venue": "dcimprov",
-"date": "2027-01-31",
-"time": "19:00",
+"date": "2027-01-30",
+"time": "21:30",
 "title": "Craig Robinson",
 "who": "Craig Robinson",
 "type": "S",
@@ -674,6 +663,16 @@
 "who": "",
 "type": "S",
 "url": "https://dcimprov-com.seatengine.com/shows/401354",
+"flags": []
+},
+{
+"venue": "dcimprov",
+"date": "2027-01-31",
+"time": "19:00",
+"title": "Craig Robinson",
+"who": "Craig Robinson",
+"type": "S",
+"url": "https://dcimprov-com.seatengine.com/events/141665",
 "flags": []
 },
 {
@@ -700,20 +699,20 @@
 "venue": "dcimprov",
 "date": "2027-02-05",
 "time": "19:30",
-"title": "Moshe Kasher",
-"who": "Moshe Kasher",
+"title": "Kevin Iso · Lounge",
+"who": "Kevin Iso",
 "type": "S",
-"url": "https://dcimprov-com.seatengine.com/events/145120",
+"url": "https://dcimprov-com.seatengine.com/events/146004",
 "flags": []
 },
 {
 "venue": "dcimprov",
 "date": "2027-02-05",
 "time": "19:30",
-"title": "Kevin Iso · Lounge",
-"who": "Kevin Iso",
+"title": "Moshe Kasher",
+"who": "Moshe Kasher",
 "type": "S",
-"url": "https://dcimprov-com.seatengine.com/events/146004",
+"url": "https://dcimprov-com.seatengine.com/events/145120",
 "flags": []
 },
 {
@@ -930,20 +929,20 @@
 "venue": "dcimprov",
 "date": "2027-02-20",
 "time": "19:00",
-"title": "Nicole Byer",
-"who": "Nicole Byer",
+"title": "Olivia Carter · Lounge",
+"who": "Olivia Carter",
 "type": "S",
-"url": "https://dcimprov-com.seatengine.com/events/143858",
+"url": "https://dcimprov-com.seatengine.com/events/144617",
 "flags": []
 },
 {
 "venue": "dcimprov",
 "date": "2027-02-20",
 "time": "19:00",
-"title": "Olivia Carter · Lounge",
-"who": "Olivia Carter",
+"title": "Nicole Byer",
+"who": "Nicole Byer",
 "type": "S",
-"url": "https://dcimprov-com.seatengine.com/events/144617",
+"url": "https://dcimprov-com.seatengine.com/events/143858",
 "flags": []
 },
 {
@@ -1819,9 +1818,8 @@
 ]
 },
 "loft": {
-"ok": false,
-"read": "2026-12-26T15:17:17+00:00",
-"error": "HTTP Error 503: Service Unavailable",
+"ok": true,
+"read": "2026-12-29T16:48:13+00:00",
 "shows": [
 {
 "venue": "loft",
@@ -1947,20 +1945,20 @@
 "venue": "loft",
 "date": "2027-01-08",
 "time": "19:30",
-"title": "Kat Timpf",
-"who": "Kat Timpf",
+"title": "Peyton Ruddy · The Cellar",
+"who": "Peyton Ruddy",
 "type": "S",
-"url": "https://www.dccomedyloft.com/events/140374",
+"url": "https://www.dccomedyloft.com/events/135733",
 "flags": []
 },
 {
 "venue": "loft",
 "date": "2027-01-08",
 "time": "19:30",
-"title": "Peyton Ruddy · The Cellar",
-"who": "Peyton Ruddy",
+"title": "Kat Timpf",
+"who": "Kat Timpf",
 "type": "S",
-"url": "https://www.dccomedyloft.com/events/135733",
+"url": "https://www.dccomedyloft.com/events/140374",
 "flags": []
 },
 {
@@ -2077,20 +2075,20 @@
 "venue": "loft",
 "date": "2027-01-15",
 "time": "19:30",
-"title": "J-L Cauvin · The Cellar",
-"who": "J-L Cauvin",
+"title": "Vinny Guadagnino",
+"who": "Vinny Guadagnino",
 "type": "S",
-"url": "https://www.dccomedyloft.com/events/141730",
+"url": "https://www.dccomedyloft.com/events/141277",
 "flags": []
 },
 {
 "venue": "loft",
 "date": "2027-01-15",
 "time": "19:30",
-"title": "Vinny Guadagnino",
-"who": "Vinny Guadagnino",
+"title": "J-L Cauvin · The Cellar",
+"who": "J-L Cauvin",
 "type": "S",
-"url": "https://www.dccomedyloft.com/events/141277",
+"url": "https://www.dccomedyloft.com/events/141730",
 "flags": []
 },
 {
@@ -2137,20 +2135,20 @@
 "venue": "loft",
 "date": "2027-01-16",
 "time": "21:30",
-"title": "Vinny Guadagnino",
-"who": "Vinny Guadagnino",
+"title": "J-L Cauvin · The Cellar",
+"who": "J-L Cauvin",
 "type": "S",
-"url": "https://www.dccomedyloft.com/events/141277",
+"url": "https://www.dccomedyloft.com/events/141730",
 "flags": []
 },
 {
 "venue": "loft",
 "date": "2027-01-16",
 "time": "21:30",
-"title": "J-L Cauvin · The Cellar",
-"who": "J-L Cauvin",
+"title": "Vinny Guadagnino",
+"who": "Vinny Guadagnino",
 "type": "S",
-"url": "https://www.dccomedyloft.com/events/141730",
+"url": "https://www.dccomedyloft.com/events/141277",
 "flags": []
 },
 {
@@ -2177,16 +2175,6 @@
 "venue": "loft",
 "date": "2027-01-21",
 "time": "19:30",
-"title": "Erik Griffin",
-"who": "Erik Griffin",
-"type": "S",
-"url": "https://www.dccomedyloft.com/events/137291",
-"flags": []
-},
-{
-"venue": "loft",
-"date": "2027-01-21",
-"time": "19:30",
 "title": "\"We Up” Comedy Competition · The Cellar",
 "who": "",
 "type": "S",
@@ -2195,7 +2183,7 @@
 },
 {
 "venue": "loft",
-"date": "2027-01-22",
+"date": "2027-01-21",
 "time": "19:30",
 "title": "Erik Griffin",
 "who": "Erik Griffin",
@@ -2226,11 +2214,11 @@
 {
 "venue": "loft",
 "date": "2027-01-22",
-"time": "21:45",
-"title": "Justin Silva",
-"who": "Justin Silva",
+"time": "19:30",
+"title": "Erik Griffin",
+"who": "Erik Griffin",
 "type": "S",
-"url": "https://www.dccomedyloft.com/events/134189",
+"url": "https://www.dccomedyloft.com/events/137291",
 "flags": []
 },
 {
@@ -2251,6 +2239,16 @@
 "who": "Erik Griffin",
 "type": "S",
 "url": "https://www.dccomedyloft.com/events/137291",
+"flags": []
+},
+{
+"venue": "loft",
+"date": "2027-01-22",
+"time": "21:45",
+"title": "Justin Silva",
+"who": "Justin Silva",
+"type": "S",
+"url": "https://www.dccomedyloft.com/events/134189",
 "flags": []
 },
 {
@@ -2787,20 +2785,20 @@
 "venue": "loft",
 "date": "2027-03-04",
 "time": "19:30",
-"title": "Emily Wilson",
-"who": "Emily Wilson",
+"title": "Sienna Hubert-Ross · The Cellar",
+"who": "Sienna Hubert-Ross",
 "type": "S",
-"url": "https://www.dccomedyloft.com/events/145567",
+"url": "https://www.dccomedyloft.com/events/146920",
 "flags": []
 },
 {
 "venue": "loft",
 "date": "2027-03-04",
 "time": "19:30",
-"title": "Sienna Hubert-Ross · The Cellar",
-"who": "Sienna Hubert-Ross",
+"title": "Emily Wilson",
+"who": "Emily Wilson",
 "type": "S",
-"url": "https://www.dccomedyloft.com/events/146920",
+"url": "https://www.dccomedyloft.com/events/145567",
 "flags": []
 },
 {
@@ -2817,20 +2815,20 @@
 "venue": "loft",
 "date": "2027-03-05",
 "time": "19:30",
-"title": "Sienna Hubert-Ross · The Cellar",
-"who": "Sienna Hubert-Ross",
+"title": "Damon Darling",
+"who": "Damon Darling",
 "type": "S",
-"url": "https://www.dccomedyloft.com/events/146920",
+"url": "https://www.dccomedyloft.com/events/144309",
 "flags": []
 },
 {
 "venue": "loft",
 "date": "2027-03-05",
 "time": "19:30",
-"title": "Damon Darling",
-"who": "Damon Darling",
+"title": "Sienna Hubert-Ross · The Cellar",
+"who": "Sienna Hubert-Ross",
 "type": "S",
-"url": "https://www.dccomedyloft.com/events/144309",
+"url": "https://www.dccomedyloft.com/events/146920",
 "flags": []
 },
 {
@@ -2907,20 +2905,20 @@
 "venue": "loft",
 "date": "2027-03-06",
 "time": "21:30",
-"title": "Brooks Wheelan · The Cellar",
-"who": "Brooks Wheelan",
+"title": "Sienna Hubert-Ross · The Cellar",
+"who": "Sienna Hubert-Ross",
 "type": "S",
-"url": "https://www.dccomedyloft.com/events/145474",
+"url": "https://www.dccomedyloft.com/events/146920",
 "flags": []
 },
 {
 "venue": "loft",
 "date": "2027-03-06",
 "time": "21:30",
-"title": "Sienna Hubert-Ross · The Cellar",
-"who": "Sienna Hubert-Ross",
+"title": "Brooks Wheelan · The Cellar",
+"who": "Brooks Wheelan",
 "type": "S",
-"url": "https://www.dccomedyloft.com/events/146920",
+"url": "https://www.dccomedyloft.com/events/145474",
 "flags": []
 },
 {
@@ -3117,20 +3115,20 @@
 "venue": "loft",
 "date": "2027-03-26",
 "time": "21:45",
-"title": "Lawrence Killebrew",
-"who": "Lawrence Killebrew",
+"title": "Jeff Dye",
+"who": "Jeff Dye",
 "type": "S",
-"url": "https://www.dccomedyloft.com/events/144936",
+"url": "https://www.dccomedyloft.com/events/140363",
 "flags": []
 },
 {
 "venue": "loft",
 "date": "2027-03-26",
 "time": "21:45",
-"title": "Jeff Dye",
-"who": "Jeff Dye",
+"title": "Lawrence Killebrew",
+"who": "Lawrence Killebrew",
 "type": "S",
-"url": "https://www.dccomedyloft.com/events/140363",
+"url": "https://www.dccomedyloft.com/events/144936",
 "flags": []
 },
 {
@@ -3157,20 +3155,20 @@
 "venue": "loft",
 "date": "2027-03-27",
 "time": "21:30",
-"title": "Lawrence Killebrew",
-"who": "Lawrence Killebrew",
+"title": "Jeff Dye",
+"who": "Jeff Dye",
 "type": "S",
-"url": "https://www.dccomedyloft.com/events/144936",
+"url": "https://www.dccomedyloft.com/events/140363",
 "flags": []
 },
 {
 "venue": "loft",
 "date": "2027-03-27",
 "time": "21:30",
-"title": "Jeff Dye",
-"who": "Jeff Dye",
+"title": "Lawrence Killebrew",
+"who": "Lawrence Killebrew",
 "type": "S",
-"url": "https://www.dccomedyloft.com/events/140363",
+"url": "https://www.dccomedyloft.com/events/144936",
 "flags": []
 },
 {
@@ -3277,16 +3275,6 @@
 "venue": "loft",
 "date": "2027-04-09",
 "time": "19:30",
-"title": "Skyler Higley · The Cellar",
-"who": "Skyler Higley",
-"type": "S",
-"url": "https://www.dccomedyloft.com/events/145910",
-"flags": []
-},
-{
-"venue": "loft",
-"date": "2027-04-09",
-"time": "19:30",
 "title": "Kat Bird · The Cellar",
 "who": "Kat Bird",
 "type": "S",
@@ -3301,6 +3289,16 @@
 "who": "Loni Love",
 "type": "S",
 "url": "https://www.dccomedyloft.com/events/145485",
+"flags": []
+},
+{
+"venue": "loft",
+"date": "2027-04-09",
+"time": "19:30",
+"title": "Skyler Higley · The Cellar",
+"who": "Skyler Higley",
+"type": "S",
+"url": "https://www.dccomedyloft.com/events/145910",
 "flags": []
 },
 {
@@ -3347,20 +3345,20 @@
 "venue": "loft",
 "date": "2027-04-10",
 "time": "19:30",
-"title": "Kat Bird · The Cellar",
-"who": "Kat Bird",
+"title": "Skyler Higley · The Cellar",
+"who": "Skyler Higley",
 "type": "S",
-"url": "https://www.dccomedyloft.com/events/148372",
+"url": "https://www.dccomedyloft.com/events/145910",
 "flags": []
 },
 {
 "venue": "loft",
 "date": "2027-04-10",
 "time": "19:30",
-"title": "Skyler Higley · The Cellar",
-"who": "Skyler Higley",
+"title": "Kat Bird · The Cellar",
+"who": "Kat Bird",
 "type": "S",
-"url": "https://www.dccomedyloft.com/events/145910",
+"url": "https://www.dccomedyloft.com/events/148372",
 "flags": []
 },
 {
@@ -3557,20 +3555,20 @@
 "venue": "loft",
 "date": "2027-04-30",
 "time": "19:30",
-"title": "Jamie Wolf",
-"who": "Jamie Wolf",
+"title": "Eric D’Alessandro",
+"who": "Eric D’Alessandro",
 "type": "S",
-"url": "https://www.dccomedyloft.com/events/145566",
+"url": "https://www.dccomedyloft.com/events/149142",
 "flags": []
 },
 {
 "venue": "loft",
 "date": "2027-04-30",
 "time": "19:30",
-"title": "Eric D’Alessandro",
-"who": "Eric D’Alessandro",
+"title": "Jamie Wolf",
+"who": "Jamie Wolf",
 "type": "S",
-"url": "https://www.dccomedyloft.com/events/149142",
+"url": "https://www.dccomedyloft.com/events/145566",
 "flags": []
 },
 {
@@ -3997,30 +3995,20 @@
 "venue": "loft",
 "date": "2027-06-17",
 "time": "19:30",
-"title": "KC Shornima · The Cellar",
-"who": "KC Shornima",
+"title": "David Koechner",
+"who": "David Koechner",
 "type": "S",
-"url": "https://www.dccomedyloft.com/events/148609",
+"url": "https://www.dccomedyloft.com/events/145475",
 "flags": []
 },
 {
 "venue": "loft",
 "date": "2027-06-17",
 "time": "19:30",
-"title": "David Koechner",
-"who": "David Koechner",
+"title": "KC Shornima · The Cellar",
+"who": "KC Shornima",
 "type": "S",
-"url": "https://www.dccomedyloft.com/events/145475",
-"flags": []
-},
-{
-"venue": "loft",
-"date": "2027-06-18",
-"time": "19:30",
-"title": "David Koechner",
-"who": "David Koechner",
-"type": "S",
-"url": "https://www.dccomedyloft.com/events/145475",
+"url": "https://www.dccomedyloft.com/events/148609",
 "flags": []
 },
 {
@@ -4036,11 +4024,11 @@
 {
 "venue": "loft",
 "date": "2027-06-18",
-"time": "21:45",
-"title": "KC Shornima · The Cellar",
-"who": "KC Shornima",
+"time": "19:30",
+"title": "David Koechner",
+"who": "David Koechner",
 "type": "S",
-"url": "https://www.dccomedyloft.com/events/148609",
+"url": "https://www.dccomedyloft.com/events/145475",
 "flags": []
 },
 {
@@ -4051,6 +4039,16 @@
 "who": "David Koechner",
 "type": "S",
 "url": "https://www.dccomedyloft.com/events/145475",
+"flags": []
+},
+{
+"venue": "loft",
+"date": "2027-06-18",
+"time": "21:45",
+"title": "KC Shornima · The Cellar",
+"who": "KC Shornima",
+"type": "S",
+"url": "https://www.dccomedyloft.com/events/148609",
 "flags": []
 },
 {
@@ -4506,20 +4504,9 @@
 ]
 },
 "capcity": {
-"ok": false,
-"read": "2026-12-26T15:17:17+00:00",
-"error": "HTTP Error 503: Service Unavailable",
+"ok": true,
+"read": "2026-12-29T16:48:13+00:00",
 "shows": [
-{
-"venue": "capcity",
-"date": "2026-12-28",
-"time": "19:30",
-"title": "Aries Spears",
-"who": "Aries Spears",
-"type": "S",
-"url": "https://www.capcitycomedy.com/events/143779",
-"flags": []
-},
 {
 "venue": "capcity",
 "date": "2026-12-29",
@@ -4694,20 +4681,20 @@
 "venue": "capcity",
 "date": "2027-01-07",
 "time": "19:30",
-"title": "Brittany Ross · The Red Room",
-"who": "Brittany Ross",
+"title": "Paul Virzi",
+"who": "Paul Virzi",
 "type": "S",
-"url": "https://www.capcitycomedy.com/events/143467",
+"url": "https://www.capcitycomedy.com/events/142951",
 "flags": []
 },
 {
 "venue": "capcity",
 "date": "2027-01-07",
 "time": "19:30",
-"title": "Paul Virzi",
-"who": "Paul Virzi",
+"title": "Brittany Ross · The Red Room",
+"who": "Brittany Ross",
 "type": "S",
-"url": "https://www.capcitycomedy.com/events/142951",
+"url": "https://www.capcitycomedy.com/events/143467",
 "flags": []
 },
 {
@@ -4924,20 +4911,20 @@
 "venue": "capcity",
 "date": "2027-01-16",
 "time": "19:30",
-"title": "Sureni Weerasekera · The Red Room",
-"who": "Sureni Weerasekera",
+"title": "Nurse Stankk · The Red Room",
+"who": "Nurse Stankk",
 "type": "S",
-"url": "https://www.capcitycomedy.com/events/144795",
+"url": "https://www.capcitycomedy.com/events/146215",
 "flags": []
 },
 {
 "venue": "capcity",
 "date": "2027-01-16",
 "time": "19:30",
-"title": "Nurse Stankk · The Red Room",
-"who": "Nurse Stankk",
+"title": "Sureni Weerasekera · The Red Room",
+"who": "Sureni Weerasekera",
 "type": "S",
-"url": "https://www.capcitycomedy.com/events/146215",
+"url": "https://www.capcitycomedy.com/events/144795",
 "flags": []
 },
 {
@@ -4984,20 +4971,20 @@
 "venue": "capcity",
 "date": "2027-01-17",
 "time": "19:30",
-"title": "Sureni Weerasekera · The Red Room",
-"who": "Sureni Weerasekera",
+"title": "Nurse Stankk · The Red Room",
+"who": "Nurse Stankk",
 "type": "S",
-"url": "https://www.capcitycomedy.com/events/144795",
+"url": "https://www.capcitycomedy.com/events/146215",
 "flags": []
 },
 {
 "venue": "capcity",
 "date": "2027-01-17",
 "time": "19:30",
-"title": "Nurse Stankk · The Red Room",
-"who": "Nurse Stankk",
+"title": "Sureni Weerasekera · The Red Room",
+"who": "Sureni Weerasekera",
 "type": "S",
-"url": "https://www.capcitycomedy.com/events/146215",
+"url": "https://www.capcitycomedy.com/events/144795",
 "flags": []
 },
 {
@@ -6935,7 +6922,7 @@
 "heliumatl": {
 "ok": false,
 "read": "2026-12-26T15:17:17+00:00",
-"error": "HTTP Error 503: Service Unavailable",
+"error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.atlanta-heliumcomedy-com.seatengine.com'. (_ssl.c:1081)>",
 "shows": [
 {
 "venue": "heliumatl",
@@ -8912,28 +8899,8 @@
 "helium": {
 "ok": false,
 "read": "2026-12-26T15:17:17+00:00",
-"error": "HTTP Error 503: Service Unavailable",
+"error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.philadelphia-heliumcomedy-com.seatengine.com'. (_ssl.c:1081)>",
 "shows": [
-{
-"venue": "helium",
-"date": "2026-12-28",
-"time": "19:00",
-"title": "Big Jay Oakerson",
-"who": "Big Jay Oakerson",
-"type": "S",
-"url": "https://philadelphia.heliumcomedy.com/shows/369425",
-"flags": []
-},
-{
-"venue": "helium",
-"date": "2026-12-28",
-"time": "21:15",
-"title": "Big Jay Oakerson",
-"who": "Big Jay Oakerson",
-"type": "S",
-"url": "https://philadelphia.heliumcomedy.com/shows/369426",
-"flags": []
-},
 {
 "venue": "helium",
 "date": "2026-12-29",
@@ -10557,30 +10524,9 @@
 ]
 },
 "heliumind": {
-"ok": false,
-"read": "2026-12-26T15:17:17+00:00",
-"error": "HTTP Error 503: Service Unavailable",
+"ok": true,
+"read": "2026-12-29T16:48:13+00:00",
 "shows": [
-{
-"venue": "heliumind",
-"date": "2026-12-28",
-"time": "19:00",
-"title": "Sheryl Underwood",
-"who": "Sheryl Underwood",
-"type": "S",
-"url": "https://indianapolis.heliumcomedy.com/shows/388240",
-"flags": []
-},
-{
-"venue": "heliumind",
-"date": "2026-12-28",
-"time": "20:00",
-"title": "Zac Townsend · Upstairs",
-"who": "Zac Townsend",
-"type": "S",
-"url": "https://indianapolis.heliumcomedy.com/shows/380231",
-"flags": []
-},
 {
 "venue": "heliumind",
 "date": "2026-12-29",
@@ -11235,20 +11181,20 @@
 "venue": "heliumind",
 "date": "2027-02-04",
 "time": "19:30",
-"title": "Steve Furey · Upstairs",
-"who": "Steve Furey",
+"title": "Lucas Zelnick",
+"who": "Lucas Zelnick",
 "type": "S",
-"url": "https://indianapolis.heliumcomedy.com/shows/372141",
+"url": "https://indianapolis.heliumcomedy.com/shows/382221",
 "flags": []
 },
 {
 "venue": "heliumind",
 "date": "2027-02-04",
 "time": "19:30",
-"title": "Lucas Zelnick",
-"who": "Lucas Zelnick",
+"title": "Steve Furey · Upstairs",
+"who": "Steve Furey",
 "type": "S",
-"url": "https://indianapolis.heliumcomedy.com/shows/382221",
+"url": "https://indianapolis.heliumcomedy.com/shows/372141",
 "flags": []
 },
 {
@@ -12844,9 +12790,8 @@
 ]
 },
 "heliumstl": {
-"ok": false,
-"read": "2026-12-26T15:17:17+00:00",
-"error": "<urlopen error [Errno -2] Name or service not known>",
+"ok": true,
+"read": "2026-12-29T16:48:13+00:00",
 "shows": [
 {
 "venue": "heliumstl",
@@ -13185,7 +13130,7 @@
 "title": "David Lucas: Roast Therapy",
 "who": "David Lucas",
 "type": "S",
-"url": "https://st-louis.heliumcomedy.com/shows/398091",
+"url": "https://st-louis.heliumcomedy.com/events/148374",
 "flags": []
 },
 {
@@ -13951,9 +13896,8 @@
 ]
 },
 "seaEmerald": {
-"ok": false,
-"read": "2026-12-26T15:17:17+00:00",
-"error": "HTTP Error 503: Service Unavailable",
+"ok": true,
+"read": "2026-12-29T16:48:13+00:00",
 "shows": [
 {
 "venue": "seaEmerald",
@@ -14029,30 +13973,20 @@
 "venue": "seaEmerald",
 "date": "2027-01-02",
 "time": "19:00",
-"title": "Shane Torres - $5 Tickets!",
-"who": "",
+"title": "Shane Torres",
+"who": "Shane Torres",
 "type": "S",
-"url": "https://www.emeraldcitycomedy.com/shows/401815",
+"url": "https://www.emeraldcitycomedy.com/events/149300",
 "flags": []
 },
 {
 "venue": "seaEmerald",
 "date": "2027-01-02",
 "time": "19:00",
-"title": "Shane Torres",
-"who": "Shane Torres",
+"title": "Shane Torres - $5 Tickets!",
+"who": "",
 "type": "S",
-"url": "https://www.emeraldcitycomedy.com/events/149300",
-"flags": []
-},
-{
-"venue": "seaEmerald",
-"date": "2027-01-02",
-"time": "21:30",
-"title": "Shane Torres",
-"who": "Shane Torres",
-"type": "S",
-"url": "https://www.emeraldcitycomedy.com/events/149300",
+"url": "https://www.emeraldcitycomedy.com/shows/401815",
 "flags": []
 },
 {
@@ -14067,12 +14001,12 @@
 },
 {
 "venue": "seaEmerald",
-"date": "2027-01-03",
-"time": "19:00",
-"title": "Shane Torres - $5 Tickets!",
-"who": "",
+"date": "2027-01-02",
+"time": "21:30",
+"title": "Shane Torres",
+"who": "Shane Torres",
 "type": "S",
-"url": "https://www.emeraldcitycomedy.com/shows/401817",
+"url": "https://www.emeraldcitycomedy.com/events/149300",
 "flags": []
 },
 {
@@ -14083,6 +14017,16 @@
 "who": "Shane Torres",
 "type": "S",
 "url": "https://www.emeraldcitycomedy.com/events/149300",
+"flags": []
+},
+{
+"venue": "seaEmerald",
+"date": "2027-01-03",
+"time": "19:00",
+"title": "Shane Torres - $5 Tickets!",
+"who": "",
+"type": "S",
+"url": "https://www.emeraldcitycomedy.com/shows/401817",
 "flags": []
 },
 {
@@ -15238,9 +15182,8 @@
 ]
 },
 "hilarities": {
-"ok": false,
-"read": "2026-12-26T15:17:17+00:00",
-"error": "HTTP Error 503: Service Unavailable",
+"ok": true,
+"read": "2026-12-29T16:48:13+00:00",
 "shows": [
 {
 "venue": "hilarities",
@@ -15249,7 +15192,7 @@
 "title": "Joe Machi New Year's Eve Shows!",
 "who": "",
 "type": "S",
-"url": "https://hilarities.com/shows/394751",
+"url": "https://www.hilarities.com/shows/394751",
 "flags": []
 },
 {
@@ -15259,7 +15202,7 @@
 "title": "Joe Machi New Year's Eve Shows!",
 "who": "",
 "type": "S",
-"url": "https://hilarities.com/shows/394752",
+"url": "https://www.hilarities.com/shows/394752",
 "flags": []
 },
 {
@@ -15279,7 +15222,7 @@
 "title": "Joe Machi New Year's Eve Shows!",
 "who": "",
 "type": "S",
-"url": "https://hilarities.com/shows/394753",
+"url": "https://www.hilarities.com/shows/394753",
 "flags": []
 },
 {
@@ -15289,7 +15232,7 @@
 "title": "Greg Hahn",
 "who": "Greg Hahn",
 "type": "S",
-"url": "https://hilarities.com/shows/396611",
+"url": "https://www.hilarities.com/shows/396611",
 "flags": []
 },
 {
@@ -15299,7 +15242,7 @@
 "title": "Greg Hahn",
 "who": "Greg Hahn",
 "type": "S",
-"url": "https://hilarities.com/shows/396612",
+"url": "https://www.hilarities.com/shows/396612",
 "flags": []
 },
 {
@@ -15309,7 +15252,7 @@
 "title": "Greg Hahn",
 "who": "Greg Hahn",
 "type": "S",
-"url": "https://hilarities.com/shows/396613",
+"url": "https://www.hilarities.com/shows/396613",
 "flags": []
 },
 {
@@ -15319,7 +15262,7 @@
 "title": "Mardi Gras Murder",
 "who": "Mardi Gras Murder",
 "type": "S",
-"url": "https://hilarities.com/shows/391848",
+"url": "https://www.hilarities.com/shows/391848",
 "flags": []
 },
 {
@@ -15329,7 +15272,7 @@
 "title": "Greg Hahn",
 "who": "Greg Hahn",
 "type": "S",
-"url": "https://hilarities.com/shows/396614",
+"url": "https://www.hilarities.com/shows/396614",
 "flags": []
 },
 {
@@ -15359,7 +15302,7 @@
 "title": "Pat Burtscher",
 "who": "Pat Burtscher",
 "type": "S",
-"url": "https://hilarities.com/shows/399876",
+"url": "https://www.hilarities.com/shows/399876",
 "flags": []
 },
 {
@@ -15369,7 +15312,7 @@
 "title": "Pat Burtscher",
 "who": "Pat Burtscher",
 "type": "S",
-"url": "https://hilarities.com/shows/399877",
+"url": "https://www.hilarities.com/shows/399877",
 "flags": []
 },
 {
@@ -15379,7 +15322,7 @@
 "title": "John Caparulo",
 "who": "John Caparulo",
 "type": "S",
-"url": "https://hilarities.com/shows/389095",
+"url": "https://www.hilarities.com/shows/389095",
 "flags": []
 },
 {
@@ -15389,7 +15332,7 @@
 "title": "Pat Burtscher",
 "who": "Pat Burtscher",
 "type": "S",
-"url": "https://hilarities.com/shows/399878",
+"url": "https://www.hilarities.com/shows/399878",
 "flags": []
 },
 {
@@ -15409,7 +15352,7 @@
 "title": "John Caparulo",
 "who": "John Caparulo",
 "type": "S",
-"url": "https://hilarities.com/shows/389093",
+"url": "https://www.hilarities.com/shows/389093",
 "flags": []
 },
 {
@@ -15419,7 +15362,7 @@
 "title": "John Caparulo",
 "who": "John Caparulo",
 "type": "S",
-"url": "https://hilarities.com/shows/389094",
+"url": "https://www.hilarities.com/shows/389094",
 "flags": []
 },
 {
@@ -15429,7 +15372,7 @@
 "title": "John Caparulo",
 "who": "John Caparulo",
 "type": "S",
-"url": "https://hilarities.com/shows/389097",
+"url": "https://www.hilarities.com/shows/389097",
 "flags": []
 },
 {
@@ -15439,7 +15382,7 @@
 "title": "Anthony Fuentes",
 "who": "Anthony Fuentes",
 "type": "S",
-"url": "https://hilarities.com/shows/397167",
+"url": "https://www.hilarities.com/shows/397167",
 "flags": []
 },
 {
@@ -15459,7 +15402,7 @@
 "title": "Anthony Fuentes",
 "who": "Anthony Fuentes",
 "type": "S",
-"url": "https://hilarities.com/shows/397168",
+"url": "https://www.hilarities.com/shows/397168",
 "flags": []
 },
 {
@@ -15469,7 +15412,7 @@
 "title": "Al Jackson",
 "who": "Al Jackson",
 "type": "S",
-"url": "https://hilarities.com/shows/399470",
+"url": "https://www.hilarities.com/shows/399470",
 "flags": []
 },
 {
@@ -15479,7 +15422,7 @@
 "title": "Anthony Fuentes",
 "who": "Anthony Fuentes",
 "type": "S",
-"url": "https://hilarities.com/shows/397169",
+"url": "https://www.hilarities.com/shows/397169",
 "flags": []
 },
 {
@@ -15489,7 +15432,7 @@
 "title": "Al Jackson",
 "who": "Al Jackson",
 "type": "S",
-"url": "https://hilarities.com/shows/399471",
+"url": "https://www.hilarities.com/shows/399471",
 "flags": []
 },
 {
@@ -15499,7 +15442,7 @@
 "title": "Al Jackson",
 "who": "Al Jackson",
 "type": "S",
-"url": "https://hilarities.com/shows/399472",
+"url": "https://www.hilarities.com/shows/399472",
 "flags": []
 },
 {
@@ -15509,7 +15452,7 @@
 "title": "Mardi Gras Murder",
 "who": "Mardi Gras Murder",
 "type": "S",
-"url": "https://hilarities.com/shows/391778",
+"url": "https://www.hilarities.com/shows/391778",
 "flags": []
 },
 {
@@ -15519,7 +15462,7 @@
 "title": "Al Jackson",
 "who": "Al Jackson",
 "type": "S",
-"url": "https://hilarities.com/shows/399473",
+"url": "https://www.hilarities.com/shows/399473",
 "flags": []
 },
 {
@@ -15529,7 +15472,7 @@
 "title": "Al Jackson",
 "who": "Al Jackson",
 "type": "S",
-"url": "https://hilarities.com/shows/399474",
+"url": "https://www.hilarities.com/shows/399474",
 "flags": []
 },
 {
@@ -15549,7 +15492,7 @@
 "title": "Nate Craig",
 "who": "Nate Craig",
 "type": "S",
-"url": "https://hilarities.com/shows/387805",
+"url": "https://www.hilarities.com/shows/387805",
 "flags": []
 },
 {
@@ -15559,7 +15502,7 @@
 "title": "Nate Craig",
 "who": "Nate Craig",
 "type": "S",
-"url": "https://hilarities.com/shows/387806",
+"url": "https://www.hilarities.com/shows/387806",
 "flags": []
 },
 {
@@ -15569,7 +15512,7 @@
 "title": "Nate Craig",
 "who": "Nate Craig",
 "type": "S",
-"url": "https://hilarities.com/shows/387808",
+"url": "https://www.hilarities.com/shows/387808",
 "flags": []
 },
 {
@@ -15579,7 +15522,7 @@
 "title": "Nate Craig",
 "who": "Nate Craig",
 "type": "S",
-"url": "https://hilarities.com/shows/387809",
+"url": "https://www.hilarities.com/shows/387809",
 "flags": []
 },
 {
@@ -15589,7 +15532,7 @@
 "title": "Nate Craig",
 "who": "Nate Craig",
 "type": "S",
-"url": "https://hilarities.com/shows/387807",
+"url": "https://www.hilarities.com/shows/387807",
 "flags": []
 },
 {
@@ -15619,7 +15562,7 @@
 "title": "Kevin Bozeman",
 "who": "Kevin Bozeman",
 "type": "S",
-"url": "https://hilarities.com/shows/387810",
+"url": "https://www.hilarities.com/shows/387810",
 "flags": []
 },
 {
@@ -15629,7 +15572,7 @@
 "title": "Kevin Bozeman",
 "who": "Kevin Bozeman",
 "type": "S",
-"url": "https://hilarities.com/shows/387811",
+"url": "https://www.hilarities.com/shows/387811",
 "flags": []
 },
 {
@@ -15639,7 +15582,7 @@
 "title": "Kevin Bozeman",
 "who": "Kevin Bozeman",
 "type": "S",
-"url": "https://hilarities.com/shows/387813",
+"url": "https://www.hilarities.com/shows/387813",
 "flags": []
 },
 {
@@ -15649,7 +15592,7 @@
 "title": "Mardi Gras Murder",
 "who": "Mardi Gras Murder",
 "type": "S",
-"url": "https://hilarities.com/shows/391779",
+"url": "https://www.hilarities.com/shows/391779",
 "flags": []
 },
 {
@@ -15659,7 +15602,7 @@
 "title": "Kevin Bozeman",
 "who": "Kevin Bozeman",
 "type": "S",
-"url": "https://hilarities.com/shows/387814",
+"url": "https://www.hilarities.com/shows/387814",
 "flags": []
 },
 {
@@ -15669,17 +15612,17 @@
 "title": "Kevin Bozeman",
 "who": "Kevin Bozeman",
 "type": "S",
-"url": "https://hilarities.com/shows/387812",
+"url": "https://www.hilarities.com/shows/387812",
 "flags": []
 },
 {
-"venue": "hilarities",
+"venue": "frolic",
 "date": "2027-01-31",
 "time": "20:00",
 "title": "Jokes On You",
 "who": "Jokes On You",
 "type": "S",
-"url": "https://hilarities.com/shows/401949",
+"url": "https://hilarities.com/events/136502",
 "flags": []
 },
 {
@@ -15699,7 +15642,7 @@
 "title": "Hanna Dickinson",
 "who": "Hanna Dickinson",
 "type": "S",
-"url": "https://hilarities.com/shows/400116",
+"url": "https://www.hilarities.com/shows/400116",
 "flags": []
 },
 {
@@ -15709,7 +15652,7 @@
 "title": "Brooks Wheelan",
 "who": "Brooks Wheelan",
 "type": "S",
-"url": "https://hilarities.com/shows/389121",
+"url": "https://www.hilarities.com/shows/389121",
 "flags": []
 },
 {
@@ -15719,7 +15662,7 @@
 "title": "Hanna Dickinson",
 "who": "Hanna Dickinson",
 "type": "S",
-"url": "https://hilarities.com/shows/400117",
+"url": "https://www.hilarities.com/shows/400117",
 "flags": []
 },
 {
@@ -15729,7 +15672,7 @@
 "title": "Brooks Wheelan",
 "who": "Brooks Wheelan",
 "type": "S",
-"url": "https://hilarities.com/shows/389122",
+"url": "https://www.hilarities.com/shows/389122",
 "flags": []
 },
 {
@@ -15739,7 +15682,7 @@
 "title": "Brooks Wheelan",
 "who": "Brooks Wheelan",
 "type": "S",
-"url": "https://hilarities.com/shows/389124",
+"url": "https://www.hilarities.com/shows/389124",
 "flags": []
 },
 {
@@ -15749,7 +15692,7 @@
 "title": "Mardi Gras Murder",
 "who": "Mardi Gras Murder",
 "type": "S",
-"url": "https://hilarities.com/shows/391780",
+"url": "https://www.hilarities.com/shows/391780",
 "flags": []
 },
 {
@@ -15759,7 +15702,7 @@
 "title": "Brooks Wheelan",
 "who": "Brooks Wheelan",
 "type": "S",
-"url": "https://hilarities.com/shows/389125",
+"url": "https://www.hilarities.com/shows/389125",
 "flags": []
 },
 {
@@ -15769,7 +15712,7 @@
 "title": "Brooks Wheelan",
 "who": "Brooks Wheelan",
 "type": "S",
-"url": "https://hilarities.com/shows/389123",
+"url": "https://www.hilarities.com/shows/389123",
 "flags": []
 },
 {
@@ -15799,7 +15742,7 @@
 "title": "Jay Larson",
 "who": "Jay Larson",
 "type": "S",
-"url": "https://hilarities.com/shows/398340",
+"url": "https://www.hilarities.com/shows/398340",
 "flags": []
 },
 {
@@ -15809,7 +15752,7 @@
 "title": "Brad Wenzel",
 "who": "Brad Wenzel",
 "type": "S",
-"url": "https://hilarities.com/shows/392631",
+"url": "https://www.hilarities.com/shows/392631",
 "flags": []
 },
 {
@@ -15819,7 +15762,7 @@
 "title": "Jay Larson",
 "who": "Jay Larson",
 "type": "S",
-"url": "https://hilarities.com/shows/398341",
+"url": "https://www.hilarities.com/shows/398341",
 "flags": []
 },
 {
@@ -15829,7 +15772,7 @@
 "title": "Brad Wenzel",
 "who": "Brad Wenzel",
 "type": "S",
-"url": "https://hilarities.com/shows/392632",
+"url": "https://www.hilarities.com/shows/392632",
 "flags": []
 },
 {
@@ -15839,7 +15782,7 @@
 "title": "Jay Larson",
 "who": "Jay Larson",
 "type": "S",
-"url": "https://hilarities.com/shows/398342",
+"url": "https://www.hilarities.com/shows/398342",
 "flags": []
 },
 {
@@ -15849,7 +15792,7 @@
 "title": "Jay Larson",
 "who": "Jay Larson",
 "type": "S",
-"url": "https://hilarities.com/shows/398343",
+"url": "https://www.hilarities.com/shows/398343",
 "flags": []
 },
 {
@@ -15859,7 +15802,7 @@
 "title": "Mardi Gras Murder",
 "who": "Mardi Gras Murder",
 "type": "S",
-"url": "https://hilarities.com/shows/391781",
+"url": "https://www.hilarities.com/shows/391781",
 "flags": []
 },
 {
@@ -15869,7 +15812,7 @@
 "title": "Jay Larson",
 "who": "Jay Larson",
 "type": "S",
-"url": "https://hilarities.com/shows/398344",
+"url": "https://www.hilarities.com/shows/398344",
 "flags": []
 },
 {
@@ -15889,7 +15832,7 @@
 "title": "Brendan Eyre",
 "who": "Brendan Eyre",
 "type": "S",
-"url": "https://hilarities.com/shows/393582",
+"url": "https://www.hilarities.com/shows/393582",
 "flags": []
 },
 {
@@ -15899,7 +15842,7 @@
 "title": "Brendan Eyre",
 "who": "Brendan Eyre",
 "type": "S",
-"url": "https://hilarities.com/shows/393583",
+"url": "https://www.hilarities.com/shows/393583",
 "flags": []
 },
 {
@@ -15909,7 +15852,7 @@
 "title": "Brendan Eyre",
 "who": "Brendan Eyre",
 "type": "S",
-"url": "https://hilarities.com/shows/393584",
+"url": "https://www.hilarities.com/shows/393584",
 "flags": []
 },
 {
@@ -15919,7 +15862,7 @@
 "title": "Brendan Eyre",
 "who": "Brendan Eyre",
 "type": "S",
-"url": "https://hilarities.com/shows/393585",
+"url": "https://www.hilarities.com/shows/393585",
 "flags": []
 },
 {
@@ -15929,7 +15872,7 @@
 "title": "Mardi Gras Murder",
 "who": "Mardi Gras Murder",
 "type": "S",
-"url": "https://hilarities.com/shows/391782",
+"url": "https://www.hilarities.com/shows/391782",
 "flags": []
 },
 {
@@ -15939,7 +15882,7 @@
 "title": "Brendan Eyre",
 "who": "Brendan Eyre",
 "type": "S",
-"url": "https://hilarities.com/shows/393586",
+"url": "https://www.hilarities.com/shows/393586",
 "flags": []
 },
 {
@@ -15979,7 +15922,7 @@
 "title": "D.J. Demers",
 "who": "D.J. Demers",
 "type": "S",
-"url": "https://hilarities.com/shows/397170",
+"url": "https://www.hilarities.com/shows/397170",
 "flags": []
 },
 {
@@ -15989,7 +15932,7 @@
 "title": "D.J. Demers",
 "who": "D.J. Demers",
 "type": "S",
-"url": "https://hilarities.com/shows/397171",
+"url": "https://www.hilarities.com/shows/397171",
 "flags": []
 },
 {
@@ -16009,7 +15952,7 @@
 "title": "Ian Bagg",
 "who": "Ian Bagg",
 "type": "S",
-"url": "https://hilarities.com/shows/389115",
+"url": "https://www.hilarities.com/shows/389115",
 "flags": []
 },
 {
@@ -16019,7 +15962,7 @@
 "title": "Ian Bagg",
 "who": "Ian Bagg",
 "type": "S",
-"url": "https://hilarities.com/shows/389116",
+"url": "https://www.hilarities.com/shows/389116",
 "flags": []
 },
 {
@@ -16029,7 +15972,7 @@
 "title": "Ian Bagg",
 "who": "Ian Bagg",
 "type": "S",
-"url": "https://hilarities.com/shows/389117",
+"url": "https://www.hilarities.com/shows/389117",
 "flags": []
 },
 {
@@ -16039,7 +15982,7 @@
 "title": "Ian Bagg",
 "who": "Ian Bagg",
 "type": "S",
-"url": "https://hilarities.com/shows/389118",
+"url": "https://www.hilarities.com/shows/389118",
 "flags": []
 },
 {
@@ -16049,7 +15992,7 @@
 "title": "Ian Bagg",
 "who": "Ian Bagg",
 "type": "S",
-"url": "https://hilarities.com/shows/389119",
+"url": "https://www.hilarities.com/shows/389119",
 "flags": []
 },
 {
@@ -16079,7 +16022,7 @@
 "title": "T.J. Miller",
 "who": "T.J. Miller",
 "type": "S",
-"url": "https://hilarities.com/shows/392769",
+"url": "https://www.hilarities.com/shows/392769",
 "flags": []
 },
 {
@@ -16089,7 +16032,7 @@
 "title": "T.J. Miller",
 "who": "T.J. Miller",
 "type": "S",
-"url": "https://hilarities.com/shows/392770",
+"url": "https://www.hilarities.com/shows/392770",
 "flags": []
 },
 {
@@ -16099,7 +16042,7 @@
 "title": "T.J. Miller",
 "who": "T.J. Miller",
 "type": "S",
-"url": "https://hilarities.com/shows/392771",
+"url": "https://www.hilarities.com/shows/392771",
 "flags": []
 },
 {
@@ -16109,7 +16052,7 @@
 "title": "T.J. Miller",
 "who": "T.J. Miller",
 "type": "S",
-"url": "https://hilarities.com/shows/392772",
+"url": "https://www.hilarities.com/shows/392772",
 "flags": []
 },
 {
@@ -16129,7 +16072,7 @@
 "title": "Steve-O",
 "who": "",
 "type": "S",
-"url": "https://hilarities.com/shows/389810",
+"url": "https://www.hilarities.com/shows/389810",
 "flags": []
 },
 {
@@ -16139,7 +16082,7 @@
 "title": "Kat Bird",
 "who": "Kat Bird",
 "type": "S",
-"url": "https://hilarities.com/shows/396254",
+"url": "https://www.hilarities.com/shows/396254",
 "flags": []
 },
 {
@@ -16149,7 +16092,7 @@
 "title": "Steve-O",
 "who": "",
 "type": "S",
-"url": "https://hilarities.com/shows/389811",
+"url": "https://www.hilarities.com/shows/389811",
 "flags": []
 },
 {
@@ -16159,7 +16102,7 @@
 "title": "Kat Bird",
 "who": "Kat Bird",
 "type": "S",
-"url": "https://hilarities.com/shows/396255",
+"url": "https://www.hilarities.com/shows/396255",
 "flags": []
 },
 {
@@ -16169,7 +16112,7 @@
 "title": "Steve-O",
 "who": "",
 "type": "S",
-"url": "https://hilarities.com/shows/389812",
+"url": "https://www.hilarities.com/shows/389812",
 "flags": []
 },
 {
@@ -16179,7 +16122,7 @@
 "title": "Kat Bird",
 "who": "Kat Bird",
 "type": "S",
-"url": "https://hilarities.com/shows/396256",
+"url": "https://www.hilarities.com/shows/396256",
 "flags": []
 },
 {
@@ -16189,7 +16132,7 @@
 "title": "Steve-O",
 "who": "",
 "type": "S",
-"url": "https://hilarities.com/shows/389813",
+"url": "https://www.hilarities.com/shows/389813",
 "flags": []
 },
 {
@@ -16199,7 +16142,7 @@
 "title": "Kat Bird",
 "who": "Kat Bird",
 "type": "S",
-"url": "https://hilarities.com/shows/396257",
+"url": "https://www.hilarities.com/shows/396257",
 "flags": []
 },
 {
@@ -16209,7 +16152,7 @@
 "title": "Steve-O",
 "who": "",
 "type": "S",
-"url": "https://hilarities.com/shows/389814",
+"url": "https://www.hilarities.com/shows/389814",
 "flags": []
 },
 {
@@ -16249,7 +16192,7 @@
 "title": "​Jessica Kirson",
 "who": "​Jessica Kirson",
 "type": "S",
-"url": "https://hilarities.com/shows/380551",
+"url": "https://www.hilarities.com/shows/380551",
 "flags": []
 },
 {
@@ -16259,7 +16202,7 @@
 "title": "​Jessica Kirson",
 "who": "​Jessica Kirson",
 "type": "S",
-"url": "https://hilarities.com/shows/380552",
+"url": "https://www.hilarities.com/shows/380552",
 "flags": []
 },
 {
@@ -16269,7 +16212,7 @@
 "title": "​Jessica Kirson",
 "who": "​Jessica Kirson",
 "type": "S",
-"url": "https://hilarities.com/shows/380553",
+"url": "https://www.hilarities.com/shows/380553",
 "flags": []
 },
 {
@@ -16279,7 +16222,7 @@
 "title": "​Jessica Kirson",
 "who": "​Jessica Kirson",
 "type": "S",
-"url": "https://hilarities.com/shows/380554",
+"url": "https://www.hilarities.com/shows/380554",
 "flags": []
 },
 {
@@ -16289,7 +16232,7 @@
 "title": "Maddy Kelly",
 "who": "Maddy Kelly",
 "type": "S",
-"url": "https://hilarities.com/shows/396318",
+"url": "https://www.hilarities.com/shows/396318",
 "flags": []
 },
 {
@@ -16309,7 +16252,7 @@
 "title": "Maddy Kelly",
 "who": "Maddy Kelly",
 "type": "S",
-"url": "https://hilarities.com/shows/396319",
+"url": "https://www.hilarities.com/shows/396319",
 "flags": []
 },
 {
@@ -16319,7 +16262,7 @@
 "title": "Steph Tolev",
 "who": "Steph Tolev",
 "type": "S",
-"url": "https://hilarities.com/shows/392648",
+"url": "https://www.hilarities.com/shows/392648",
 "flags": []
 },
 {
@@ -16329,7 +16272,7 @@
 "title": "Maddy Kelly",
 "who": "Maddy Kelly",
 "type": "S",
-"url": "https://hilarities.com/shows/396320",
+"url": "https://www.hilarities.com/shows/396320",
 "flags": []
 },
 {
@@ -16339,7 +16282,7 @@
 "title": "Steph Tolev",
 "who": "Steph Tolev",
 "type": "S",
-"url": "https://hilarities.com/shows/392649",
+"url": "https://www.hilarities.com/shows/392649",
 "flags": []
 },
 {
@@ -16349,7 +16292,7 @@
 "title": "Steph Tolev",
 "who": "Steph Tolev",
 "type": "S",
-"url": "https://hilarities.com/shows/392650",
+"url": "https://www.hilarities.com/shows/392650",
 "flags": []
 },
 {
@@ -16359,7 +16302,7 @@
 "title": "Steph Tolev",
 "who": "Steph Tolev",
 "type": "S",
-"url": "https://hilarities.com/shows/392651",
+"url": "https://www.hilarities.com/shows/392651",
 "flags": []
 },
 {
@@ -16369,7 +16312,7 @@
 "title": "Drew Dunn",
 "who": "Drew Dunn",
 "type": "S",
-"url": "https://hilarities.com/shows/396258",
+"url": "https://www.hilarities.com/shows/396258",
 "flags": []
 },
 {
@@ -16379,7 +16322,7 @@
 "title": "Drew Dunn",
 "who": "Drew Dunn",
 "type": "S",
-"url": "https://hilarities.com/shows/396259",
+"url": "https://www.hilarities.com/shows/396259",
 "flags": []
 },
 {
@@ -16389,7 +16332,7 @@
 "title": "Drew Dunn",
 "who": "Drew Dunn",
 "type": "S",
-"url": "https://hilarities.com/shows/396260",
+"url": "https://www.hilarities.com/shows/396260",
 "flags": []
 },
 {
@@ -16399,7 +16342,7 @@
 "title": "Drew Dunn",
 "who": "Drew Dunn",
 "type": "S",
-"url": "https://hilarities.com/shows/396261",
+"url": "https://www.hilarities.com/shows/396261",
 "flags": []
 },
 {
@@ -16409,7 +16352,7 @@
 "title": "Drew Dunn",
 "who": "Drew Dunn",
 "type": "S",
-"url": "https://hilarities.com/shows/396262",
+"url": "https://www.hilarities.com/shows/396262",
 "flags": []
 },
 {
@@ -16429,7 +16372,7 @@
 "title": "Colin Armstrong",
 "who": "Colin Armstrong",
 "type": "S",
-"url": "https://hilarities.com/shows/399880",
+"url": "https://www.hilarities.com/shows/399880",
 "flags": []
 },
 {
@@ -16439,7 +16382,7 @@
 "title": "Chad Daniels",
 "who": "Chad Daniels",
 "type": "S",
-"url": "https://hilarities.com/shows/391918",
+"url": "https://www.hilarities.com/shows/391918",
 "flags": []
 },
 {
@@ -16449,7 +16392,7 @@
 "title": "Colin Armstrong",
 "who": "Colin Armstrong",
 "type": "S",
-"url": "https://hilarities.com/shows/399881",
+"url": "https://www.hilarities.com/shows/399881",
 "flags": []
 },
 {
@@ -16459,7 +16402,7 @@
 "title": "Chad Daniels",
 "who": "Chad Daniels",
 "type": "S",
-"url": "https://hilarities.com/shows/391919",
+"url": "https://www.hilarities.com/shows/391919",
 "flags": []
 },
 {
@@ -16469,7 +16412,7 @@
 "title": "Chad Daniels",
 "who": "Chad Daniels",
 "type": "S",
-"url": "https://hilarities.com/shows/391920",
+"url": "https://www.hilarities.com/shows/391920",
 "flags": []
 },
 {
@@ -16479,7 +16422,7 @@
 "title": "Chad Daniels",
 "who": "Chad Daniels",
 "type": "S",
-"url": "https://hilarities.com/shows/391921",
+"url": "https://www.hilarities.com/shows/391921",
 "flags": []
 },
 {
@@ -16499,7 +16442,7 @@
 "title": "Josh Blue",
 "who": "Josh Blue",
 "type": "S",
-"url": "https://hilarities.com/shows/397172",
+"url": "https://www.hilarities.com/shows/397172",
 "flags": []
 },
 {
@@ -16509,7 +16452,7 @@
 "title": "Josh Blue",
 "who": "Josh Blue",
 "type": "S",
-"url": "https://hilarities.com/shows/397173",
+"url": "https://www.hilarities.com/shows/397173",
 "flags": []
 },
 {
@@ -16519,7 +16462,7 @@
 "title": "Josh Blue",
 "who": "Josh Blue",
 "type": "S",
-"url": "https://hilarities.com/shows/397174",
+"url": "https://www.hilarities.com/shows/397174",
 "flags": []
 },
 {
@@ -16529,7 +16472,7 @@
 "title": "Josh Blue",
 "who": "Josh Blue",
 "type": "S",
-"url": "https://hilarities.com/shows/397175",
+"url": "https://www.hilarities.com/shows/397175",
 "flags": []
 },
 {
@@ -16539,7 +16482,7 @@
 "title": "Josh Blue",
 "who": "Josh Blue",
 "type": "S",
-"url": "https://hilarities.com/shows/397176",
+"url": "https://www.hilarities.com/shows/397176",
 "flags": []
 },
 {
@@ -16549,7 +16492,7 @@
 "title": "Usama Siddiquee",
 "who": "Usama Siddiquee",
 "type": "S",
-"url": "https://hilarities.com/shows/390775",
+"url": "https://www.hilarities.com/shows/390775",
 "flags": []
 },
 {
@@ -16559,7 +16502,7 @@
 "title": "Usama Siddiquee",
 "who": "Usama Siddiquee",
 "type": "S",
-"url": "https://hilarities.com/shows/390776",
+"url": "https://www.hilarities.com/shows/390776",
 "flags": []
 },
 {
@@ -16569,7 +16512,7 @@
 "title": "Usama Siddiquee",
 "who": "Usama Siddiquee",
 "type": "S",
-"url": "https://hilarities.com/shows/390777",
+"url": "https://www.hilarities.com/shows/390777",
 "flags": []
 },
 {
@@ -16579,7 +16522,7 @@
 "title": "Usama Siddiquee",
 "who": "Usama Siddiquee",
 "type": "S",
-"url": "https://hilarities.com/shows/390778",
+"url": "https://www.hilarities.com/shows/390778",
 "flags": []
 },
 {
@@ -16589,7 +16532,7 @@
 "title": "Usama Siddiquee",
 "who": "Usama Siddiquee",
 "type": "S",
-"url": "https://hilarities.com/shows/390779",
+"url": "https://www.hilarities.com/shows/390779",
 "flags": []
 },
 {
@@ -16609,7 +16552,7 @@
 "title": "Tommy Brennan",
 "who": "Tommy Brennan",
 "type": "S",
-"url": "https://hilarities.com/shows/399887",
+"url": "https://www.hilarities.com/shows/399887",
 "flags": []
 },
 {
@@ -16619,7 +16562,7 @@
 "title": "Tommy Brennan",
 "who": "Tommy Brennan",
 "type": "S",
-"url": "https://hilarities.com/shows/399888",
+"url": "https://www.hilarities.com/shows/399888",
 "flags": []
 },
 {
@@ -16629,7 +16572,7 @@
 "title": "Tommy Brennan",
 "who": "Tommy Brennan",
 "type": "S",
-"url": "https://hilarities.com/shows/399889",
+"url": "https://www.hilarities.com/shows/399889",
 "flags": []
 },
 {
@@ -16639,7 +16582,7 @@
 "title": "Tommy Brennan",
 "who": "Tommy Brennan",
 "type": "S",
-"url": "https://hilarities.com/shows/399890",
+"url": "https://www.hilarities.com/shows/399890",
 "flags": []
 },
 {
@@ -16649,7 +16592,7 @@
 "title": "Dustin Nickerson",
 "who": "Dustin Nickerson",
 "type": "S",
-"url": "https://hilarities.com/shows/397177",
+"url": "https://www.hilarities.com/shows/397177",
 "flags": []
 },
 {
@@ -16659,7 +16602,7 @@
 "title": "Dustin Nickerson",
 "who": "Dustin Nickerson",
 "type": "S",
-"url": "https://hilarities.com/shows/397178",
+"url": "https://www.hilarities.com/shows/397178",
 "flags": []
 },
 {
@@ -16669,7 +16612,7 @@
 "title": "Dustin Nickerson",
 "who": "Dustin Nickerson",
 "type": "S",
-"url": "https://hilarities.com/shows/397179",
+"url": "https://www.hilarities.com/shows/397179",
 "flags": []
 },
 {
@@ -16679,15 +16622,14 @@
 "title": "Dustin Nickerson",
 "who": "Dustin Nickerson",
 "type": "S",
-"url": "https://hilarities.com/shows/397180",
+"url": "https://www.hilarities.com/shows/397180",
 "flags": []
 }
 ]
 },
 "standuplive": {
-"ok": false,
-"read": "2026-12-26T15:17:17+00:00",
-"error": "HTTP Error 503: Service Unavailable",
+"ok": true,
+"read": "2026-12-29T16:48:13+00:00",
 "shows": [
 {
 "venue": "standuplive",
@@ -17342,9 +17284,8 @@
 ]
 },
 "micdrop": {
-"ok": false,
-"read": "2026-12-26T15:17:17+00:00",
-"error": "The read operation timed out",
+"ok": true,
+"read": "2026-12-29T16:48:13+00:00",
 "shows": [
 {
 "venue": "micdrop",
@@ -18770,7 +18711,7 @@
 },
 "sdMicDrop": {
 "ok": true,
-"read": "2026-12-28T19:27:03+00:00",
+"read": "2026-12-29T16:48:13+00:00",
 "shows": [
 {
 "venue": "sdMicDrop",
@@ -19116,20 +19057,20 @@
 "venue": "sdMicDrop",
 "date": "2027-01-21",
 "time": "19:00",
-"title": "Bilt Neighborhood Comedy Night · Gold Room",
-"who": "",
+"title": "Tyler Horvath",
+"who": "Tyler Horvath",
 "type": "S",
-"url": "https://www.micdropcomedysandiego.com/events/136494",
+"url": "https://www.micdropcomedysandiego.com/events/149117",
 "flags": []
 },
 {
 "venue": "sdMicDrop",
 "date": "2027-01-21",
 "time": "19:00",
-"title": "Tyler Horvath",
-"who": "Tyler Horvath",
+"title": "Bilt Neighborhood Comedy Night · Gold Room",
+"who": "",
 "type": "S",
-"url": "https://www.micdropcomedysandiego.com/events/149117",
+"url": "https://www.micdropcomedysandiego.com/events/136494",
 "flags": []
 },
 {
@@ -19176,20 +19117,20 @@
 "venue": "sdMicDrop",
 "date": "2027-01-24",
 "time": "18:00",
-"title": "IAN Lara",
-"who": "IAN Lara",
+"title": "DEI Comedy · Gold Room",
+"who": "",
 "type": "S",
-"url": "https://www.micdropcomedysandiego.com/events/145347",
+"url": "https://www.micdropcomedysandiego.com/events/143073",
 "flags": []
 },
 {
 "venue": "sdMicDrop",
 "date": "2027-01-24",
 "time": "18:00",
-"title": "DEI Comedy · Gold Room",
-"who": "",
+"title": "IAN Lara",
+"who": "IAN Lara",
 "type": "S",
-"url": "https://www.micdropcomedysandiego.com/events/143073",
+"url": "https://www.micdropcomedysandiego.com/events/145347",
 "flags": []
 },
 {
@@ -19276,16 +19217,6 @@
 "venue": "sdMicDrop",
 "date": "2027-01-31",
 "time": "18:00",
-"title": "Elijah Nevels",
-"who": "Elijah Nevels",
-"type": "S",
-"url": "https://www.micdropcomedysandiego.com/events/149216",
-"flags": []
-},
-{
-"venue": "sdMicDrop",
-"date": "2027-01-31",
-"time": "18:00",
 "title": "DRY Clean Only · Gold Room",
 "who": "DRY Clean Only",
 "type": "S",
@@ -19294,12 +19225,12 @@
 },
 {
 "venue": "sdMicDrop",
-"date": "2027-02-03",
-"time": "19:30",
-"title": "Yurie Collins",
-"who": "Yurie Collins",
+"date": "2027-01-31",
+"time": "18:00",
+"title": "Elijah Nevels",
+"who": "Elijah Nevels",
 "type": "S",
-"url": "https://www.micdropcomedysandiego.com/events/146264",
+"url": "https://www.micdropcomedysandiego.com/events/149216",
 "flags": []
 },
 {
@@ -19310,6 +19241,16 @@
 "who": "Talent Pool",
 "type": "S",
 "url": "https://www.micdropcomedysandiego.com/events/149748",
+"flags": []
+},
+{
+"venue": "sdMicDrop",
+"date": "2027-02-03",
+"time": "19:30",
+"title": "Yurie Collins",
+"who": "Yurie Collins",
+"type": "S",
+"url": "https://www.micdropcomedysandiego.com/events/146264",
 "flags": []
 },
 {
@@ -19476,20 +19417,20 @@
 "venue": "sdMicDrop",
 "date": "2027-02-13",
 "time": "19:00",
-"title": "Maggie Hughes Depalo · Gold Room",
-"who": "Maggie Hughes Depalo",
+"title": "DL Hughley",
+"who": "DL Hughley",
 "type": "S",
-"url": "https://www.micdropcomedysandiego.com/events/145070",
+"url": "https://www.micdropcomedysandiego.com/events/148054",
 "flags": []
 },
 {
 "venue": "sdMicDrop",
 "date": "2027-02-13",
 "time": "19:00",
-"title": "DL Hughley",
-"who": "DL Hughley",
+"title": "Maggie Hughes Depalo · Gold Room",
+"who": "Maggie Hughes Depalo",
 "type": "S",
-"url": "https://www.micdropcomedysandiego.com/events/148054",
+"url": "https://www.micdropcomedysandiego.com/events/145070",
 "flags": []
 },
 {
@@ -19536,20 +19477,20 @@
 "venue": "sdMicDrop",
 "date": "2027-02-18",
 "time": "19:00",
-"title": "King BO",
-"who": "King BO",
+"title": "Bilt Neighborhood Comedy Night · Gold Room",
+"who": "",
 "type": "S",
-"url": "https://www.micdropcomedysandiego.com/events/139697",
+"url": "https://www.micdropcomedysandiego.com/events/136494",
 "flags": []
 },
 {
 "venue": "sdMicDrop",
 "date": "2027-02-18",
 "time": "19:00",
-"title": "Bilt Neighborhood Comedy Night · Gold Room",
-"who": "",
+"title": "King BO",
+"who": "King BO",
 "type": "S",
-"url": "https://www.micdropcomedysandiego.com/events/136494",
+"url": "https://www.micdropcomedysandiego.com/events/139697",
 "flags": []
 },
 {
@@ -19646,20 +19587,20 @@
 "venue": "sdMicDrop",
 "date": "2027-02-21",
 "time": "18:00",
-"title": "Vinny Guadagnino",
-"who": "Vinny Guadagnino",
+"title": "GEN X-Rated Comedy · Gold Room",
+"who": "",
 "type": "S",
-"url": "https://www.micdropcomedysandiego.com/events/142323",
+"url": "https://www.micdropcomedysandiego.com/events/141750",
 "flags": []
 },
 {
 "venue": "sdMicDrop",
 "date": "2027-02-21",
 "time": "18:00",
-"title": "GEN X-Rated Comedy · Gold Room",
-"who": "",
+"title": "Vinny Guadagnino",
+"who": "Vinny Guadagnino",
 "type": "S",
-"url": "https://www.micdropcomedysandiego.com/events/141750",
+"url": "https://www.micdropcomedysandiego.com/events/142323",
 "flags": []
 },
 {
@@ -19976,20 +19917,20 @@
 "venue": "sdMicDrop",
 "date": "2027-03-14",
 "time": "18:00",
-"title": "Jake Lambert: the Sunshine Kid",
-"who": "Jake Lambert",
+"title": "Highly Questionable Morals Comedy Night · Gold Room",
+"who": "",
 "type": "S",
-"url": "https://www.micdropcomedysandiego.com/events/147037",
+"url": "https://www.micdropcomedysandiego.com/events/142363",
 "flags": []
 },
 {
 "venue": "sdMicDrop",
 "date": "2027-03-14",
 "time": "18:00",
-"title": "Highly Questionable Morals Comedy Night · Gold Room",
-"who": "",
+"title": "Jake Lambert: the Sunshine Kid",
+"who": "Jake Lambert",
 "type": "S",
-"url": "https://www.micdropcomedysandiego.com/events/142363",
+"url": "https://www.micdropcomedysandiego.com/events/147037",
 "flags": []
 },
 {
@@ -20086,20 +20027,20 @@
 "venue": "sdMicDrop",
 "date": "2027-03-21",
 "time": "18:00",
-"title": "Saya Meads · Gold Room",
-"who": "Saya Meads",
+"title": "Julian Cross",
+"who": "Julian Cross",
 "type": "S",
-"url": "https://www.micdropcomedysandiego.com/events/149217",
+"url": "https://www.micdropcomedysandiego.com/events/148163",
 "flags": []
 },
 {
 "venue": "sdMicDrop",
 "date": "2027-03-21",
 "time": "18:00",
-"title": "Julian Cross",
-"who": "Julian Cross",
+"title": "Saya Meads · Gold Room",
+"who": "Saya Meads",
 "type": "S",
-"url": "https://www.micdropcomedysandiego.com/events/148163",
+"url": "https://www.micdropcomedysandiego.com/events/149217",
 "flags": []
 },
 {
@@ -20166,20 +20107,20 @@
 "venue": "sdMicDrop",
 "date": "2027-03-26",
 "time": "21:30",
-"title": "Jiaoying Summers",
-"who": "Jiaoying Summers",
+"title": "Jess Hilarious",
+"who": "Jess Hilarious",
 "type": "S",
-"url": "https://www.micdropcomedysandiego.com/shows/391825",
+"url": "https://www.micdropcomedysandiego.com/events/133534",
 "flags": []
 },
 {
 "venue": "sdMicDrop",
 "date": "2027-03-26",
 "time": "21:30",
-"title": "Jess Hilarious",
-"who": "Jess Hilarious",
+"title": "Jiaoying Summers",
+"who": "Jiaoying Summers",
 "type": "S",
-"url": "https://www.micdropcomedysandiego.com/events/133534",
+"url": "https://www.micdropcomedysandiego.com/shows/391825",
 "flags": []
 },
 {
@@ -20196,20 +20137,20 @@
 "venue": "sdMicDrop",
 "date": "2027-03-27",
 "time": "19:00",
-"title": "Jiaoying Summers",
-"who": "Jiaoying Summers",
+"title": "Jess Hilarious",
+"who": "Jess Hilarious",
 "type": "S",
-"url": "https://www.micdropcomedysandiego.com/shows/391824",
+"url": "https://www.micdropcomedysandiego.com/events/133534",
 "flags": []
 },
 {
 "venue": "sdMicDrop",
 "date": "2027-03-27",
 "time": "19:00",
-"title": "Jess Hilarious",
-"who": "Jess Hilarious",
+"title": "Jiaoying Summers",
+"who": "Jiaoying Summers",
 "type": "S",
-"url": "https://www.micdropcomedysandiego.com/events/133534",
+"url": "https://www.micdropcomedysandiego.com/shows/391824",
 "flags": []
 },
 {
@@ -20326,20 +20267,20 @@
 "venue": "sdMicDrop",
 "date": "2027-04-04",
 "time": "18:00",
-"title": "Jared Freid",
-"who": "Jared Freid",
+"title": "Peter Wong · Gold Room",
+"who": "Peter Wong",
 "type": "S",
-"url": "https://www.micdropcomedysandiego.com/events/143214",
+"url": "https://www.micdropcomedysandiego.com/events/150150",
 "flags": []
 },
 {
 "venue": "sdMicDrop",
 "date": "2027-04-04",
 "time": "18:00",
-"title": "Peter Wong · Gold Room",
-"who": "Peter Wong",
+"title": "Jared Freid",
+"who": "Jared Freid",
 "type": "S",
-"url": "https://www.micdropcomedysandiego.com/events/150150",
+"url": "https://www.micdropcomedysandiego.com/events/143214",
 "flags": []
 },
 {
@@ -21325,20 +21266,9 @@
 ]
 },
 "phxTempeImprov": {
-"ok": false,
-"read": "2026-12-26T15:17:17+00:00",
-"error": "HTTP Error 503: Service Unavailable",
+"ok": true,
+"read": "2026-12-29T16:48:13+00:00",
 "shows": [
-{
-"venue": "phxTempeImprov",
-"date": "2026-12-28",
-"time": "19:00",
-"title": "Katherine Blanford",
-"who": "Katherine Blanford",
-"type": "S",
-"url": "https://www.tempeimprov.com/events/140901",
-"flags": []
-},
 {
 "venue": "phxTempeImprov",
 "date": "2026-12-29",
@@ -22182,9 +22112,8 @@
 ]
 },
 "miaimprov": {
-"ok": false,
-"read": "2026-12-26T15:17:17+00:00",
-"error": "HTTP Error 503: Service Unavailable",
+"ok": true,
+"read": "2026-12-29T16:48:13+00:00",
 "shows": [
 {
 "venue": "miaimprov",
@@ -22769,21 +22698,21 @@
 {
 "venue": "miaimprov",
 "date": "2027-02-27",
-"time": "19:00",
-"title": "Eddie Griffin",
-"who": "Eddie Griffin",
-"type": "S",
-"url": "https://www.miamiimprov.com/events/149491",
-"flags": []
-},
-{
-"venue": "miaimprov",
-"date": "2027-02-27",
 "time": "21:30",
 "title": "Andrew Santino",
 "who": "Andrew Santino",
 "type": "S",
 "url": "https://www.miamiimprov.com/shows/394568",
+"flags": []
+},
+{
+"venue": "miaimprov",
+"date": "2027-02-27",
+"time": "21:45",
+"title": "Eddie Griffin",
+"who": "Eddie Griffin",
+"type": "S",
+"url": "https://www.miamiimprov.com/events/149491",
 "flags": []
 },
 {
@@ -23199,9 +23128,8 @@
 ]
 },
 "acme": {
-"ok": false,
-"read": "2026-12-26T15:17:17+00:00",
-"error": "HTTP Error 503: Service Unavailable",
+"ok": true,
+"read": "2026-12-29T16:48:13+00:00",
 "shows": [
 {
 "venue": "acme",
@@ -23220,7 +23148,7 @@
 "title": "New Year's Eve with John Deboer",
 "who": "",
 "type": "S",
-"url": "https://acmecomedy.seatengine.com/events/147333",
+"url": "https://acmecomedy.seatengine.com/shows/395577",
 "flags": []
 },
 {
