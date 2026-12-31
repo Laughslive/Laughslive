@@ -1,0 +1,147 @@
+{
+ "id": "carousel-2027-01-01",
+ "created": "2026-12-31T10:36:59+00:00",
+ "type": "carousel",
+ "weekend": "2027-01-01",
+ "images": [
+  "https://laughslive.com/ig/weekend/2027-01-01/slide1.jpg",
+  "https://laughslive.com/ig/weekend/2027-01-01/slide2.jpg",
+  "https://laughslive.com/ig/weekend/2027-01-01/slide3.jpg",
+  "https://laughslive.com/ig/weekend/2027-01-01/slide4.jpg",
+  "https://laughslive.com/ig/weekend/2027-01-01/slide5.jpg"
+ ],
+ "tags": [
+  [],
+  [
+   {
+    "username": "attheimprov",
+    "x": 0.5,
+    "y": 0.434
+   },
+   {
+    "username": "cobbscomedyclub",
+    "x": 0.5,
+    "y": 0.624
+   },
+   {
+    "username": "pittsburghimprov",
+    "x": 0.5,
+    "y": 0.813
+   }
+  ],
+  [
+   {
+    "username": "nikkiglaser",
+    "x": 0.5,
+    "y": 0.189
+   },
+   {
+    "username": "hollywoodimprov",
+    "x": 0.5,
+    "y": 0.244
+   }
+  ],
+  [
+   {
+    "username": "laughfactoryhw",
+    "x": 0.5,
+    "y": 0.434
+   },
+   {
+    "username": "fluffyguy",
+    "x": 0.5,
+    "y": 0.758
+   }
+  ],
+  []
+ ],
+ "candidates": [
+  [],
+  [
+   {
+    "kind": "person",
+    "name": "Colin Quinn",
+    "x": 0.5,
+    "y": 0.189
+   },
+   {
+    "kind": "venue",
+    "name": "Comedy Mothership",
+    "x": 0.5,
+    "y": 0.244
+   },
+   {
+    "kind": "person",
+    "name": "George Wallace",
+    "x": 0.5,
+    "y": 0.379
+   },
+   {
+    "kind": "person",
+    "name": "Jeremiah Watkins",
+    "x": 0.5,
+    "y": 0.568
+   },
+   {
+    "kind": "person",
+    "name": "Ian Fidance",
+    "x": 0.5,
+    "y": 0.758
+   }
+  ],
+  [
+   {
+    "kind": "person",
+    "name": "Tony Roberts",
+    "x": 0.5,
+    "y": 0.379
+   },
+   {
+    "kind": "venue",
+    "name": "The Armory at MGM Springfield",
+    "x": 0.5,
+    "y": 0.624
+   }
+  ],
+  [
+   {
+    "kind": "person",
+    "name": "Ron Pearson",
+    "x": 0.5,
+    "y": 0.189
+   },
+   {
+    "kind": "person",
+    "name": "Luis J. Gomez",
+    "x": 0.5,
+    "y": 0.568
+   },
+   {
+    "kind": "venue",
+    "name": "Side Splitters Comedy Club",
+    "x": 0.5,
+    "y": 0.624
+   }
+  ],
+  []
+ ],
+ "lookup_rules": {
+  "min_followers": 5000,
+  "min_posts": 100
+ },
+ "caption": "This weekend in comedy (Jan 1 – 3): Colin Quinn, George Wallace, Jeremiah Watkins and more, in 10 cities from Hartford to San Francisco Bay Area 🎤 Swipe for the big shows, then find every show near you at the link in bio (laughslive.com). Tag who you're bringing 👇\n\n#comedy #standupcomedy #standup #comedyshow #livecomedy #comedian #weekendplans #thingstodo",
+ "shows": [
+  "2027-01-01 18:00 Colin Quinn | Colin Quinn @ Comedy Mothership, Austin",
+  "2027-01-01 18:00 George Wallace | George Wallace @ Denver Improv, Denver",
+  "2027-01-01 19:00 Jeremiah Watkins | Jeremiah Watkins @ Cobb's Comedy Club, San Francisco",
+  "2027-01-01 19:00 Ian Fidance | Ian Fidance @ Pittsburgh Improv, Pittsburgh area",
+  "2027-01-01 19:30 Nikki Glaser | Tonight at the Improv ft. Nikki Glaser, Brian Monarch and Very Special Guests @ Hollywood Improv (The Main Room), Hollywood",
+  "2027-01-01 19:30 Tony Roberts | Tony Roberts @ Houston Improv, Houston",
+  "2027-01-01 20:00 Roar Comedy | ROAR! Comedy: Steven Rogers @ The Armory at MGM Springfield, Springfield",
+  "2027-01-01 20:30 Laugh Factory Las Vegas | Butch Bradley at Laugh Factory Las Vegas @ Laugh Factory at Horseshoe Las Vegas, Las Vegas",
+  "2027-01-01 22:00 Ron Pearson | Laugh Factory Presents - Ron Pearson & Dustin Ybarra @ Seminole Hard Rock Tampa Event Center, Tampa",
+  "2027-01-02 19:30 Saturday Night All-Stars | Saturday Night All-Stars @ Laugh Factory Hollywood, Los Angeles",
+  "2027-01-02 20:00 Luis J. Gomez | Luis J. Gomez @ Side Splitters Comedy Club, Tampa",
+  "2027-01-03 17:00 Gabriel Iglesias | Gabriel Iglesias @ Brooklyn Improv, Brooklyn"
+ ]
+}
