@@ -1,44 +1,14 @@
 {
-"fetched": "2027-01-01T16:55:58+00:00",
+"fetched": "2027-01-02T15:51:33+00:00",
 "venues": {
 "dcimprov": {
 "ok": true,
-"read": "2027-01-01T16:55:58+00:00",
+"read": "2027-01-02T15:51:33+00:00",
 "shows": [
 {
 "venue": "dcimprov",
-"date": "2027-01-01",
+"date": "2027-01-02",
 "time": "19:00",
-"title": "Ryan Davis",
-"who": "Ryan Davis",
-"type": "S",
-"url": "https://dcimprov-com.seatengine.com/shows/384358",
-"flags": []
-},
-{
-"venue": "dcimprov",
-"date": "2027-01-01",
-"time": "19:00",
-"title": "Stand-Up Showcase · Lounge",
-"who": "",
-"type": "S",
-"url": "https://dcimprov-com.seatengine.com/events/148010",
-"flags": []
-},
-{
-"venue": "dcimprov",
-"date": "2027-01-01",
-"time": "21:30",
-"title": "Ryan Davis",
-"who": "Ryan Davis",
-"type": "S",
-"url": "https://dcimprov-com.seatengine.com/shows/384363",
-"flags": []
-},
-{
-"venue": "dcimprov",
-"date": "2027-01-01",
-"time": "21:30",
 "title": "Stand-Up Showcase · Lounge",
 "who": "",
 "type": "S",
@@ -53,16 +23,6 @@
 "who": "Ryan Davis",
 "type": "S",
 "url": "https://dcimprov-com.seatengine.com/shows/384366",
-"flags": []
-},
-{
-"venue": "dcimprov",
-"date": "2027-01-02",
-"time": "19:00",
-"title": "Stand-Up Showcase · Lounge",
-"who": "",
-"type": "S",
-"url": "https://dcimprov-com.seatengine.com/events/148010",
 "flags": []
 },
 {
@@ -229,20 +189,20 @@
 "venue": "dcimprov",
 "date": "2027-01-14",
 "time": "19:30",
-"title": "Can I Get a Yes And improv jam · Lounge",
-"who": "",
-"type": "I",
-"url": "https://dcimprov-com.seatengine.com/events/148560",
+"title": "Michael Yo",
+"who": "Michael Yo",
+"type": "S",
+"url": "https://dcimprov-com.seatengine.com/events/149206",
 "flags": []
 },
 {
 "venue": "dcimprov",
 "date": "2027-01-14",
 "time": "19:30",
-"title": "Michael Yo",
-"who": "Michael Yo",
-"type": "S",
-"url": "https://dcimprov-com.seatengine.com/events/149206",
+"title": "Can I Get a Yes And improv jam · Lounge",
+"who": "",
+"type": "I",
+"url": "https://dcimprov-com.seatengine.com/events/148560",
 "flags": []
 },
 {
@@ -399,30 +359,20 @@
 "venue": "dcimprov",
 "date": "2027-01-22",
 "time": "19:30",
-"title": "Liza Treyger",
-"who": "Liza Treyger",
+"title": "Stand-Up Showcase · Lounge",
+"who": "",
 "type": "S",
-"url": "https://dcimprov-com.seatengine.com/events/141657",
+"url": "https://dcimprov-com.seatengine.com/events/148010",
 "flags": []
 },
 {
 "venue": "dcimprov",
 "date": "2027-01-22",
 "time": "19:30",
-"title": "Stand-Up Showcase · Lounge",
-"who": "",
+"title": "Liza Treyger",
+"who": "Liza Treyger",
 "type": "S",
-"url": "https://dcimprov-com.seatengine.com/events/148010",
-"flags": []
-},
-{
-"venue": "dcimprov",
-"date": "2027-01-22",
-"time": "21:45",
-"title": "Stand-Up Showcase · Lounge",
-"who": "",
-"type": "S",
-"url": "https://dcimprov-com.seatengine.com/events/148010",
+"url": "https://dcimprov-com.seatengine.com/events/141657",
 "flags": []
 },
 {
@@ -437,22 +387,32 @@
 },
 {
 "venue": "dcimprov",
-"date": "2027-01-23",
-"time": "19:00",
-"title": "Liza Treyger",
-"who": "Liza Treyger",
+"date": "2027-01-22",
+"time": "21:45",
+"title": "Stand-Up Showcase · Lounge",
+"who": "",
 "type": "S",
-"url": "https://dcimprov-com.seatengine.com/events/141657",
+"url": "https://dcimprov-com.seatengine.com/events/148010",
 "flags": []
 },
 {
 "venue": "dcimprov",
 "date": "2027-01-23",
 "time": "19:00",
-"title": "Stand-Up Showcase",
+"title": "Stand-Up Showcase · Lounge",
 "who": "",
 "type": "S",
-"url": "https://dcimprov-com.seatengine.com/shows/397997",
+"url": "https://dcimprov-com.seatengine.com/events/148010",
+"flags": []
+},
+{
+"venue": "dcimprov",
+"date": "2027-01-23",
+"time": "19:00",
+"title": "Liza Treyger",
+"who": "Liza Treyger",
+"type": "S",
+"url": "https://dcimprov-com.seatengine.com/events/141657",
 "flags": []
 },
 {
@@ -469,10 +429,10 @@
 "venue": "dcimprov",
 "date": "2027-01-23",
 "time": "21:30",
-"title": "Stand-Up Showcase",
+"title": "Stand-Up Showcase · Lounge",
 "who": "",
 "type": "S",
-"url": "https://dcimprov-com.seatengine.com/shows/397998",
+"url": "https://dcimprov-com.seatengine.com/events/148010",
 "flags": []
 },
 {
@@ -669,20 +629,20 @@
 "venue": "dcimprov",
 "date": "2027-02-05",
 "time": "21:45",
-"title": "Kevin Iso · Lounge",
-"who": "Kevin Iso",
+"title": "Moshe Kasher",
+"who": "Moshe Kasher",
 "type": "S",
-"url": "https://dcimprov-com.seatengine.com/events/146004",
+"url": "https://dcimprov-com.seatengine.com/events/145120",
 "flags": []
 },
 {
 "venue": "dcimprov",
 "date": "2027-02-05",
 "time": "21:45",
-"title": "Moshe Kasher",
-"who": "Moshe Kasher",
+"title": "Kevin Iso · Lounge",
+"who": "Kevin Iso",
 "type": "S",
-"url": "https://dcimprov-com.seatengine.com/events/145120",
+"url": "https://dcimprov-com.seatengine.com/events/146004",
 "flags": []
 },
 {
@@ -709,20 +669,20 @@
 "venue": "dcimprov",
 "date": "2027-02-06",
 "time": "21:30",
-"title": "Kevin Iso · Lounge",
-"who": "Kevin Iso",
+"title": "Moshe Kasher",
+"who": "Moshe Kasher",
 "type": "S",
-"url": "https://dcimprov-com.seatengine.com/events/146004",
+"url": "https://dcimprov-com.seatengine.com/events/145120",
 "flags": []
 },
 {
 "venue": "dcimprov",
 "date": "2027-02-06",
 "time": "21:30",
-"title": "Moshe Kasher",
-"who": "Moshe Kasher",
+"title": "Kevin Iso · Lounge",
+"who": "Kevin Iso",
 "type": "S",
-"url": "https://dcimprov-com.seatengine.com/events/145120",
+"url": "https://dcimprov-com.seatengine.com/events/146004",
 "flags": []
 },
 {
@@ -1789,38 +1749,8 @@
 },
 "loft": {
 "ok": true,
-"read": "2027-01-01T16:55:58+00:00",
+"read": "2027-01-02T15:51:33+00:00",
 "shows": [
-{
-"venue": "loft",
-"date": "2027-01-01",
-"time": "19:30",
-"title": "Ryan Goodcase · The Cellar",
-"who": "Ryan Goodcase",
-"type": "S",
-"url": "https://www.dccomedyloft.com/events/146924",
-"flags": []
-},
-{
-"venue": "loft",
-"date": "2027-01-01",
-"time": "19:30",
-"title": "Malik Elassal",
-"who": "Malik Elassal",
-"type": "S",
-"url": "https://www.dccomedyloft.com/shows/367612",
-"flags": []
-},
-{
-"venue": "loft",
-"date": "2027-01-01",
-"time": "21:45",
-"title": "Malik Elassal",
-"who": "Malik Elassal",
-"type": "S",
-"url": "https://www.dccomedyloft.com/shows/401916",
-"flags": []
-},
 {
 "venue": "loft",
 "date": "2027-01-02",
@@ -1885,20 +1815,20 @@
 "venue": "loft",
 "date": "2027-01-08",
 "time": "19:30",
-"title": "Kat Timpf",
-"who": "Kat Timpf",
+"title": "Peyton Ruddy · The Cellar",
+"who": "Peyton Ruddy",
 "type": "S",
-"url": "https://www.dccomedyloft.com/events/140374",
+"url": "https://www.dccomedyloft.com/events/135733",
 "flags": []
 },
 {
 "venue": "loft",
 "date": "2027-01-08",
 "time": "19:30",
-"title": "Peyton Ruddy · The Cellar",
-"who": "Peyton Ruddy",
+"title": "Kat Timpf",
+"who": "Kat Timpf",
 "type": "S",
-"url": "https://www.dccomedyloft.com/events/135733",
+"url": "https://www.dccomedyloft.com/events/140374",
 "flags": []
 },
 {
@@ -2055,20 +1985,20 @@
 "venue": "loft",
 "date": "2027-01-16",
 "time": "19:00",
-"title": "Vinny Guadagnino",
-"who": "Vinny Guadagnino",
+"title": "J-L Cauvin · The Cellar",
+"who": "J-L Cauvin",
 "type": "S",
-"url": "https://www.dccomedyloft.com/events/141277",
+"url": "https://www.dccomedyloft.com/events/141730",
 "flags": []
 },
 {
 "venue": "loft",
 "date": "2027-01-16",
 "time": "19:00",
-"title": "J-L Cauvin · The Cellar",
-"who": "J-L Cauvin",
+"title": "Vinny Guadagnino",
+"who": "Vinny Guadagnino",
 "type": "S",
-"url": "https://www.dccomedyloft.com/events/141730",
+"url": "https://www.dccomedyloft.com/events/141277",
 "flags": []
 },
 {
@@ -2135,16 +2065,6 @@
 "venue": "loft",
 "date": "2027-01-22",
 "time": "19:30",
-"title": "Lisandra Vazquez · The Cellar",
-"who": "Lisandra Vazquez",
-"type": "S",
-"url": "https://www.dccomedyloft.com/events/145600",
-"flags": []
-},
-{
-"venue": "loft",
-"date": "2027-01-22",
-"time": "19:30",
 "title": "Justin Silva",
 "who": "Justin Silva",
 "type": "S",
@@ -2164,7 +2084,7 @@
 {
 "venue": "loft",
 "date": "2027-01-22",
-"time": "21:45",
+"time": "19:30",
 "title": "Lisandra Vazquez · The Cellar",
 "who": "Lisandra Vazquez",
 "type": "S",
@@ -2185,6 +2105,26 @@
 "venue": "loft",
 "date": "2027-01-22",
 "time": "21:45",
+"title": "Lisandra Vazquez · The Cellar",
+"who": "Lisandra Vazquez",
+"type": "S",
+"url": "https://www.dccomedyloft.com/events/145600",
+"flags": []
+},
+{
+"venue": "loft",
+"date": "2027-01-22",
+"time": "21:45",
+"title": "Justin Silva",
+"who": "Justin Silva",
+"type": "S",
+"url": "https://www.dccomedyloft.com/events/134189",
+"flags": []
+},
+{
+"venue": "loft",
+"date": "2027-01-23",
+"time": "19:00",
 "title": "Justin Silva",
 "who": "Justin Silva",
 "type": "S",
@@ -2199,16 +2139,6 @@
 "who": "Erik Griffin",
 "type": "S",
 "url": "https://www.dccomedyloft.com/events/137291",
-"flags": []
-},
-{
-"venue": "loft",
-"date": "2027-01-23",
-"time": "19:00",
-"title": "Justin Silva",
-"who": "Justin Silva",
-"type": "S",
-"url": "https://www.dccomedyloft.com/events/134189",
 "flags": []
 },
 {
@@ -2285,20 +2215,20 @@
 "venue": "loft",
 "date": "2027-01-28",
 "time": "19:30",
-"title": "Hall Pass Comedy · The Cellar",
-"who": "",
+"title": "Dylan Carlino",
+"who": "Dylan Carlino",
 "type": "S",
-"url": "https://www.dccomedyloft.com/events/148676",
+"url": "https://www.dccomedyloft.com/events/144829",
 "flags": []
 },
 {
 "venue": "loft",
 "date": "2027-01-28",
 "time": "19:30",
-"title": "Dylan Carlino",
-"who": "Dylan Carlino",
+"title": "Hall Pass Comedy · The Cellar",
+"who": "",
 "type": "S",
-"url": "https://www.dccomedyloft.com/events/144829",
+"url": "https://www.dccomedyloft.com/events/148676",
 "flags": []
 },
 {
@@ -2485,20 +2415,20 @@
 "venue": "loft",
 "date": "2027-02-12",
 "time": "19:30",
-"title": "Asif Ali",
-"who": "Asif Ali",
+"title": "Chanel Ali · The Cellar",
+"who": "Chanel Ali",
 "type": "S",
-"url": "https://www.dccomedyloft.com/events/137865",
+"url": "https://www.dccomedyloft.com/events/145596",
 "flags": []
 },
 {
 "venue": "loft",
 "date": "2027-02-12",
 "time": "19:30",
-"title": "Chanel Ali · The Cellar",
-"who": "Chanel Ali",
+"title": "Asif Ali",
+"who": "Asif Ali",
 "type": "S",
-"url": "https://www.dccomedyloft.com/events/145596",
+"url": "https://www.dccomedyloft.com/events/137865",
 "flags": []
 },
 {
@@ -2545,20 +2475,20 @@
 "venue": "loft",
 "date": "2027-02-13",
 "time": "21:30",
-"title": "Chanel Ali · The Cellar",
-"who": "Chanel Ali",
+"title": "Asif Ali",
+"who": "Asif Ali",
 "type": "S",
-"url": "https://www.dccomedyloft.com/events/145596",
+"url": "https://www.dccomedyloft.com/events/137865",
 "flags": []
 },
 {
 "venue": "loft",
 "date": "2027-02-13",
 "time": "21:30",
-"title": "Asif Ali",
-"who": "Asif Ali",
+"title": "Chanel Ali · The Cellar",
+"who": "Chanel Ali",
 "type": "S",
-"url": "https://www.dccomedyloft.com/events/137865",
+"url": "https://www.dccomedyloft.com/events/145596",
 "flags": []
 },
 {
@@ -3195,16 +3125,6 @@
 "venue": "loft",
 "date": "2027-04-08",
 "time": "19:30",
-"title": "Elena Torres (en Español) · The Cellar",
-"who": "Elena Torres (en Español)",
-"type": "S",
-"url": "https://www.dccomedyloft.com/events/148849",
-"flags": []
-},
-{
-"venue": "loft",
-"date": "2027-04-08",
-"time": "19:30",
 "title": "Loni Love",
 "who": "Loni Love",
 "type": "S",
@@ -3213,12 +3133,12 @@
 },
 {
 "venue": "loft",
-"date": "2027-04-09",
+"date": "2027-04-08",
 "time": "19:30",
-"title": "Skyler Higley · The Cellar",
-"who": "Skyler Higley",
+"title": "Elena Torres (en Español) · The Cellar",
+"who": "Elena Torres (en Español)",
 "type": "S",
-"url": "https://www.dccomedyloft.com/events/145910",
+"url": "https://www.dccomedyloft.com/events/148849",
 "flags": []
 },
 {
@@ -3239,6 +3159,16 @@
 "who": "Loni Love",
 "type": "S",
 "url": "https://www.dccomedyloft.com/events/145485",
+"flags": []
+},
+{
+"venue": "loft",
+"date": "2027-04-09",
+"time": "19:30",
+"title": "Skyler Higley · The Cellar",
+"who": "Skyler Higley",
+"type": "S",
+"url": "https://www.dccomedyloft.com/events/145910",
 "flags": []
 },
 {
@@ -3495,20 +3425,20 @@
 "venue": "loft",
 "date": "2027-04-30",
 "time": "19:30",
-"title": "Jamie Wolf",
-"who": "Jamie Wolf",
+"title": "Eric D’Alessandro",
+"who": "Eric D’Alessandro",
 "type": "S",
-"url": "https://www.dccomedyloft.com/events/145566",
+"url": "https://www.dccomedyloft.com/events/149142",
 "flags": []
 },
 {
 "venue": "loft",
 "date": "2027-04-30",
 "time": "19:30",
-"title": "Eric D’Alessandro",
-"who": "Eric D’Alessandro",
+"title": "Jamie Wolf",
+"who": "Jamie Wolf",
 "type": "S",
-"url": "https://www.dccomedyloft.com/events/149142",
+"url": "https://www.dccomedyloft.com/events/145566",
 "flags": []
 },
 {
@@ -3695,20 +3625,20 @@
 "venue": "loft",
 "date": "2027-05-21",
 "time": "19:30",
-"title": "Anthony Robustiano",
-"who": "Anthony Robustiano",
+"title": "Leslie Liao",
+"who": "Leslie Liao",
 "type": "S",
-"url": "https://www.dccomedyloft.com/events/148639",
+"url": "https://www.dccomedyloft.com/events/147591",
 "flags": []
 },
 {
 "venue": "loft",
 "date": "2027-05-21",
 "time": "19:30",
-"title": "Leslie Liao",
-"who": "Leslie Liao",
+"title": "Anthony Robustiano",
+"who": "Anthony Robustiano",
 "type": "S",
-"url": "https://www.dccomedyloft.com/events/147591",
+"url": "https://www.dccomedyloft.com/events/148639",
 "flags": []
 },
 {
@@ -4445,48 +4375,8 @@
 },
 "capcity": {
 "ok": true,
-"read": "2027-01-01T16:55:58+00:00",
+"read": "2027-01-02T15:51:33+00:00",
 "shows": [
-{
-"venue": "capcity",
-"date": "2027-01-01",
-"time": "19:00",
-"title": "Mo Amer",
-"who": "Mo Amer",
-"type": "S",
-"url": "https://www.capcitycomedy.com/events/145669",
-"flags": []
-},
-{
-"venue": "capcity",
-"date": "2027-01-01",
-"time": "19:30",
-"title": "Reg Thomas · The Red Room",
-"who": "Reg Thomas",
-"type": "S",
-"url": "https://www.capcitycomedy.com/events/144049",
-"flags": []
-},
-{
-"venue": "capcity",
-"date": "2027-01-01",
-"time": "21:15",
-"title": "Mo Amer",
-"who": "Mo Amer",
-"type": "S",
-"url": "https://www.capcitycomedy.com/events/145669",
-"flags": []
-},
-{
-"venue": "capcity",
-"date": "2027-01-01",
-"time": "21:45",
-"title": "Reg Thomas · The Red Room",
-"who": "Reg Thomas",
-"type": "S",
-"url": "https://www.capcitycomedy.com/events/144049",
-"flags": []
-},
 {
 "venue": "capcity",
 "date": "2027-01-02",
@@ -4751,20 +4641,20 @@
 "venue": "capcity",
 "date": "2027-01-15",
 "time": "21:45",
-"title": "Sureni Weerasekera · The Red Room",
-"who": "Sureni Weerasekera",
+"title": "Nurse Stankk · The Red Room",
+"who": "Nurse Stankk",
 "type": "S",
-"url": "https://www.capcitycomedy.com/events/144795",
+"url": "https://www.capcitycomedy.com/events/146215",
 "flags": []
 },
 {
 "venue": "capcity",
 "date": "2027-01-15",
 "time": "21:45",
-"title": "Nurse Stankk · The Red Room",
-"who": "Nurse Stankk",
+"title": "Sureni Weerasekera · The Red Room",
+"who": "Sureni Weerasekera",
 "type": "S",
-"url": "https://www.capcitycomedy.com/events/146215",
+"url": "https://www.capcitycomedy.com/events/144795",
 "flags": []
 },
 {
@@ -4811,20 +4701,20 @@
 "venue": "capcity",
 "date": "2027-01-16",
 "time": "21:45",
-"title": "Sureni Weerasekera · The Red Room",
-"who": "Sureni Weerasekera",
+"title": "Nurse Stankk · The Red Room",
+"who": "Nurse Stankk",
 "type": "S",
-"url": "https://www.capcitycomedy.com/events/144795",
+"url": "https://www.capcitycomedy.com/events/146215",
 "flags": []
 },
 {
 "venue": "capcity",
 "date": "2027-01-16",
 "time": "21:45",
-"title": "Nurse Stankk · The Red Room",
-"who": "Nurse Stankk",
+"title": "Sureni Weerasekera · The Red Room",
+"who": "Sureni Weerasekera",
 "type": "S",
-"url": "https://www.capcitycomedy.com/events/146215",
+"url": "https://www.capcitycomedy.com/events/144795",
 "flags": []
 },
 {
@@ -6021,20 +5911,20 @@
 "venue": "capcity",
 "date": "2027-03-18",
 "time": "19:30",
-"title": "Na'im Ali · The Red Room",
-"who": "Na'im Ali",
+"title": "Will Burkart",
+"who": "Will Burkart",
 "type": "S",
-"url": "https://www.capcitycomedy.com/events/149959",
+"url": "https://www.capcitycomedy.com/events/144050",
 "flags": []
 },
 {
 "venue": "capcity",
 "date": "2027-03-18",
 "time": "19:30",
-"title": "Will Burkart",
-"who": "Will Burkart",
+"title": "Na'im Ali · The Red Room",
+"who": "Na'im Ali",
 "type": "S",
-"url": "https://www.capcitycomedy.com/events/144050",
+"url": "https://www.capcitycomedy.com/events/149959",
 "flags": []
 },
 {
@@ -6844,26 +6734,6 @@
 "read": "2026-12-26T15:17:17+00:00",
 "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.atlanta-heliumcomedy-com.seatengine.com'. (_ssl.c:1081)>",
 "shows": [
-{
-"venue": "heliumatl",
-"date": "2027-01-01",
-"time": "19:00",
-"title": "Carlos Mencia",
-"who": "Carlos Mencia",
-"type": "S",
-"url": "https://atlanta.heliumcomedy.com/shows/398000",
-"flags": []
-},
-{
-"venue": "heliumatl",
-"date": "2027-01-01",
-"time": "21:15",
-"title": "Carlos Mencia",
-"who": "Carlos Mencia",
-"type": "S",
-"url": "https://atlanta.heliumcomedy.com/shows/398001",
-"flags": []
-},
 {
 "venue": "heliumatl",
 "date": "2027-01-02",
@@ -8773,26 +8643,6 @@
 "shows": [
 {
 "venue": "helium",
-"date": "2027-01-01",
-"time": "20:00",
-"title": "Pete Davidson - New Hour",
-"who": "",
-"type": "S",
-"url": "https://philadelphia.heliumcomedy.com/shows/401225",
-"flags": []
-},
-{
-"venue": "helium",
-"date": "2027-01-01",
-"time": "22:30",
-"title": "Pete Davidson - New Hour",
-"who": "",
-"type": "S",
-"url": "https://philadelphia.heliumcomedy.com/shows/401226",
-"flags": []
-},
-{
-"venue": "helium",
 "date": "2027-01-02",
 "time": "18:00",
 "title": "Pete Davidson - New Hour",
@@ -10355,48 +10205,8 @@
 },
 "heliumind": {
 "ok": true,
-"read": "2027-01-01T16:55:58+00:00",
+"read": "2027-01-02T15:51:33+00:00",
 "shows": [
-{
-"venue": "heliumind",
-"date": "2027-01-01",
-"time": "19:00",
-"title": "Helium Presents: DC Curry",
-"who": "DC Curry",
-"type": "S",
-"url": "https://indianapolis.heliumcomedy.com/shows/389909",
-"flags": []
-},
-{
-"venue": "heliumind",
-"date": "2027-01-01",
-"time": "19:30",
-"title": "Alec Flynn · Upstairs",
-"who": "Alec Flynn",
-"type": "S",
-"url": "https://indianapolis.heliumcomedy.com/shows/395222",
-"flags": []
-},
-{
-"venue": "heliumind",
-"date": "2027-01-01",
-"time": "21:15",
-"title": "Helium Presents: DC Curry",
-"who": "DC Curry",
-"type": "S",
-"url": "https://indianapolis.heliumcomedy.com/shows/389910",
-"flags": []
-},
-{
-"venue": "heliumind",
-"date": "2027-01-01",
-"time": "21:45",
-"title": "Alec Flynn · Upstairs",
-"who": "Alec Flynn",
-"type": "S",
-"url": "https://indianapolis.heliumcomedy.com/shows/395223",
-"flags": []
-},
 {
 "venue": "heliumind",
 "date": "2027-01-02",
@@ -11561,20 +11371,20 @@
 "venue": "heliumind",
 "date": "2027-03-14",
 "time": "16:00",
-"title": "Grace Helbig & Mamrie Hart present “This Might Get Weird”",
-"who": "",
+"title": "Ify Nwadiwe",
+"who": "Ify Nwadiwe",
 "type": "S",
-"url": "https://indianapolis.heliumcomedy.com/events/141346",
+"url": "https://indianapolis.heliumcomedy.com/events/149511",
 "flags": []
 },
 {
 "venue": "heliumind",
 "date": "2027-03-14",
 "time": "16:00",
-"title": "Ify Nwadiwe",
-"who": "Ify Nwadiwe",
+"title": "Grace Helbig & Mamrie Hart present “This Might Get Weird”",
+"who": "",
 "type": "S",
-"url": "https://indianapolis.heliumcomedy.com/events/149511",
+"url": "https://indianapolis.heliumcomedy.com/events/141346",
 "flags": []
 },
 {
@@ -11981,20 +11791,20 @@
 "venue": "heliumind",
 "date": "2027-04-15",
 "time": "19:30",
-"title": "Brandon Taylor · Upstairs",
-"who": "Brandon Taylor",
+"title": "Justin Silva",
+"who": "Justin Silva",
 "type": "S",
-"url": "https://indianapolis.heliumcomedy.com/events/150009",
+"url": "https://indianapolis.heliumcomedy.com/events/149706",
 "flags": []
 },
 {
 "venue": "heliumind",
 "date": "2027-04-15",
 "time": "19:30",
-"title": "Justin Silva",
-"who": "Justin Silva",
+"title": "Brandon Taylor · Upstairs",
+"who": "Brandon Taylor",
 "type": "S",
-"url": "https://indianapolis.heliumcomedy.com/events/149706",
+"url": "https://indianapolis.heliumcomedy.com/events/150009",
 "flags": []
 },
 {
@@ -12631,28 +12441,8 @@
 },
 "heliumstl": {
 "ok": true,
-"read": "2027-01-01T16:55:58+00:00",
+"read": "2027-01-02T15:51:33+00:00",
 "shows": [
-{
-"venue": "heliumstl",
-"date": "2027-01-01",
-"time": "19:00",
-"title": "Eddie Griffin",
-"who": "Eddie Griffin",
-"type": "S",
-"url": "https://st-louis.heliumcomedy.com/shows/394670",
-"flags": []
-},
-{
-"venue": "heliumstl",
-"date": "2027-01-01",
-"time": "21:15",
-"title": "Eddie Griffin",
-"who": "Eddie Griffin",
-"type": "S",
-"url": "https://st-louis.heliumcomedy.com/shows/394671",
-"flags": []
-},
 {
 "venue": "heliumstl",
 "date": "2027-01-02",
@@ -13707,48 +13497,8 @@
 },
 "seaEmerald": {
 "ok": true,
-"read": "2027-01-01T16:55:58+00:00",
+"read": "2027-01-02T15:51:33+00:00",
 "shows": [
-{
-"venue": "seaEmerald",
-"date": "2027-01-01",
-"time": "19:00",
-"title": "Shane Torres",
-"who": "Shane Torres",
-"type": "S",
-"url": "https://www.emeraldcitycomedy.com/events/149300",
-"flags": []
-},
-{
-"venue": "seaEmerald",
-"date": "2027-01-01",
-"time": "19:00",
-"title": "Shane Torres - $5 Tickets!",
-"who": "",
-"type": "S",
-"url": "https://www.emeraldcitycomedy.com/shows/401813",
-"flags": []
-},
-{
-"venue": "seaEmerald",
-"date": "2027-01-01",
-"time": "21:30",
-"title": "Shane Torres",
-"who": "Shane Torres",
-"type": "S",
-"url": "https://www.emeraldcitycomedy.com/events/149300",
-"flags": []
-},
-{
-"venue": "seaEmerald",
-"date": "2027-01-01",
-"time": "21:30",
-"title": "Shane Torres - $5 Tickets!",
-"who": "",
-"type": "S",
-"url": "https://www.emeraldcitycomedy.com/shows/401814",
-"flags": []
-},
 {
 "venue": "seaEmerald",
 "date": "2027-01-02",
@@ -13773,20 +13523,20 @@
 "venue": "seaEmerald",
 "date": "2027-01-02",
 "time": "21:30",
-"title": "Shane Torres - $5 Tickets!",
-"who": "",
+"title": "Shane Torres",
+"who": "Shane Torres",
 "type": "S",
-"url": "https://www.emeraldcitycomedy.com/shows/401816",
+"url": "https://www.emeraldcitycomedy.com/events/149300",
 "flags": []
 },
 {
 "venue": "seaEmerald",
 "date": "2027-01-02",
 "time": "21:30",
-"title": "Shane Torres",
-"who": "Shane Torres",
+"title": "Shane Torres - $5 Tickets!",
+"who": "",
 "type": "S",
-"url": "https://www.emeraldcitycomedy.com/events/149300",
+"url": "https://www.emeraldcitycomedy.com/shows/401816",
 "flags": []
 },
 {
@@ -14963,28 +14713,8 @@
 },
 "hilarities": {
 "ok": true,
-"read": "2027-01-01T16:55:58+00:00",
+"read": "2027-01-02T15:51:33+00:00",
 "shows": [
-{
-"venue": "hilarities",
-"date": "2027-01-01",
-"time": "18:30",
-"title": "Greg Hahn",
-"who": "Greg Hahn",
-"type": "S",
-"url": "https://www.hilarities.com/shows/396611",
-"flags": []
-},
-{
-"venue": "hilarities",
-"date": "2027-01-01",
-"time": "21:15",
-"title": "Greg Hahn",
-"who": "Greg Hahn",
-"type": "S",
-"url": "https://www.hilarities.com/shows/396612",
-"flags": []
-},
 {
 "venue": "hilarities",
 "date": "2027-01-02",
@@ -16369,7 +16099,7 @@
 },
 "standuplive": {
 "ok": true,
-"read": "2027-01-01T16:55:58+00:00",
+"read": "2027-01-02T15:51:33+00:00",
 "shows": [
 {
 "venue": "standuplive",
@@ -17005,18 +16735,8 @@
 },
 "micdrop": {
 "ok": true,
-"read": "2027-01-01T16:55:58+00:00",
+"read": "2027-01-02T15:51:33+00:00",
 "shows": [
-{
-"venue": "micdrop",
-"date": "2027-01-01",
-"time": "19:00",
-"title": "Dylan Carlino",
-"who": "Dylan Carlino",
-"type": "S",
-"url": "https://www.micdropcomedydetroit.com/events/146627",
-"flags": []
-},
 {
 "venue": "micdrop",
 "date": "2027-01-02",
@@ -17255,6 +16975,16 @@
 "who": "Funky Dineva",
 "type": "S",
 "url": "https://www.micdropcomedydetroit.com/events/145817",
+"flags": []
+},
+{
+"venue": "micdrop",
+"date": "2027-01-31",
+"time": "22:00",
+"title": "Ticket Transfer FEE",
+"who": "Ticket Transfer FEE",
+"type": "S",
+"url": "https://www.micdropcomedydetroit.com/shows/402617",
 "flags": []
 },
 {
@@ -17509,6 +17239,16 @@
 },
 {
 "venue": "micdrop",
+"date": "2027-02-28",
+"time": "22:00",
+"title": "Ticket Transfer FEE",
+"who": "Ticket Transfer FEE",
+"type": "S",
+"url": "https://www.micdropcomedydetroit.com/shows/402618",
+"flags": []
+},
+{
+"venue": "micdrop",
 "date": "2027-03-03",
 "time": "19:30",
 "title": "Saaniya Abbas: Hellarious",
@@ -17745,6 +17485,16 @@
 "who": "",
 "type": "S",
 "url": "https://www.micdropcomedydetroit.com/events/147786",
+"flags": []
+},
+{
+"venue": "micdrop",
+"date": "2027-03-31",
+"time": "22:00",
+"title": "Ticket Transfer FEE",
+"who": "Ticket Transfer FEE",
+"type": "S",
+"url": "https://www.micdropcomedydetroit.com/shows/402619",
 "flags": []
 },
 {
@@ -18421,26 +18171,16 @@
 },
 "sdMicDrop": {
 "ok": true,
-"read": "2027-01-01T16:55:58+00:00",
+"read": "2027-01-02T15:51:33+00:00",
 "shows": [
 {
 "venue": "sdMicDrop",
-"date": "2027-01-01",
-"time": "19:00",
-"title": "David Lucas",
-"who": "David Lucas",
+"date": "2027-01-02",
+"time": "15:00",
+"title": "Once Upon a MIC · Gold Room",
+"who": "",
 "type": "S",
-"url": "https://www.micdropcomedysandiego.com/events/148771",
-"flags": []
-},
-{
-"venue": "sdMicDrop",
-"date": "2027-01-01",
-"time": "21:30",
-"title": "David Lucas",
-"who": "David Lucas",
-"type": "S",
-"url": "https://www.micdropcomedysandiego.com/events/148771",
+"url": "https://www.micdropcomedysandiego.com/events/150399",
 "flags": []
 },
 {
@@ -18531,6 +18271,16 @@
 "who": "Jourdain Fisher",
 "type": "S",
 "url": "https://www.micdropcomedysandiego.com/events/138229",
+"flags": []
+},
+{
+"venue": "sdMicDrop",
+"date": "2027-01-09",
+"time": "15:00",
+"title": "Once Upon a MIC · Gold Room",
+"who": "",
+"type": "S",
+"url": "https://www.micdropcomedysandiego.com/events/150399",
 "flags": []
 },
 {
@@ -18656,6 +18406,16 @@
 {
 "venue": "sdMicDrop",
 "date": "2027-01-16",
+"time": "15:00",
+"title": "Once Upon a MIC · Gold Room",
+"who": "",
+"type": "S",
+"url": "https://www.micdropcomedysandiego.com/events/150399",
+"flags": []
+},
+{
+"venue": "sdMicDrop",
+"date": "2027-01-16",
 "time": "19:00",
 "title": "Will Burkart",
 "who": "Will Burkart",
@@ -18717,20 +18477,20 @@
 "venue": "sdMicDrop",
 "date": "2027-01-21",
 "time": "19:00",
-"title": "Bilt Neighborhood Comedy Night · Gold Room",
-"who": "",
+"title": "Tyler Horvath",
+"who": "Tyler Horvath",
 "type": "S",
-"url": "https://www.micdropcomedysandiego.com/events/136494",
+"url": "https://www.micdropcomedysandiego.com/events/149117",
 "flags": []
 },
 {
 "venue": "sdMicDrop",
 "date": "2027-01-21",
 "time": "19:00",
-"title": "Tyler Horvath",
-"who": "Tyler Horvath",
+"title": "Bilt Neighborhood Comedy Night · Gold Room",
+"who": "",
 "type": "S",
-"url": "https://www.micdropcomedysandiego.com/events/149117",
+"url": "https://www.micdropcomedysandiego.com/events/136494",
 "flags": []
 },
 {
@@ -18741,6 +18501,16 @@
 "who": "",
 "type": "S",
 "url": "https://www.micdropcomedysandiego.com/events/146622",
+"flags": []
+},
+{
+"venue": "sdMicDrop",
+"date": "2027-01-23",
+"time": "15:00",
+"title": "Once Upon a MIC · Gold Room",
+"who": "",
+"type": "S",
+"url": "https://www.micdropcomedysandiego.com/events/150399",
 "flags": []
 },
 {
@@ -18777,20 +18547,20 @@
 "venue": "sdMicDrop",
 "date": "2027-01-24",
 "time": "18:00",
-"title": "DEI Comedy · Gold Room",
-"who": "",
+"title": "IAN Lara",
+"who": "IAN Lara",
 "type": "S",
-"url": "https://www.micdropcomedysandiego.com/events/143073",
+"url": "https://www.micdropcomedysandiego.com/events/145347",
 "flags": []
 },
 {
 "venue": "sdMicDrop",
 "date": "2027-01-24",
 "time": "18:00",
-"title": "IAN Lara",
-"who": "IAN Lara",
+"title": "DEI Comedy · Gold Room",
+"who": "",
 "type": "S",
-"url": "https://www.micdropcomedysandiego.com/events/145347",
+"url": "https://www.micdropcomedysandiego.com/events/143073",
 "flags": []
 },
 {
@@ -18856,6 +18626,16 @@
 {
 "venue": "sdMicDrop",
 "date": "2027-01-30",
+"time": "15:00",
+"title": "Once Upon a MIC · Gold Room",
+"who": "",
+"type": "S",
+"url": "https://www.micdropcomedysandiego.com/events/150399",
+"flags": []
+},
+{
+"venue": "sdMicDrop",
+"date": "2027-01-30",
 "time": "19:30",
 "title": "JOE Hill · Gold Room",
 "who": "JOE Hill",
@@ -18877,6 +18657,16 @@
 "venue": "sdMicDrop",
 "date": "2027-01-31",
 "time": "18:00",
+"title": "DRY Clean Only · Gold Room",
+"who": "DRY Clean Only",
+"type": "S",
+"url": "https://www.micdropcomedysandiego.com/events/148559",
+"flags": []
+},
+{
+"venue": "sdMicDrop",
+"date": "2027-01-31",
+"time": "18:00",
 "title": "Elijah Nevels",
 "who": "Elijah Nevels",
 "type": "S",
@@ -18886,11 +18676,11 @@
 {
 "venue": "sdMicDrop",
 "date": "2027-01-31",
-"time": "18:00",
-"title": "DRY Clean Only · Gold Room",
-"who": "DRY Clean Only",
+"time": "23:59",
+"title": "Ticket Transfer Fee",
+"who": "Ticket Transfer Fee",
 "type": "S",
-"url": "https://www.micdropcomedysandiego.com/events/148559",
+"url": "https://www.micdropcomedysandiego.com/shows/402614",
 "flags": []
 },
 {
@@ -19076,6 +18866,16 @@
 {
 "venue": "sdMicDrop",
 "date": "2027-02-13",
+"time": "15:00",
+"title": "Once Upon a MIC · Gold Room",
+"who": "",
+"type": "S",
+"url": "https://www.micdropcomedysandiego.com/events/150399",
+"flags": []
+},
+{
+"venue": "sdMicDrop",
+"date": "2027-02-13",
 "time": "19:00",
 "title": "Maggie Hughes Depalo · Gold Room",
 "who": "Maggie Hughes Depalo",
@@ -19181,6 +18981,16 @@
 "who": "Vinny Guadagnino",
 "type": "S",
 "url": "https://www.micdropcomedysandiego.com/events/142323",
+"flags": []
+},
+{
+"venue": "sdMicDrop",
+"date": "2027-02-20",
+"time": "15:00",
+"title": "Once Upon a MIC",
+"who": "",
+"type": "S",
+"url": "https://www.micdropcomedysandiego.com/shows/402601",
 "flags": []
 },
 {
@@ -19356,6 +19166,16 @@
 {
 "venue": "sdMicDrop",
 "date": "2027-02-27",
+"time": "15:00",
+"title": "Once Upon a MIC",
+"who": "",
+"type": "S",
+"url": "https://www.micdropcomedysandiego.com/shows/402602",
+"flags": []
+},
+{
+"venue": "sdMicDrop",
+"date": "2027-02-27",
 "time": "19:00",
 "title": "Craig Conant",
 "who": "Craig Conant",
@@ -19415,6 +19235,16 @@
 },
 {
 "venue": "sdMicDrop",
+"date": "2027-02-28",
+"time": "23:59",
+"title": "Ticket Transfer Fee",
+"who": "Ticket Transfer Fee",
+"type": "S",
+"url": "https://www.micdropcomedysandiego.com/shows/402615",
+"flags": []
+},
+{
+"venue": "sdMicDrop",
 "date": "2027-03-03",
 "time": "19:00",
 "title": "The Guyguly Experience (ft. Guy'z Nite) · Gold Room",
@@ -19451,6 +19281,16 @@
 "who": "",
 "type": "S",
 "url": "https://www.micdropcomedysandiego.com/events/149585",
+"flags": []
+},
+{
+"venue": "sdMicDrop",
+"date": "2027-03-06",
+"time": "15:00",
+"title": "Once Upon a MIC",
+"who": "",
+"type": "S",
+"url": "https://www.micdropcomedysandiego.com/shows/402603",
 "flags": []
 },
 {
@@ -19541,6 +19381,16 @@
 "who": "Hilariously Discharged",
 "type": "S",
 "url": "https://www.micdropcomedysandiego.com/events/132333",
+"flags": []
+},
+{
+"venue": "sdMicDrop",
+"date": "2027-03-13",
+"time": "15:00",
+"title": "Once Upon a MIC",
+"who": "",
+"type": "S",
+"url": "https://www.micdropcomedysandiego.com/shows/402604",
 "flags": []
 },
 {
@@ -19641,6 +19491,16 @@
 "who": "Matt Lopes",
 "type": "S",
 "url": "https://www.micdropcomedysandiego.com/events/148949",
+"flags": []
+},
+{
+"venue": "sdMicDrop",
+"date": "2027-03-20",
+"time": "15:00",
+"title": "Once Upon a MIC",
+"who": "",
+"type": "S",
+"url": "https://www.micdropcomedysandiego.com/shows/402605",
 "flags": []
 },
 {
@@ -19766,6 +19626,16 @@
 {
 "venue": "sdMicDrop",
 "date": "2027-03-27",
+"time": "15:00",
+"title": "Once Upon a MIC",
+"who": "",
+"type": "S",
+"url": "https://www.micdropcomedysandiego.com/shows/402606",
+"flags": []
+},
+{
+"venue": "sdMicDrop",
+"date": "2027-03-27",
 "time": "19:00",
 "title": "Jess Hilarious",
 "who": "Jess Hilarious",
@@ -19806,6 +19676,16 @@
 {
 "venue": "sdMicDrop",
 "date": "2027-03-30",
+"time": "15:00",
+"title": "Once Upon a MIC · Gold Room",
+"who": "",
+"type": "S",
+"url": "https://www.micdropcomedysandiego.com/events/150403",
+"flags": []
+},
+{
+"venue": "sdMicDrop",
+"date": "2027-03-30",
 "time": "19:00",
 "title": "Sarper Güven",
 "who": "Sarper Güven",
@@ -19821,6 +19701,16 @@
 "who": "Corey O'brien",
 "type": "S",
 "url": "https://www.micdropcomedysandiego.com/events/148060",
+"flags": []
+},
+{
+"venue": "sdMicDrop",
+"date": "2027-03-31",
+"time": "23:00",
+"title": "Ticket Transfer Fee",
+"who": "Ticket Transfer Fee",
+"type": "S",
+"url": "https://www.micdropcomedysandiego.com/shows/402616",
 "flags": []
 },
 {
@@ -20035,6 +19925,16 @@
 },
 {
 "venue": "sdMicDrop",
+"date": "2027-04-18",
+"time": "18:00",
+"title": "Jenny Zigrino",
+"who": "Jenny Zigrino",
+"type": "S",
+"url": "https://www.micdropcomedysandiego.com/events/150406",
+"flags": []
+},
+{
+"venue": "sdMicDrop",
 "date": "2027-04-21",
 "time": "19:00",
 "title": "Phil Medina",
@@ -20047,20 +19947,20 @@
 "venue": "sdMicDrop",
 "date": "2027-04-22",
 "time": "19:00",
-"title": "Bilt Neighborhood Comedy Night · Gold Room",
-"who": "",
+"title": "David Lucas: Roast Therapy",
+"who": "David Lucas",
 "type": "S",
-"url": "https://www.micdropcomedysandiego.com/events/136494",
+"url": "https://www.micdropcomedysandiego.com/events/148177",
 "flags": []
 },
 {
 "venue": "sdMicDrop",
 "date": "2027-04-22",
 "time": "19:00",
-"title": "David Lucas: Roast Therapy",
-"who": "David Lucas",
+"title": "Bilt Neighborhood Comedy Night · Gold Room",
+"who": "",
 "type": "S",
-"url": "https://www.micdropcomedysandiego.com/events/148177",
+"url": "https://www.micdropcomedysandiego.com/events/136494",
 "flags": []
 },
 {
@@ -20927,28 +20827,8 @@
 },
 "phxTempeImprov": {
 "ok": true,
-"read": "2027-01-01T16:55:58+00:00",
+"read": "2027-01-02T15:51:33+00:00",
 "shows": [
-{
-"venue": "phxTempeImprov",
-"date": "2027-01-01",
-"time": "19:00",
-"title": "Alfred Robles: Vatos With Gatos",
-"who": "Alfred Robles",
-"type": "S",
-"url": "https://www.tempeimprov.com/events/137911",
-"flags": []
-},
-{
-"venue": "phxTempeImprov",
-"date": "2027-01-01",
-"time": "21:30",
-"title": "Alfred Robles: Vatos With Gatos",
-"who": "Alfred Robles",
-"type": "S",
-"url": "https://www.tempeimprov.com/events/137911",
-"flags": []
-},
 {
 "venue": "phxTempeImprov",
 "date": "2027-01-02",
@@ -21743,18 +21623,8 @@
 },
 "miaimprov": {
 "ok": true,
-"read": "2027-01-01T16:55:58+00:00",
+"read": "2027-01-02T15:51:33+00:00",
 "shows": [
-{
-"venue": "miaimprov",
-"date": "2027-01-01",
-"time": "19:30",
-"title": "Damon Wayans Jr.",
-"who": "Damon Wayans Jr.",
-"type": "S",
-"url": "https://www.miamiimprov.com/events/141611",
-"flags": []
-},
 {
 "venue": "miaimprov",
 "date": "2027-01-02",
@@ -22729,7 +22599,7 @@
 },
 "acme": {
 "ok": true,
-"read": "2027-01-01T16:55:58+00:00",
+"read": "2027-01-02T15:51:33+00:00",
 "shows": [
 {
 "venue": "acme",
